@@ -1,0 +1,14 @@
+{
+  "threadId": "ref_ce5de208b1ca",
+  "verificationMethod": "已脱敏_61204eccd4ef",
+  "status": "已脱敏_ed4dedeb6700",
+  "reviewedTurnIds": [
+    "ref_11f944ca6a1d",
+    "ref_3fbde371f757"
+  ],
+  "lastProcessedTurnId": "ref_3fbde371f757",
+  "reachedLookbackBoundary": true,
+  "readThreadHasMore": true,
+  "candidates": [],
+  "gap": "已脱敏_5d7802ee1eca"
+}

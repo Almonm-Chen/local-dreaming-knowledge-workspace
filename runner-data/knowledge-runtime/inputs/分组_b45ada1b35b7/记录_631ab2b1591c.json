@@ -1,0 +1,17 @@
+{
+  "runId": "ref_b45ada1b35b7",
+  "endedAt": "2000-01-01T00:00:00Z",
+  "readSourceGroups": 4,
+  "indexedOnly": 4,
+  "newKnowledge": 0,
+  "newConversationCandidates": 1,
+  "conversationPending": 84,
+  "pendingContents": 80,
+  "needsScope": 19,
+  "weekly": "已脱敏_5d540b68bf72",
+  "chatPending": 0,
+  "verificationValid": true,
+  "cursor": "ref_ade974df1c43",
+  "scheduleNote": "已脱敏_c204dec9ecad",
+  "note": "已脱敏_df884d1a8de7"
+}

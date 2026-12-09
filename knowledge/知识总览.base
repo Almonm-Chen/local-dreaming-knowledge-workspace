@@ -1,0 +1,21 @@
+filters:
+  and:
+    - file.ext == "md"
+    - status != null
+    - '!file.inFolder("06_历史版本")'
+    - '!file.inFolder("07_条目模板")'
+views:
+  - type: table
+    name: 知识总览
+    order:
+      - file.name
+      - status
+      - category
+      - topics
+      - updated
+      - feishu_status
+    sort:
+      - property: status
+        direction: ASC
+    columnSize:
+      file.name: 528

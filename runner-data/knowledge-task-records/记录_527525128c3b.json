@@ -1,0 +1,123 @@
+{
+  "taskId": "ref_05b89090dcad",
+  "repairedAt": "2000-01-01T00:00:00Z",
+  "scope": "已脱敏_78131e1c76f7",
+  "fixes": [
+    "已脱敏_3250d64114a2",
+    "已脱敏_9d962b94a943"
+  ],
+  "tasks": [
+    {
+      "taskId": "ref_fe059d1794a9",
+      "businessWorkspace": "已脱敏_07a2179dd309",
+      "entries": {
+        "key_fc4333bd0673": {
+          "knowledgeVersion": "已脱敏_7611abd5ffa2",
+          "status": "已脱敏_62f9dd792cd3",
+          "reason": "已脱敏_92a0a1ac6f71",
+          "knowledgeId": "ref_d0611bb27bc9",
+          "eventId": "ref_fc4333bd0673"
+        },
+        "key_11e378867817": {
+          "knowledgeVersion": "已脱敏_4ad5eb8146e7",
+          "status": "已脱敏_62f9dd792cd3",
+          "reason": "已脱敏_4eeb7b32832b",
+          "knowledgeId": "ref_3e8dc1078019",
+          "eventId": "ref_11e378867817"
+        },
+        "key_1a10f6a79f7c": {
+          "outputs": [
+            {
+              "path": "已脱敏_7c789c49f1ca"
+            }
+          ],
+          "knowledgeId": "ref_19cbbdbbd8e4",
+          "scenario": "已脱敏_2553564466a7",
+          "purpose": "已脱敏_68e6b05b71e6",
+          "applicationStep": "已脱敏_d2f6ad72aeff",
+          "contextCallId": "ref_ee17b99dece6",
+          "status": "已脱敏_411d2afdf491",
+          "knowledgeVersion": "已脱敏_2b2baba237ae",
+          "sourceRef": {
+            "reference": "已脱敏_3cecc60c799a",
+            "path": "已脱敏_69618cbbd150",
+            "quote": "已脱敏_650b8f41a8d8",
+            "kind": "已脱敏_f47f5c3416a7"
+          },
+          "artifactLocation": "已脱敏_9bf81b9272cb",
+          "eventId": "ref_1a10f6a79f7c"
+        }
+      },
+      "status": "已脱敏_af5ecebf0635",
+      "failures": [],
+      "reason": null,
+      "resolvedFailures": [
+        {
+          "knowledgeId": "ref_19cbbdbbd8e4",
+          "reason": "已脱敏_34c8df7620e3",
+          "resolution": "已脱敏_7dc69f92a5c7",
+          "resolvedAt": "2000-01-01T00:00:00Z"
+        }
+      ],
+      "updatedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "taskId": "ref_fa7af0b2f16b",
+      "businessWorkspace": "已脱敏_408458204630",
+      "entries": {
+        "key_b0c8ce18dcec": {
+          "knowledgeId": "ref_d0611bb27bc9",
+          "knowledgeVersion": "已脱敏_7611abd5ffa2",
+          "status": "已脱敏_a27910bb670c",
+          "reason": "已脱敏_eff9613f43d9",
+          "contextCallId": "ref_d1d465b1c074",
+          "eventId": "ref_b0c8ce18dcec"
+        },
+        "key_f16fac31b6ed": {
+          "knowledgeId": "ref_b30637786135",
+          "knowledgeVersion": "已脱敏_ade155c600ee",
+          "status": "已脱敏_a27910bb670c",
+          "reason": "已脱敏_eff9613f43d9",
+          "contextCallId": "ref_d1d465b1c074",
+          "eventId": "ref_f16fac31b6ed"
+        },
+        "key_38b3f0b00f6c": {
+          "knowledgeId": "ref_3e8dc1078019",
+          "knowledgeVersion": "已脱敏_4ad5eb8146e7",
+          "status": "已脱敏_a27910bb670c",
+          "reason": "已脱敏_eff9613f43d9",
+          "contextCallId": "ref_d1d465b1c074",
+          "eventId": "ref_38b3f0b00f6c"
+        },
+        "key_84a53b703b18": {
+          "knowledgeId": "ref_d3ddb9886db5",
+          "knowledgeVersion": "已脱敏_159d35620a13",
+          "status": "已脱敏_a27910bb670c",
+          "reason": "已脱敏_eff9613f43d9",
+          "contextCallId": "ref_d1d465b1c074",
+          "eventId": "ref_84a53b703b18"
+        }
+      },
+      "status": "已脱敏_af5ecebf0635",
+      "failures": [],
+      "reason": "已脱敏_eff9613f43d9",
+      "resolvedFailures": [
+        {
+          "knowledgeId": null,
+          "reason": "已脱敏_376750514815",
+          "resolution": "已脱敏_eff9613f43d9",
+          "resolvedAt": "2000-01-01T00:00:00Z"
+        }
+      ],
+      "updatedAt": "2000-01-01T00:00:00Z"
+    }
+  ],
+  "tests": {
+    "suite": "已脱敏_dc871d2419cd",
+    "passed": 91,
+    "failed": 0,
+    "idempotentReplay": "已脱敏_b2632789785d"
+  },
+  "tracePendingAfterRepair": 1,
+  "semanticLimit": "已脱敏_8841946b312e"
+}

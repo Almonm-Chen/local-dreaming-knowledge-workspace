@@ -1,0 +1,47 @@
+{
+  "valid": true,
+  "failures": [],
+  "indexedSources": 805,
+  "knowledgeRecords": 27,
+  "reusable": 5,
+  "pending": 22,
+  "relationWarnings": [
+    {
+      "relationId": "ref_7842dcad4c11",
+      "warning": "已脱敏_cf97b86a6c70"
+    },
+    {
+      "relationId": "ref_8dfdc48d3088",
+      "warning": "已脱敏_cf97b86a6c70"
+    },
+    {
+      "relationId": "ref_82b55c529ef0",
+      "warning": "已脱敏_cf97b86a6c70"
+    },
+    {
+      "relationId": "ref_79c4721c837e",
+      "warning": "已脱敏_cf97b86a6c70"
+    },
+    {
+      "relationId": "ref_fa2ad2a314e1",
+      "warning": "已脱敏_cf97b86a6c70"
+    },
+    {
+      "relationId": "ref_d6c953147855",
+      "warning": "已脱敏_cf97b86a6c70"
+    },
+    {
+      "relationId": "ref_91bd5bf4e8bb",
+      "warning": "已脱敏_cf97b86a6c70"
+    },
+    {
+      "relationId": "ref_297254ff6373",
+      "warning": "已脱敏_cf97b86a6c70"
+    }
+  ],
+  "activeRelations": 14,
+  "reliabilitySchema": 3,
+  "closureSchema": 4,
+  "conversationIntakeSchema": 1,
+  "reuseDisclosureSchema": 1
+}

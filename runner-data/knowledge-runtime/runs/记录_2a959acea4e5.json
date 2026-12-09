@@ -1,0 +1,40 @@
+{
+  "complete": true,
+  "taskId": "ref_fe059d1794a9",
+  "businessWorkspace": "已脱敏_07a2179dd309",
+  "entries": [
+    {
+      "outputs": [
+        {
+          "path": "已脱敏_7c789c49f1ca"
+        }
+      ],
+      "knowledgeId": "ref_19cbbdbbd8e4",
+      "scenario": "已脱敏_2553564466a7",
+      "purpose": "已脱敏_68e6b05b71e6",
+      "applicationStep": "已脱敏_d2f6ad72aeff",
+      "contextCallId": "ref_ee17b99dece6",
+      "status": "已脱敏_411d2afdf491",
+      "knowledgeVersion": "已脱敏_2b2baba237ae",
+      "sourceRef": {
+        "reference": "已脱敏_3cecc60c799a",
+        "path": "已脱敏_69618cbbd150",
+        "quote": "已脱敏_650b8f41a8d8",
+        "kind": "已脱敏_f47f5c3416a7"
+      },
+      "artifactLocation": "已脱敏_9bf81b9272cb"
+    },
+    {
+      "knowledgeVersion": "已脱敏_7611abd5ffa2",
+      "status": "已脱敏_62f9dd792cd3",
+      "reason": "已脱敏_92a0a1ac6f71",
+      "knowledgeId": "ref_d0611bb27bc9"
+    },
+    {
+      "knowledgeVersion": "已脱敏_4ad5eb8146e7",
+      "status": "已脱敏_62f9dd792cd3",
+      "reason": "已脱敏_4eeb7b32832b",
+      "knowledgeId": "ref_3e8dc1078019"
+    }
+  ]
+}

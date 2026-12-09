@@ -1,0 +1,25 @@
+{
+  "taskId": "ref_823fd297db0b",
+  "businessWorkspace": "已脱敏_07a2179dd309",
+  "complete": true,
+  "entries": [
+    {
+      "knowledgeId": "ref_ba744b61d8f0",
+      "knowledgeVersion": "已脱敏_844dc2ec1481",
+      "status": "已脱敏_62f9dd792cd3",
+      "reason": "已脱敏_92eeb86f2982"
+    },
+    {
+      "knowledgeId": "ref_f15e97a53942",
+      "knowledgeVersion": "已脱敏_df0c037df8f7",
+      "status": "已脱敏_62f9dd792cd3",
+      "reason": "已脱敏_92eeb86f2982"
+    },
+    {
+      "knowledgeId": "ref_1b4e59c797c5",
+      "knowledgeVersion": "已脱敏_cbc640d8a493",
+      "status": "已脱敏_62f9dd792cd3",
+      "reason": "已脱敏_92eeb86f2982"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "threadId": "ref_2b4f9f2f5e4c",
+  "verificationMethod": "已脱敏_61204eccd4ef",
+  "status": "已脱敏_9accd5280830",
+  "reviewedTurnIds": [
+    "ref_d94af54cb43b",
+    "ref_ae6071bb5e6e"
+  ],
+  "lastProcessedTurnId": "ref_ae6071bb5e6e",
+  "readThreadHasMore": true,
+  "candidates": [
+    {
+      "kind": "已脱敏_139e1ca1833a",
+      "turnId": "ref_d94af54cb43b",
+      "userMessageId": "ref_dd41f9bc2790",
+      "userQuote": "已脱敏_0ee687757dd3",
+      "explicitBasis": "已脱敏_07da40fe3c77",
+      "finalAnswerMessageId": "ref_5a59053886d4",
+      "finalAnswerQuote": "已脱敏_50b679a7c6b2",
+      "topic": "已脱敏_86087823e2b5",
+      "jobCode": "已脱敏_79c8395abf61",
+      "sourcePaths": [
+        "已脱敏_d2cea2b00eca"
+      ]
+    },
+    {
+      "kind": "已脱敏_139e1ca1833a",
+      "turnId": "ref_ae6071bb5e6e",
+      "userMessageId": "ref_aefccb123421",
+      "userQuote": "已脱敏_72f21c5996af",
+      "explicitBasis": "已脱敏_07da40fe3c77",
+      "finalAnswerMessageId": "ref_b5b1f0448559",
+      "finalAnswerQuote": "已脱敏_20506c1ee064",
+      "topic": "已脱敏_86087823e2b5",
+      "jobCode": "已脱敏_79c8395abf61",
+      "sourcePaths": [
+        "已脱敏_d2cea2b00eca"
+      ]
+    }
+  ]
+}

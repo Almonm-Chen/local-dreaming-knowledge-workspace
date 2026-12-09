@@ -1,0 +1,20 @@
+{
+  "endedAt": "2000-01-01T00:00:00Z",
+  "automationId": "ref_85db0792ff8b",
+  "pauses": [],
+  "completionEvidence": {
+    "path": "已脱敏_83f4c6a2e300",
+    "key_f4bdc7657598": "已脱敏_3a18d50c903a"
+  },
+  "startedAt": "2000-01-01T00:00:00Z",
+  "note": "已脱敏_41927c89c452",
+  "plannedAt": "2000-01-01T00:00:00Z",
+  "segments": [
+    {
+      "start": "2000-01-01T00:00:00Z",
+      "end": "2000-01-01T00:00:00Z"
+    }
+  ],
+  "runId": "ref_c0ca3d06e2a8",
+  "status": "completed"
+}

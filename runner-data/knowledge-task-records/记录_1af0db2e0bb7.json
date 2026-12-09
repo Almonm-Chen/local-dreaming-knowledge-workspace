@@ -1,0 +1,28 @@
+{
+  "scan": {
+    "errors": [],
+    "changedFiles": 5,
+    "seconds": 30.048
+  },
+  "initialUnclassifiedSeconds": 21.752,
+  "fullyReadSourceGroups": 5,
+  "graphWrites": 0,
+  "notes": "已脱敏_dc650dbc6ee6",
+  "at": "2000-01-01T00:00:00Z",
+  "effect": "unknown",
+  "indexedOnly": 5,
+  "existingIssues": {
+    "needs_source": 2,
+    "open": 8
+  },
+  "schedulerActualStart": "2000-01-01T00:00:00Z",
+  "scope": "已脱敏_173c216b4a91",
+  "pendingCurrent": 0,
+  "knowledgeRevisions": 0,
+  "firstClock": "2000-01-01T00:00:00Z",
+  "newIssue": "已脱敏_369070df91d8",
+  "weekly": "已脱敏_b6054b32badb",
+  "runId": "ref_f18f0dedc960",
+  "tracePending": 0,
+  "newKnowledge": 0
+}

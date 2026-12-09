@@ -1,0 +1,26 @@
+{
+  "runId": "ref_c008802c3784",
+  "calendar": "已脱敏_3897328f3cb7",
+  "firstClockAt": "2000-01-01T00:00:00Z",
+  "endedAt": "2000-01-01T00:00:00Z",
+  "initialPendingContents": 86,
+  "pendingContents": 58,
+  "processedContents": 28,
+  "synthesizedSourceGroups": 8,
+  "indexedOnly": 20,
+  "newKnowledge": [
+    "已脱敏_f15e97a53942",
+    "已脱敏_519062ef7d96"
+  ],
+  "knowledgeStatus": "已脱敏_293a041184b2",
+  "conversationThreadsCompleted": 1,
+  "conversationTurnsRead": 2,
+  "conversationPending": 95,
+  "needsScope": 29,
+  "verify": true,
+  "relationWarnings": 0,
+  "weeklyGraphUnchanged": true,
+  "businessWrites": false,
+  "nextPriority": "已脱敏_0e5c781cf513",
+  "note": "已脱敏_6007096b3dbf"
+}

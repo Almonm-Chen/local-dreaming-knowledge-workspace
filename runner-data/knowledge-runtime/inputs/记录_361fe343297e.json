@@ -1,0 +1,24 @@
+{
+  "id": "ref_63d8dab3333f",
+  "title": "已脱敏_bec12adb84b6",
+  "category": "已脱敏_72d15fdbb220",
+  "status": "已脱敏_293a041184b2",
+  "summary": "已脱敏_17a1272ad4f0",
+  "scope": "已脱敏_6578441a9788",
+  "exceptions": "已脱敏_7a8c050d2e19",
+  "topics": [
+    "已脱敏_1fb1cb740b2d",
+    "已脱敏_2a18807609a9",
+    "已脱敏_17e1068a3cb0",
+    "已脱敏_d4a4193e5b0b"
+  ],
+  "scenarios": [
+    "已脱敏_7361fcd9333e"
+  ],
+  "sources": [
+    {
+      "path": "已脱敏_4d44829cc8da",
+      "key_f4bdc7657598": "已脱敏_f2209da3fe1e"
+    }
+  ]
+}

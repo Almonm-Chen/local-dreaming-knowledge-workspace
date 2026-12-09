@@ -1,0 +1,45 @@
+{
+  "runAt": "2000-01-01T00:00:00Z",
+  "startedAt": "2000-01-01T00:00:00Z",
+  "interruption": "已脱敏_5f1c2a8db0b4",
+  "processedContents": 17,
+  "synthesized": 12,
+  "indexedOnly": 5,
+  "pendingCurrentBeforeNewEventScan": 364,
+  "knowledgeUpdated": [
+    "已脱敏_3e8dc1078019"
+  ],
+  "knowledgeAdded": [
+    "已脱敏_b830ab3099b3"
+  ],
+  "weeklyPlan": "已脱敏_64cdfdbdcaf4",
+  "weeklyStatus": "completed",
+  "reviewedKnowledge": 11,
+  "newRelations": 4,
+  "activeRelations": 10,
+  "knowledgeReviewCaptured": 10,
+  "reviewRegistrationLimitation": "已脱敏_10790ef9b8e4",
+  "evaluation": {
+    "status": "已脱敏_af5ecebf0635",
+    "counts": {
+      "passed": 12,
+      "failed": 0,
+      "pending": 0
+    },
+    "executedIds": [
+      "ref_0a34469a3918",
+      "ref_8cfb330f7215",
+      "ref_1b2a3cc50aad",
+      "ref_0fd853eed3ad",
+      "ref_6b4372b74fac",
+      "ref_41a21da808e8",
+      "ref_93c4803db400",
+      "ref_f9a6868499a1",
+      "ref_b77574dfffdb",
+      "ref_fc41e1c07471"
+    ]
+  },
+  "semanticReview": "已脱敏_e7769f207dfe",
+  "effects": "unknown",
+  "next": "已脱敏_f5d5b58bc8e1"
+}

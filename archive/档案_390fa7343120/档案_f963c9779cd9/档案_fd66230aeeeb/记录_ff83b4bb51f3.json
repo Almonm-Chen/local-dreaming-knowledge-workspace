@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "outputs": [
+    {
+      "receiptId": null,
+      "nodeId": "ref_9da68e017842",
+      "kind": "已脱敏_09f6729c646d",
+      "fileName": "已脱敏_02e05429f2c0",
+      "key_f4bdc7657598": "已脱敏_f88b1506f294",
+      "identity": {
+        "jobCode": "已脱敏_e2087a840177",
+        "jobName": "已脱敏_d0f75c8e6102",
+        "candidateName": "人员a3b60aa",
+        "applicationId": "ref_e3ea71497a50",
+        "talentId": "ref_287ae5e972c1"
+      },
+      "runnerVersion": "已脱敏_57f80f7f54bc",
+      "ruleDigest": "已脱敏_b9851e5fd92a",
+      "formalContractDigest": "已脱敏_3a320825a0b5",
+      "sourceVersions": {
+        "key_fb0c0ac2665f": "已脱敏_c0d83161e5b6",
+        "key_0813ed7f099b": "已脱敏_728d51813a46",
+        "key_28e66003e352": "已脱敏_995822bad4cc",
+        "key_9322aa8e3339": "已脱敏_9b9db99b8cf1",
+        "key_ca5854ec0470": "已脱敏_75eda5c17cb2",
+        "operator": "已脱敏_b2e4d0a74b36",
+        "legacy_jd_compatibility": "已脱敏_41a6dee07a4e",
+        "legacy_request_first": "已脱敏_2876d7a6201a"
+      },
+      "materials": {},
+      "archivedAt": "2000-01-01T00:00:00Z",
+      "validationStatus": "已脱敏_67e449076161",
+      "validationWarning": "已脱敏_a0846c5d4d30"
+    }
+  ]
+}

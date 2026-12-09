@@ -1,0 +1,27 @@
+{
+  "receiptId": "ref_c6dae77b40e4",
+  "identity": {
+    "stage": "已脱敏_22e292a705ec",
+    "requestId": "ref_0db78427f3b6",
+    "requestCode": "已脱敏_e8ff5b5f66ad",
+    "jobCode": "已脱敏_32613f826f76",
+    "jobName": "已脱敏_87e954d01f5e"
+  },
+  "jdSource": {
+    "type": "已脱敏_c4a409b60b11",
+    "batchId": "ref_2adec8e8f625",
+    "requestCode": "已脱敏_e8ff5b5f66ad",
+    "jobCode": "已脱敏_32613f826f76",
+    "rulesVersion": "已脱敏_1d56f04dbb4b"
+  },
+  "runnerVersion": "已脱敏_57f80f7f54bc",
+  "key_51c336271fb9": "已脱敏_e4d6fcfb339b",
+  "handbookFile": "已脱敏_8f6c9f15247a",
+  "lifecycle": {
+    "stage": "已脱敏_22e292a705ec",
+    "structureValidated": true,
+    "businessApprovalStatus": "pending",
+    "jobAssociationStatus": "pending",
+    "candidateExecutionEligible": false
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "applicationId": "ref_970ef2c43ae3",
+  "talentId": "ref_25263ca09501",
+  "observedAt": "2000-01-01T00:00:00Z",
+  "source": "ref_07092a580ea2",
+  "educationList": [
+    {
+      "degree": 6,
+      "end_time": "已脱敏_9cff3948f238",
+      "field_of_study": "已脱敏_75fd24ecb309",
+      "id": "ref_5eff3fc0da92",
+      "school": "已脱敏_5efce9742d29",
+      "start_time": "已脱敏_e629c752b937",
+      "tag_list": [
+        1,
+        2,
+        4,
+        3
+      ]
+    }
+  ],
+  "careerList": [
+    {
+      "career_type": 2,
+      "company": "已脱敏_82c54cbef175",
+      "desc": "已脱敏_2ed5b056caea",
+      "end_time": "已脱敏_175348ab72c4",
+      "id": "ref_83c3363a5e6b",
+      "start_time": "已脱敏_acfed11a2288",
+      "title": "已脱敏_bfae6d154833"
+    },
+    {
+      "career_type": 2,
+      "company": "已脱敏_11fd31f3cacd",
+      "desc": "已脱敏_f199ea6559c6",
+      "end_time": "已脱敏_99a21dacb6fc",
+      "id": "ref_b57268241c1f",
+      "start_time": "已脱敏_05947fbb88a2",
+      "title": "已脱敏_d15bfdc83e62"
+    },
+    {
+      "career_type": 2,
+      "company": "已脱敏_11fd31f3cacd",
+      "desc": "已脱敏_14d38cbeba39",
+      "end_time": "已脱敏_05947fbb88a2",
+      "id": "ref_c94cd7dbee03",
+      "start_time": "已脱敏_9bee4cf4bb7d",
+      "title": "已脱敏_dd50482ed340"
+    },
+    {
+      "career_type": 2,
+      "company": "已脱敏_b11e739ecea4",
+      "desc": "已脱敏_db9684f7efa2",
+      "end_time": "已脱敏_9bee4cf4bb7d",
+      "id": "ref_738a2ef2f66f",
+      "start_time": "已脱敏_e9f45d81872a",
+      "title": "已脱敏_6c87c3366cbf"
+    },
+    {
+      "career_type": 2,
+      "company": "已脱敏_b11e739ecea4",
+      "desc": "已脱敏_8d7b64232ffc",
+      "end_time": "已脱敏_f29332015bdf",
+      "id": "ref_c0e9c608855f",
+      "start_time": "已脱敏_95d0ba2c114c",
+      "title": "已脱敏_8d2deb07147d"
+    },
+    {
+      "career_type": 2,
+      "company": "已脱敏_b11e739ecea4",
+      "desc": "已脱敏_19c37dba4c22",
+      "end_time": "已脱敏_95d0ba2c114c",
+      "id": "ref_5bf109222dfb",
+      "start_time": "已脱敏_5564867b62a9",
+      "title": "已脱敏_d37d8c3b03eb"
+    }
+  ],
+  "missing": []
+}

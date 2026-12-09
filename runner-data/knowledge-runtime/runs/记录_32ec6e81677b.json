@@ -1,0 +1,15 @@
+{
+  "status": "已脱敏_af5ecebf0635",
+  "changedFiles": 2,
+  "indexedSources": 658,
+  "distinctContents": 562,
+  "pendingContents": 79,
+  "seconds": 6.664,
+  "errors": [],
+  "runAt": "2000-01-01T00:00:00Z",
+  "changedPaths": [
+    "已脱敏_3fbf81110906",
+    "已脱敏_917c80f933f3"
+  ],
+  "sourceWorkspaces": 4
+}

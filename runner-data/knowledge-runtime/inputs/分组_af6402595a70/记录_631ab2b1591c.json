@@ -1,0 +1,83 @@
+{
+  "runId": "ref_fe2faf55ae07",
+  "startedAt": "2000-01-01T00:00:00Z",
+  "checkpointAt": "2000-01-01T00:00:00Z",
+  "runtimeSeconds": 764.646951,
+  "timingNote": "已脱敏_e32cd7714d08",
+  "calendar": {
+    "status": "已脱敏_9cee26198249",
+    "date": "2000-01-01",
+    "timezone": "已脱敏_efbb35d29ceb"
+  },
+  "scheduleConclusion": "已脱敏_f3448ef86b3f",
+  "updatedKnowledge": [
+    "已脱敏_3e8dc1078019",
+    "已脱敏_b830ab3099b3",
+    "已脱敏_d3ddb9886db5"
+  ],
+  "synthesizedSourceGroups": 4,
+  "indexedOnlySourceGroups": 4,
+  "newRelations": 2,
+  "dismissedRelationCandidates": 2,
+  "weekly": {
+    "planId": "ref_2c3fda42f9f2",
+    "snapshotRevision": 8,
+    "status": "已脱敏_aaf747eab3ce",
+    "reviewed": 16,
+    "total": 18,
+    "remainingKnowledgeIds": [
+      "ref_3e8dc1078019",
+      "ref_d3ddb9886db5"
+    ],
+    "pendingRelationCandidates": 0
+  },
+  "pendingContents": 77,
+  "conversationPending": 74,
+  "needsScope": 17,
+  "chatPending": 0,
+  "conversationReviewedTurnsThisRun": 6,
+  "conversationNewCandidates": 1,
+  "sourceReadCoverage": "已脱敏_5634a3cbfb8b",
+  "verification": {
+    "valid": true,
+    "failures": [],
+    "indexedSources": 658,
+    "knowledgeRecords": 18,
+    "reusable": 2,
+    "pending": 16,
+    "relationWarnings": [],
+    "activeRelations": 6,
+    "reliabilitySchema": 3,
+    "closureSchema": 4,
+    "conversationIntakeSchema": 1,
+    "reuseDisclosureSchema": 1
+  },
+  "evaluation": {
+    "passed": 2,
+    "pending": 10,
+    "failed": 0,
+    "reason": "已脱敏_71fce14d626b"
+  },
+  "retrievalReview": {
+    "savedTaskReplays": 3,
+    "unknownContextProbe": 1,
+    "issueId": "ref_b135b992c8f0",
+    "status": "open",
+    "limits": "已脱敏_d140b8493a35"
+  },
+  "readCheckpoints": {
+    "yuNextCursor": "ref_5bfbf0f6625f",
+    "routingNextCursor": "ref_365a236098eb",
+    "priorCursors": "ref_f1de835b4ade"
+  },
+  "nextPriority": "已脱敏_ba54845f78e7",
+  "status": "已脱敏_17e2f7f9e835",
+  "recoveredTechnicalErrors": [
+    "已脱敏_42aff9152b5a",
+    "已脱敏_517e23508c3d",
+    "已脱敏_9fd33b5584af"
+  ],
+  "businessWrites": false,
+  "feishuWrites": false,
+  "approvalUpgrades": 0
+}

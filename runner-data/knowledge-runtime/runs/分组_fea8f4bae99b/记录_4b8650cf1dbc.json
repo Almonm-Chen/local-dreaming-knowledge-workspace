@@ -1,0 +1,19 @@
+{
+  "runId": "ref_09edd37327f3",
+  "automationId": "ref_f3fe6b2fdb69",
+  "status": "completed",
+  "startedAt": "2000-01-01T00:00:00Z",
+  "endedAt": "2000-01-01T00:00:00Z",
+  "segments": [
+    {
+      "start": "2000-01-01T00:00:00Z",
+      "end": "2000-01-01T00:00:00Z"
+    }
+  ],
+  "pauses": [],
+  "note": "已脱敏_23d267a2cf65",
+  "completionEvidence": {
+    "path": "已脱敏_592a96831119",
+    "key_f4bdc7657598": "已脱敏_5715c86e2773"
+  }
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "readThreadHasMore": true,
+    "verificationMethod": "已脱敏_61204eccd4ef",
+    "threadId": "ref_e492fc32615a",
+    "status": "已脱敏_9accd5280830",
+    "reviewedTurnIds": [
+      "ref_02d032259cee"
+    ]
+  },
+  {
+    "readThreadHasMore": true,
+    "verificationMethod": "已脱敏_61204eccd4ef",
+    "threadId": "ref_33a3d213c24f",
+    "status": "已脱敏_9accd5280830",
+    "reviewedTurnIds": [
+      "ref_48d2dd90a1e5"
+    ]
+  },
+  {
+    "readThreadHasMore": true,
+    "verificationMethod": "已脱敏_61204eccd4ef",
+    "threadId": "ref_0f5418c72216",
+    "status": "已脱敏_9accd5280830",
+    "reviewedTurnIds": [
+      "ref_530530518f50"
+    ]
+  }
+]

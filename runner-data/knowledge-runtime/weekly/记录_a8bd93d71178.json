@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 2,
+  "planId": "ref_fa4a211645e9",
+  "rehearsal": true,
+  "status": "completed",
+  "preparedAt": "2000-01-01T00:00:00Z",
+  "knowledgeSnapshot": {
+    "key_d0611bb27bc9": {
+      "path": "已脱敏_6833934c5707",
+      "version": "已脱敏_7611abd5ffa2"
+    },
+    "key_b30637786135": {
+      "path": "已脱敏_08c4b94d3806",
+      "version": "已脱敏_ade155c600ee"
+    },
+    "key_19cbbdbbd8e4": {
+      "path": "已脱敏_953317ac8cbd",
+      "version": "已脱敏_2b2baba237ae"
+    },
+    "key_1b4e59c797c5": {
+      "path": "已脱敏_d778551d327c",
+      "version": "已脱敏_cbc640d8a493"
+    },
+    "key_ba744b61d8f0": {
+      "path": "已脱敏_28ee77727009",
+      "version": "已脱敏_844dc2ec1481"
+    },
+    "key_3e8dc1078019": {
+      "path": "已脱敏_ef72433e2d55",
+      "version": "已脱敏_5c2abd9c5d1c"
+    },
+    "key_1e51d6f5b592": {
+      "path": "已脱敏_aee88b44504b",
+      "version": "已脱敏_0172cb570dcc"
+    },
+    "key_7ef1ec8dbaee": {
+      "path": "已脱敏_460bc8e402e7",
+      "version": "已脱敏_6deb2b6a8944"
+    },
+    "key_d3ddb9886db5": {
+      "path": "已脱敏_b6dddddcaf05",
+      "version": "已脱敏_5b33b529465d"
+    },
+    "key_2229f06a3133": {
+      "path": "已脱敏_18da89428b84",
+      "version": "已脱敏_ada97fd6acde"
+    }
+  },
+  "reviewedKnowledgeIds": [
+    "ref_ba744b61d8f0",
+    "ref_3e8dc1078019",
+    "ref_1b4e59c797c5",
+    "ref_7ef1ec8dbaee",
+    "ref_d0611bb27bc9",
+    "ref_b30637786135",
+    "ref_d3ddb9886db5",
+    "ref_19cbbdbbd8e4",
+    "ref_2229f06a3133",
+    "ref_1e51d6f5b592"
+  ],
+  "appliedOperations": {
+    "key_89d0443d4c93": {
+      "fingerprint": "已脱敏_e66aa401da4e",
+      "relationIds": [
+        "ref_7842dcad4c11",
+        "ref_8dfdc48d3088"
+      ],
+      "appliedAt": "2000-01-01T00:00:00Z"
+    },
+    "key_5e1e5980cacd": {
+      "fingerprint": "已脱敏_e5327b4ff603",
+      "relationIds": [
+        "ref_82b55c529ef0",
+        "ref_3d9f0516f141",
+        "ref_467e5c101067",
+        "ref_5e844bfa35f4"
+      ],
+      "appliedAt": "2000-01-01T00:00:00Z"
+    },
+    "key_46355590b884": {
+      "fingerprint": "已脱敏_716bb84dae57",
+      "relationIds": [],
+      "appliedAt": "2000-01-01T00:00:00Z"
+    }
+  },
+  "inflight": null,
+  "candidateSnapshot": {},
+  "dismissedCandidates": [],
+  "completedAt": "2000-01-01T00:00:00Z",
+  "snapshotRevision": 2,
+  "refreshedAt": "2000-01-01T00:00:00Z"
+}

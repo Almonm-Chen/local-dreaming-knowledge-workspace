@@ -1,0 +1,263 @@
+{
+  "receiptPath": "已脱敏_bb4549a266df",
+  "workspaceRoot": "已脱敏_07a2179dd309",
+  "record": {
+    "templateVersion": "已脱敏_a4b382c1683c",
+    "candidateName": "人员4e20c9e",
+    "applicationId": "ref_7ffd2dbcb71a",
+    "jobKeyword": "已脱敏_bf634dd0a520",
+    "sections": [
+      {
+        "title": "已脱敏_38f87140b9cc",
+        "paragraphs": [
+          {
+            "text": "已脱敏_5978882e571b",
+            "findingIds": [
+              "ref_5dff8ea224d1",
+              "ref_01af3a209f10"
+            ],
+            "evidenceIds": [
+              "ref_98074a8c6450",
+              "ref_f30d2cae17cc",
+              "ref_5744d89d42e8",
+              "ref_89be2b653ba1",
+              "ref_33be376d61a6"
+            ],
+            "factIds": [
+              "ref_b16d20880a70",
+              "ref_ff5017a71ec9",
+              "ref_7ce029650808",
+              "ref_0be769a591f7",
+              "ref_2fdb51ac1ea3"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "已脱敏_a20d32e09894",
+        "paragraphs": [
+          {
+            "text": "已脱敏_d55ae7d1fc34",
+            "findingIds": [
+              "ref_230755a07822",
+              "ref_7f6f3067e115",
+              "ref_980c7db61978",
+              "ref_e503bde0f657"
+            ],
+            "evidenceIds": [
+              "ref_c735c0ed3209",
+              "ref_11d8e4f8d9b6",
+              "ref_e75f075e65fe",
+              "ref_5d683769a21b",
+              "ref_73ee8515ce87"
+            ],
+            "factIds": []
+          },
+          {
+            "text": "已脱敏_a0b2d178eb1e",
+            "findingIds": [
+              "ref_7fdb58d00c09",
+              "ref_fe22995f525c",
+              "ref_0817c5b2a468",
+              "ref_a0ccc920add0"
+            ],
+            "evidenceIds": [
+              "ref_1557ff89426d",
+              "ref_d3f95147eae0",
+              "ref_37c949b9bd82",
+              "ref_0af4bbe02abd",
+              "ref_db195e1c64cf"
+            ],
+            "factIds": [
+              "ref_41083e171068",
+              "ref_7e5aebeba77e",
+              "ref_146e768929cc"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "已脱敏_5ba754bc0750",
+        "paragraphs": [
+          {
+            "text": "已脱敏_382508ed3a02",
+            "findingIds": [
+              "ref_68aea9584fc8",
+              "ref_01af3a209f10",
+              "ref_e1b541555e3b"
+            ],
+            "evidenceIds": [
+              "ref_b32223cc318e",
+              "ref_ae599763834c",
+              "ref_c5cc4ff842cd",
+              "ref_842bc3255392",
+              "ref_5c2b2a42f0f7",
+              "ref_3a8a889d34dd"
+            ],
+            "factIds": [
+              "ref_13a51fbf436c",
+              "ref_f9038246c77a",
+              "ref_4fbc18a5b9a8"
+            ]
+          },
+          {
+            "text": "已脱敏_ab7618b1e5e1",
+            "findingIds": [],
+            "evidenceIds": [
+              "ref_4eae3032b6ad",
+              "ref_e7c7baf99b1a"
+            ],
+            "factIds": [
+              "ref_62cd24065295",
+              "ref_928ef76f70a7",
+              "ref_d10e2fa7b51d",
+              "ref_266a24f2c2cd"
+            ]
+          }
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "id": "ref_b16d20880a70",
+        "kind": "已脱敏_fce16af3aef9",
+        "value": "已脱敏_950ca6d76688",
+        "evidenceIds": [
+          "ref_98074a8c6450"
+        ],
+        "qualification": "已脱敏_b415d7e134a4"
+      },
+      {
+        "id": "ref_ff5017a71ec9",
+        "kind": "已脱敏_fce16af3aef9",
+        "value": "已脱敏_572c9841e7c0",
+        "evidenceIds": [
+          "ref_98074a8c6450"
+        ],
+        "qualification": "已脱敏_b415d7e134a4"
+      },
+      {
+        "id": "ref_7ce029650808",
+        "kind": "已脱敏_fce16af3aef9",
+        "value": "已脱敏_c1b08640dc99",
+        "evidenceIds": [
+          "ref_57e475ec742c"
+        ],
+        "qualification": "已脱敏_b415d7e134a4"
+      },
+      {
+        "id": "ref_0be769a591f7",
+        "kind": "已脱敏_fce16af3aef9",
+        "value": "已脱敏_c2cf50bfc1fd",
+        "evidenceIds": [
+          "ref_89be2b653ba1",
+          "ref_c5cc4ff842cd"
+        ],
+        "qualification": "已脱敏_b415d7e134a4"
+      },
+      {
+        "id": "ref_41083e171068",
+        "kind": "已脱敏_9da4521caef4",
+        "value": "已脱敏_40c0c22cbb9f",
+        "evidenceIds": [
+          "ref_1557ff89426d"
+        ],
+        "qualification": "已脱敏_68f94665e8a0"
+      },
+      {
+        "id": "ref_7e5aebeba77e",
+        "kind": "已脱敏_9da4521caef4",
+        "value": "已脱敏_9ff43ebf1d43",
+        "evidenceIds": [
+          "ref_1557ff89426d"
+        ],
+        "qualification": "已脱敏_68f94665e8a0"
+      },
+      {
+        "id": "ref_146e768929cc",
+        "kind": "已脱敏_9da4521caef4",
+        "value": "已脱敏_ecd3c935e9bc",
+        "evidenceIds": [
+          "ref_1557ff89426d"
+        ],
+        "qualification": "已脱敏_68f94665e8a0"
+      },
+      {
+        "id": "ref_13a51fbf436c",
+        "kind": "已脱敏_352252d3452b",
+        "value": "已脱敏_a8e739f7e806",
+        "evidenceIds": [
+          "ref_c5cc4ff842cd"
+        ],
+        "qualification": "已脱敏_b415d7e134a4"
+      },
+      {
+        "id": "ref_f9038246c77a",
+        "kind": "已脱敏_352252d3452b",
+        "value": "已脱敏_cd7218237fb0",
+        "evidenceIds": [
+          "ref_b32223cc318e"
+        ],
+        "qualification": "已脱敏_b415d7e134a4"
+      },
+      {
+        "id": "ref_62cd24065295",
+        "kind": "已脱敏_e3d6d0546501",
+        "value": "已脱敏_26eb2a6fc7e5",
+        "evidenceIds": [
+          "ref_4eae3032b6ad"
+        ],
+        "qualification": "已脱敏_b415d7e134a4"
+      },
+      {
+        "id": "ref_928ef76f70a7",
+        "kind": "已脱敏_e3d6d0546501",
+        "value": "已脱敏_b31077464168",
+        "evidenceIds": [
+          "ref_4eae3032b6ad"
+        ],
+        "qualification": "已脱敏_b415d7e134a4"
+      },
+      {
+        "id": "ref_d10e2fa7b51d",
+        "kind": "已脱敏_e3d6d0546501",
+        "value": "已脱敏_dbe8af2cbe56",
+        "evidenceIds": [
+          "ref_e7c7baf99b1a"
+        ],
+        "qualification": "已脱敏_b415d7e134a4"
+      },
+      {
+        "id": "ref_266a24f2c2cd",
+        "kind": "已脱敏_e3d6d0546501",
+        "value": "已脱敏_4a3379e02683",
+        "evidenceIds": [
+          "ref_e7c7baf99b1a"
+        ],
+        "qualification": "已脱敏_b415d7e134a4"
+      },
+      {
+        "id": "ref_4fbc18a5b9a8",
+        "kind": "已脱敏_67d5022a2892",
+        "value": "已脱敏_1abdc49318af",
+        "evidenceIds": [
+          "ref_ae599763834c"
+        ],
+        "qualification": "已脱敏_b415d7e134a4"
+      },
+      {
+        "id": "ref_2fdb51ac1ea3",
+        "kind": "已脱敏_99cb04e24422",
+        "value": "已脱敏_897f8784f866",
+        "evidenceIds": [
+          "ref_5744d89d42e8"
+        ],
+        "qualification": "已脱敏_b415d7e134a4"
+      }
+    ],
+    "recommendation": {
+      "direction": "已脱敏_9b650419db3c",
+      "role": "已脱敏_2b2f0e5d4f40"
+    }
+  }
+}

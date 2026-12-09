@@ -1,0 +1,26 @@
+{
+  "scenario": "已脱敏_20307ddc2954",
+  "sources": [
+    {
+      "path": "已脱敏_806d6e18acbb",
+      "key_f4bdc7657598": "已脱敏_2794ebcd7bfd"
+    },
+    {
+      "path": "已脱敏_972b37e601a5",
+      "key_f4bdc7657598": "已脱敏_fe63ebb5f94c"
+    }
+  ],
+  "status": "已脱敏_90de551e072e",
+  "type": "已脱敏_5be1cc7672a3",
+  "description": "已脱敏_2032351fbd50",
+  "matchMode": "已脱敏_6e523b481b3b",
+  "action": "已脱敏_3847b4ae0a56",
+  "id": "ref_369070df91d8",
+  "version": "已脱敏_759d51a154f2",
+  "resolutionEvidence": {
+    "kind": "已脱敏_e6361ab4e3c9",
+    "path": "已脱敏_972b37e601a5",
+    "reference": "已脱敏_dadcf9cf6b80",
+    "quote": "已脱敏_0c6f8c18266e"
+  }
+}

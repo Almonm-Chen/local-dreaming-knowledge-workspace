@@ -1,0 +1,44 @@
+{
+  "planId": "ref_2c3fda42f9f2",
+  "operationId": "ref_16c69f894ce3",
+  "reviewedKnowledgeIds": [
+    "ref_7ef1ec8dbaee"
+  ],
+  "relations": [
+    {
+      "from": "已脱敏_7ef1ec8dbaee",
+      "to": "已脱敏_d0611bb27bc9",
+      "type": "已脱敏_2923581e437e",
+      "reason": "已脱敏_aac838b7458d",
+      "scope": "已脱敏_2c9e0849833a",
+      "evidence": [
+        {
+          "path": "已脱敏_5fd95a3c5c45",
+          "key_f4bdc7657598": "已脱敏_79781d5e271d"
+        },
+        {
+          "path": "已脱敏_9e0a76e82439",
+          "key_f4bdc7657598": "已脱敏_542bbc3b3263"
+        }
+      ]
+    },
+    {
+      "from": "已脱敏_7ef1ec8dbaee",
+      "to": "已脱敏_b30637786135",
+      "type": "已脱敏_2923581e437e",
+      "reason": "已脱敏_456c0a1f91c4",
+      "scope": "已脱敏_2c9e0849833a",
+      "evidence": [
+        {
+          "path": "已脱敏_5fd95a3c5c45",
+          "key_f4bdc7657598": "已脱敏_79781d5e271d"
+        },
+        {
+          "path": "已脱敏_c1f89f9c5cf2",
+          "key_f4bdc7657598": "已脱敏_7994d9d0c40f"
+        }
+      ]
+    }
+  ],
+  "complete": false
+}

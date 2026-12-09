@@ -1,0 +1,412 @@
+{
+  "id": "ref_226f497928d7",
+  "basicInfo": {
+    "age": 22,
+    "creator_id": "ref_4627dfe03044",
+    "customized_data_list": [
+      {
+        "id": "ref_88b36e58af0c",
+        "name": {
+          "en_us": "",
+          "zh_cn": "已脱敏_3247784223d4"
+        },
+        "object_id": "ref_44473796aa51",
+        "object_type": 3,
+        "value": {
+          "option": {
+            "key": "ref_6b4adf3471ea",
+            "name": {
+              "en_us": "",
+              "zh_cn": "已脱敏_4af3ca8f2a6b"
+            }
+          }
+        }
+      },
+      {
+        "id": "ref_fada48399318",
+        "name": {
+          "en_us": "",
+          "zh_cn": "已脱敏_f3f1d8440b9a"
+        },
+        "object_id": "ref_d47f27e4d083",
+        "object_type": 1,
+        "value": {
+          "content": "已脱敏_203b54db1ade"
+        }
+      },
+      {
+        "id": "ref_840b060740d3",
+        "name": {
+          "en_us": "",
+          "zh_cn": "已脱敏_7e67a13a95a0"
+        },
+        "object_id": "ref_acc46aee7165",
+        "object_type": 1,
+        "value": {
+          "content": "已脱敏_a1865ebd9022"
+        }
+      },
+      {
+        "id": "ref_3a770f4d4be5",
+        "name": {
+          "en_us": "",
+          "zh_cn": "已脱敏_3620634f3359"
+        },
+        "object_id": "ref_38c2ea4f6ef9",
+        "object_type": 12,
+        "value": {
+          "time": "2000-01-01"
+        }
+      },
+      {
+        "id": "ref_d3f57d9fb0fb",
+        "name": {
+          "en_us": "",
+          "zh_cn": "已脱敏_67b866d39db0"
+        },
+        "object_id": "ref_83ee4c631271",
+        "object_type": 1,
+        "value": {
+          "content": "已脱敏_df867c816862"
+        }
+      },
+      {
+        "id": "ref_d6b5608f3162",
+        "name": {
+          "en_us": "",
+          "zh_cn": "已脱敏_66ec7debe2d4"
+        },
+        "object_id": "ref_61e40c8d5132",
+        "object_type": 1,
+        "value": {
+          "content": "已脱敏_dce455284ab0"
+        }
+      },
+      {
+        "id": "ref_3d410c4104df",
+        "name": {
+          "en_us": "",
+          "zh_cn": "已脱敏_2d352847f3ca"
+        },
+        "object_id": "ref_2064e9fcdc51",
+        "object_type": 1,
+        "value": {
+          "content": "已脱敏_39869bbc450b"
+        }
+      },
+      {
+        "id": "ref_a5b7ee5f947b",
+        "name": {
+          "en_us": "",
+          "zh_cn": "已脱敏_559475058eda"
+        },
+        "object_id": "ref_2ebdf1ce7cb5",
+        "object_type": 1,
+        "value": {
+          "content": "已脱敏_fa3bb44a8e67"
+        }
+      },
+      {
+        "id": "ref_f08a3ee8c485",
+        "name": {
+          "en_us": "",
+          "zh_cn": "已脱敏_30a8636a07d9"
+        },
+        "object_id": "ref_61ceabbd9f49",
+        "object_type": 3,
+        "value": {
+          "option": {
+            "key": "ref_2cebf83e1570",
+            "name": {
+              "en_us": "",
+              "zh_cn": "已脱敏_1dd90571c15e"
+            }
+          }
+        }
+      },
+      {
+        "id": "ref_b3106f81109c",
+        "name": {
+          "en_us": "",
+          "zh_cn": "已脱敏_e214f4a452f6"
+        },
+        "object_id": "ref_039e2ccb45d0",
+        "object_type": 3,
+        "value": {
+          "option": {
+            "key": "ref_2cebf83e1570",
+            "name": {
+              "en_us": "",
+              "zh_cn": "已脱敏_1dd90571c15e"
+            }
+          }
+        }
+      },
+      {
+        "id": "ref_1565c68020be",
+        "name": {
+          "en_us": "",
+          "zh_cn": "已脱敏_c313d13744fb"
+        },
+        "object_id": "ref_877105a0395a",
+        "object_type": 3,
+        "value": {
+          "option": {
+            "key": "ref_2cebf83e1570",
+            "name": {
+              "en_us": "",
+              "zh_cn": "已脱敏_1dd90571c15e"
+            }
+          }
+        }
+      },
+      {
+        "id": "ref_164e06352609",
+        "name": {
+          "en_us": "",
+          "zh_cn": "已脱敏_99e5fcf2e29f"
+        },
+        "object_id": "ref_ad77b2d64d15",
+        "object_type": 3,
+        "value": {
+          "option": {
+            "key": "ref_2cebf83e1570",
+            "name": {
+              "en_us": "",
+              "zh_cn": "已脱敏_1dd90571c15e"
+            }
+          }
+        }
+      }
+    ],
+    "email": "已脱敏_8d0221959ef7",
+    "experience_years": 1,
+    "gender": 2,
+    "hometown_city": {
+      "city_code": "已脱敏_dda58439bf37",
+      "en_name": "已脱敏_4fdefca382e8",
+      "zh_name": "已脱敏_5976cc936b5e"
+    },
+    "identification_number": "已脱敏_c5cf78e88d11",
+    "identification_type": 1,
+    "marital_status": 2,
+    "mobile": "已脱敏_1ace3391d45f",
+    "mobile_code": "已脱敏_b1db2f2272c4",
+    "mobile_country_code": "已脱敏_a00b56eea6f0",
+    "modify_time": "已脱敏_48b27b2151a5",
+    "name": "人员0b818e8"
+  },
+  "educationList": [
+    {
+      "degree": 6,
+      "education_type": 2,
+      "end_time": "已脱敏_64dfa6c1b972",
+      "field_of_study": "已脱敏_a1865ebd9022",
+      "id": "ref_dd1c6d49a99f",
+      "school": "已脱敏_b6a2726a02d5",
+      "start_time": "已脱敏_9bee4cf4bb7d",
+      "tag_list": [
+        3
+      ]
+    }
+  ],
+  "careerList": [
+    {
+      "career_type": 2,
+      "company": "已脱敏_a451fd40f7ed",
+      "customized_data_list": [
+        {
+          "id": "ref_9a9474e03db2",
+          "name": {
+            "en_us": "",
+            "zh_cn": "已脱敏_a5c7d457a304"
+          },
+          "object_id": "ref_11b27334407a",
+          "object_type": 1,
+          "value": {
+            "content": "已脱敏_fa3bb44a8e67"
+          }
+        },
+        {
+          "id": "ref_ca056a0befe3",
+          "name": {
+            "en_us": "",
+            "zh_cn": "已脱敏_6f518526f609"
+          },
+          "object_id": "ref_9b1008b8b518",
+          "object_type": 1,
+          "value": {
+            "content": "已脱敏_c95546e4c450"
+          }
+        }
+      ],
+      "end_time": "已脱敏_fc79fc340fbf",
+      "id": "ref_02d0d773a378",
+      "start_time": "已脱敏_64dfa6c1b972",
+      "title": "已脱敏_d05ed2654061"
+    },
+    {
+      "career_type": 1,
+      "company": "已脱敏_69e165260880",
+      "desc": "已脱敏_efddec3d02f8",
+      "end_time": "已脱敏_64dfa6c1b972",
+      "id": "ref_2701711ed1d6",
+      "start_time": "已脱敏_ce65167c30a5",
+      "title": "已脱敏_4157360a9f7c"
+    },
+    {
+      "career_type": 1,
+      "company": "已脱敏_fc482088f9f4",
+      "desc": "已脱敏_ea92a7589717",
+      "end_time": "已脱敏_e5a8811b928e",
+      "id": "ref_2c51fe8e9423",
+      "start_time": "已脱敏_6696f812e450",
+      "title": "已脱敏_909712b91912"
+    }
+  ],
+  "projectList": [],
+  "languageList": [],
+  "customizedDataList": [
+    {
+      "children": [
+        {
+          "id": "ref_890466e61e7a",
+          "name": {
+            "en_us": "已脱敏_9ad000620e06",
+            "zh_cn": "已脱敏_a10a91bb71d5"
+          },
+          "object_id": "ref_457ba970c25b",
+          "object_type": 10,
+          "value": {
+            "content": "已脱敏_2985b83700b1"
+          }
+        }
+      ],
+      "id": "ref_596baaaad9b0",
+      "name": {
+        "en_us": "已脱敏_9ad000620e06",
+        "zh_cn": "已脱敏_a10a91bb71d5"
+      },
+      "object_id": "ref_336a6b0843bd",
+      "object_type": 11
+    },
+    {
+      "children": [
+        {
+          "id": "ref_786391a1f4a9",
+          "name": {
+            "en_us": "",
+            "zh_cn": "已脱敏_f90dd3ee2fb8"
+          },
+          "object_id": "ref_55398a6afb0d",
+          "object_type": 1,
+          "value": {
+            "content": "已脱敏_cc3644958b75"
+          }
+        },
+        {
+          "id": "ref_5ddd920a4ff0",
+          "name": {
+            "en_us": "",
+            "zh_cn": "已脱敏_edae8bce7c63"
+          },
+          "object_id": "ref_940300072541",
+          "object_type": 1,
+          "value": {
+            "content": "已脱敏_8dbe34148743"
+          }
+        },
+        {
+          "id": "ref_f472d564ecb2",
+          "name": {
+            "en_us": "",
+            "zh_cn": "已脱敏_446fcc563267"
+          },
+          "object_id": "ref_908020a28375",
+          "object_type": 1,
+          "value": {
+            "content": "已脱敏_45e14eb45338"
+          }
+        },
+        {
+          "id": "ref_e17c81ddb9a7",
+          "name": {
+            "en_us": "",
+            "zh_cn": "已脱敏_83ee4d360b68"
+          },
+          "object_id": "ref_b124e896e5fd",
+          "object_type": 1,
+          "value": {
+            "content": "已脱敏_92a6ff9ed8ad"
+          }
+        },
+        {
+          "id": "ref_e2f318cabd85",
+          "name": {
+            "en_us": "",
+            "zh_cn": "已脱敏_78cd4673d9fa"
+          },
+          "object_id": "ref_9f691545ed34",
+          "object_type": 1,
+          "value": {
+            "content": "已脱敏_0cbbc2ad0090"
+          }
+        }
+      ],
+      "id": "ref_952c9b092534",
+      "name": {
+        "en_us": "",
+        "zh_cn": "已脱敏_4047f12d3263"
+      },
+      "object_id": "ref_4d90f0a09998",
+      "object_type": 11
+    },
+    {
+      "children": [
+        {
+          "id": "ref_24b070f45670",
+          "name": {
+            "en_us": "",
+            "zh_cn": "已脱敏_110ef1d41ff7"
+          },
+          "object_id": "ref_bffb4156ac5e",
+          "object_type": 2,
+          "value": {
+            "content": "已脱敏_556a6dc1719d"
+          }
+        }
+      ],
+      "id": "ref_76fe0ba30089",
+      "name": {
+        "en_us": "",
+        "zh_cn": "已脱敏_b0270970030a"
+      },
+      "object_id": "ref_ae633eaf1aad",
+      "object_type": 11
+    }
+  ],
+  "resumeSourceList": [
+    {
+      "en_name": "已脱敏_3b6a51205823",
+      "id": "ref_2b3bb0f0f4f6",
+      "zh_name": "已脱敏_58938d2f2f44"
+    },
+    {
+      "en_name": "已脱敏_737a3fb22957",
+      "id": "ref_3e21a46198a2",
+      "zh_name": "已脱敏_dba9170ab745"
+    }
+  ],
+  "firstDegree": 3,
+  "topDegree": 6,
+  "isInAgencyPeriod": false,
+  "isOnboarded": false,
+  "resumeAttachmentList": [
+    {
+      "id": "ref_c78c10989fe7",
+      "name": "已脱敏_73532b1474a0",
+      "mime": "已脱敏_1463009ac4fd",
+      "createTime": "已脱敏_c6c32f94734a"
+    }
+  ]
+}

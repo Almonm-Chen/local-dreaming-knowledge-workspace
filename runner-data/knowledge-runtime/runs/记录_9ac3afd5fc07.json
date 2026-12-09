@@ -1,0 +1,24 @@
+{
+  "taskId": "ref_c61fd6308463",
+  "verifiedAt": "2000-01-01T00:00:00Z",
+  "automationId": "ref_85db0792ff8b",
+  "name": "已脱敏_894c6d44fa30",
+  "calendarSources": [
+    "已脱敏_df58fef47c39",
+    "已脱敏_a9527d4ee6a4"
+  ],
+  "calendarImplementation": "已脱敏_5fe0139e7c7f",
+  "key_32000239a433": "已脱敏_cdd316aeb7b2",
+  "actualExecution": "已脱敏_39f7c1e42fc8",
+  "schedulerMechanism": "已脱敏_44e63f3528c4",
+  "checkedDates": {
+    "key_c18ebbf9fb37": "已脱敏_cb9552c8fe1c",
+    "key_138d6ade4389": "已脱敏_cb9552c8fe1c",
+    "key_653124e8e2e8": "已脱敏_9cee26198249",
+    "key_53ed342d0235": "已脱敏_9cee26198249",
+    "key_41c876bdf75d": "已脱敏_cb9552c8fe1c",
+    "key_53f6d9b9175d": "已脱敏_cb9552c8fe1c",
+    "key_5047b99a00a5": "已脱敏_9cee26198249"
+  },
+  "businessWrites": false
+}

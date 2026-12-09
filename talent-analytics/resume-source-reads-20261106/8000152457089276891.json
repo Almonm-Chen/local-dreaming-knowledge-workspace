@@ -1,0 +1,150 @@
+{
+  "applicationId": "ref_8aa8aea65bdb",
+  "talentId": "ref_8a22d6e04f73",
+  "standardResume": {
+    "id": "ref_8a22d6e04f73",
+    "basicInfo": {
+      "age": 24,
+      "creator_id": "ref_4627dfe03044",
+      "email": "已脱敏_22a322fa17b5",
+      "experience_years": 1,
+      "mobile": "已脱敏_b0d4003d332e",
+      "mobile_code": "已脱敏_b1db2f2272c4",
+      "mobile_country_code": "已脱敏_a00b56eea6f0",
+      "modify_time": "已脱敏_2cc438a13518",
+      "name": "人员efb304b",
+      "preferred_city_list": [
+        {
+          "city_code": "已脱敏_a6c1e9e89d22",
+          "en_name": "已脱敏_73b31e9f1203",
+          "zh_name": "已脱敏_b8cbccf092b8"
+        }
+      ]
+    },
+    "educationList": [
+      {
+        "degree": 6,
+        "end_time": "已脱敏_64dfa6c1b972",
+        "field_of_study": "已脱敏_7c2aacf44643",
+        "id": "ref_6064c49867b0",
+        "school": "已脱敏_d1245a32356c",
+        "start_time": "已脱敏_9bee4cf4bb7d",
+        "tag_list": [
+          2,
+          3
+        ]
+      }
+    ],
+    "careerList": [
+      {
+        "career_type": 2,
+        "company": "已脱敏_bb09b4ef0888",
+        "desc": "已脱敏_89abac90aa16",
+        "end_time": "已脱敏_762979c86d8a",
+        "id": "ref_dbfe94a99636",
+        "start_time": "已脱敏_64dfa6c1b972",
+        "title": "已脱敏_e1d968557230"
+      }
+    ],
+    "projectList": [
+      {
+        "desc": "已脱敏_18e377e798ec",
+        "end_time": "已脱敏_57e6e93f9f15",
+        "id": "ref_f0ef4b80be85",
+        "name": "已脱敏_e5007adf709a",
+        "role": "已脱敏_3a847e48826c",
+        "start_time": "已脱敏_762979c86d8a"
+      },
+      {
+        "desc": "已脱敏_a701977cba34",
+        "end_time": "已脱敏_e5a8811b928e",
+        "id": "ref_9ee87eeb5aa6",
+        "name": "已脱敏_fb19e756f7c7",
+        "role": "已脱敏_c39db50f142c",
+        "start_time": "已脱敏_dcebb60cb434"
+      },
+      {
+        "desc": "已脱敏_61f73c13447c",
+        "end_time": "已脱敏_4aa13d71c96c",
+        "id": "ref_7e8197e0454a",
+        "name": "已脱敏_c9f569957e49",
+        "role": "已脱敏_c39db50f142c",
+        "start_time": "已脱敏_6696f812e450"
+      },
+      {
+        "desc": "已脱敏_15fadf406ed0",
+        "id": "ref_4446fb1f2bec",
+        "name": "已脱敏_f6b817de17b1",
+        "role": ""
+      }
+    ],
+    "languageList": [
+      {
+        "id": "ref_3557e33c1c35",
+        "language": 1,
+        "proficiency": 1
+      }
+    ],
+    "customizedDataList": [
+      {
+        "children": [
+          {
+            "id": "ref_39ff87e5ef1c",
+            "name": {
+              "en_us": "已脱敏_9ad000620e06",
+              "zh_cn": "已脱敏_a10a91bb71d5"
+            },
+            "object_id": "ref_457ba970c25b",
+            "object_type": 10,
+            "value": {}
+          }
+        ],
+        "id": "ref_0f92faf93dd9",
+        "name": {
+          "en_us": "已脱敏_9ad000620e06",
+          "zh_cn": "已脱敏_a10a91bb71d5"
+        },
+        "object_id": "ref_336a6b0843bd",
+        "object_type": 11
+      }
+    ],
+    "resumeSourceList": [
+      {
+        "en_name": "已脱敏_3b6a51205823",
+        "id": "ref_2b3bb0f0f4f6",
+        "zh_name": "已脱敏_58938d2f2f44"
+      }
+    ],
+    "firstDegree": 3,
+    "topDegree": 6,
+    "isInAgencyPeriod": false,
+    "isOnboarded": false,
+    "resumeAttachmentList": [
+      {
+        "id": "ref_1cf7f4bf052d",
+        "name": "已脱敏_5d72dfb8c5bd",
+        "mime": "已脱敏_1463009ac4fd",
+        "createTime": "已脱敏_58e8781a43aa"
+      }
+    ]
+  },
+  "attachments": [
+    {
+      "id": "ref_1cf7f4bf052d",
+      "name": "已脱敏_5d72dfb8c5bd",
+      "mime": "已脱敏_1463009ac4fd",
+      "createTime": "已脱敏_58e8781a43aa",
+      "previewHttpStatus": 200,
+      "previewCode": 0,
+      "previewMsg": "ok",
+      "hasPreviewUrl": true,
+      "textExtraction": {
+        "status": "已脱敏_d53afff852a4",
+        "reason": "已脱敏_2e9c420ad590",
+        "name": "已脱敏_5d72dfb8c5bd",
+        "mime": "已脱敏_1463009ac4fd"
+      }
+    }
+  ],
+  "missing": []
+}

@@ -1,0 +1,623 @@
+{
+  "schemaVersion": 1,
+  "taskId": "ref_688ce94aaf62",
+  "generatedAt": "2000-01-01T00:00:00Z",
+  "plannedAt": "2000-01-01T00:00:00Z",
+  "startedAt": "2000-01-01T00:00:00Z",
+  "delaySeconds": 429.677484,
+  "elapsedSeconds": 200442253725561,
+  "wallElapsedSeconds": 228241895688699,
+  "excludedPauseSeconds": 187324081699490,
+  "activeSegments": [
+    {
+      "start": "2000-01-01T00:00:00Z",
+      "end": "2000-01-01T00:00:00Z",
+      "basis": "已脱敏_36a65a773630"
+    },
+    {
+      "start": "2000-01-01T00:00:00Z",
+      "end": null,
+      "basis": "已脱敏_976de800ef0a"
+    }
+  ],
+  "budgetSeconds": 46789718090580,
+  "reserveSeconds": 300,
+  "processingStopBy": "2000-01-01T00:00:00Z",
+  "deadline": "2000-01-01T00:00:00Z",
+  "baselineGroups": 372,
+  "finishedGroups": 376,
+  "kindCounts": {
+    "key_61ce41861ec4": {
+      "finished": 296,
+      "synthesized": 6,
+      "indexed_only": 290,
+      "readBytes": 228614044511732,
+      "remaining": 0,
+      "remainingBytes": 0
+    },
+    "key_8d7b7a2debb4": {
+      "finished": 6,
+      "synthesized": 0,
+      "indexed_only": 6,
+      "readBytes": 242143295806555,
+      "remaining": 0,
+      "remainingBytes": 0
+    },
+    "key_c7b7ec4f3e1d": {
+      "finished": 27,
+      "synthesized": 4,
+      "indexed_only": 23,
+      "readBytes": 56382619658346,
+      "remaining": 0,
+      "remainingBytes": 0
+    },
+    "key_1be317d7be67": {
+      "finished": 47,
+      "synthesized": 7,
+      "indexed_only": 40,
+      "readBytes": 37518907969836,
+      "remaining": 0,
+      "remainingBytes": 0
+    }
+  },
+  "finishedBaselineGroups": 372,
+  "additionalProcessedGroups": 4,
+  "contentSubtypeCounts": {
+    "key_8d7b7a2debb4": 6,
+    "key_5df9d044fa76": 72,
+    "key_fa2a46aa66d3": 56,
+    "key_6d4f607bb705": 119,
+    "key_31677af51ce0": 22,
+    "key_3ae922c7127b": 23,
+    "JD": 3,
+    "key_dc5ae52b7c82": 32,
+    "key_b92100200fc4": 4,
+    "key_5f3b907bd9ea": 39
+  },
+  "calibration": {
+    "boundaryAt": "2000-01-01T00:00:00Z",
+    "recordedAt": "2000-01-01T00:00:00Z",
+    "counts": {
+      "key_8d7b7a2debb4": {
+        "fullyRead": 3,
+        "synthesized": 0,
+        "indexed_only": 3,
+        "bytes": 21293382262605
+      },
+      "key_61ce41861ec4": {
+        "fullyRead": 60,
+        "synthesized": 5,
+        "indexed_only": 55,
+        "bytes": 44443017236939
+      },
+      "key_1be317d7be67": {
+        "fullyRead": 35,
+        "synthesized": 7,
+        "indexed_only": 28,
+        "bytes": 202700798548293
+      },
+      "key_c7b7ec4f3e1d": {
+        "fullyRead": 27,
+        "synthesized": 4,
+        "indexed_only": 23,
+        "bytes": 56382619658346
+      }
+    },
+    "elapsedSeconds": 45505817201388,
+    "activeSegments": [
+      {
+        "start": "2000-01-01T00:00:00Z",
+        "end": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_36a65a773630"
+      },
+      {
+        "start": "2000-01-01T00:00:00Z",
+        "end": null,
+        "basis": "已脱敏_976de800ef0a"
+      }
+    ],
+    "note": "已脱敏_6d8bdff2dd75"
+  },
+  "singleKindBatchRates": {
+    "key_1be317d7be67": {
+      "groups": 21,
+      "seconds": 500.0000000000002,
+      "batches": [
+        "已脱敏_3a1d85744ace",
+        "已脱敏_107cb1b00366",
+        "已脱敏_32cebe21827f",
+        "已脱敏_af54eaf88a55",
+        "已脱敏_1def7fb6e2fb"
+      ],
+      "groupsPerHour": 151.19999999999993
+    },
+    "key_c7b7ec4f3e1d": {
+      "groups": 27,
+      "seconds": 457.99999999999994,
+      "batches": [
+        "已脱敏_e42f3fe89e27",
+        "已脱敏_8fa2f11a2ebe",
+        "已脱敏_9568398df9f7",
+        "已脱敏_8200814da864",
+        "已脱敏_fa8f3c1f8ef7",
+        "已脱敏_ce5a08da3ba7",
+        "已脱敏_19e583033cf4"
+      ],
+      "groupsPerHour": 212.2270742358079
+    },
+    "key_61ce41861ec4": {
+      "groups": 249,
+      "seconds": 70525134598448,
+      "batches": [
+        "已脱敏_ee44ce7b3822",
+        "已脱敏_75f8f5218810",
+        "已脱敏_bf05f698eed3",
+        "已脱敏_0116a80efcc7",
+        "已脱敏_108114b1d26a",
+        "已脱敏_1743aec0fb56",
+        "已脱敏_26db0b77ff1c",
+        "已脱敏_052011f78805",
+        "已脱敏_039432ae2804",
+        "已脱敏_266835c7e164"
+      ],
+      "groupsPerHour": 793.2743362831859
+    },
+    "key_8d7b7a2debb4": {
+      "groups": 1,
+      "seconds": 104.0,
+      "batches": [
+        "已脱敏_21d9e605f29f"
+      ],
+      "groupsPerHour": 34.61538461538462
+    }
+  },
+  "batchIntervals": [
+    {
+      "name": "已脱敏_b428078190bf",
+      "seconds": 104.322516,
+      "delta": {
+        "key_8d7b7a2debb4": 3,
+        "key_61ce41861ec4": 3
+      },
+      "note": "已脱敏_642b8cab09b8"
+    },
+    {
+      "name": "已脱敏_3a1d85744ace",
+      "seconds": 245.0,
+      "delta": {
+        "key_1be317d7be67": 2
+      },
+      "note": "已脱敏_d79e72f072a9"
+    },
+    {
+      "name": "已脱敏_e42f3fe89e27",
+      "seconds": 40.0,
+      "delta": {
+        "key_c7b7ec4f3e1d": 3
+      },
+      "note": "已脱敏_432b7bb75561"
+    },
+    {
+      "name": "已脱敏_ee44ce7b3822",
+      "seconds": 62.0,
+      "delta": {
+        "key_61ce41861ec4": 4
+      },
+      "note": "已脱敏_23388b5ec38e"
+    },
+    {
+      "name": "已脱敏_107cb1b00366",
+      "seconds": 51.0,
+      "delta": {
+        "key_1be317d7be67": 7
+      },
+      "note": "已脱敏_99dd1cd44fe5"
+    },
+    {
+      "name": "已脱敏_8fa2f11a2ebe",
+      "seconds": 51.99999999999994,
+      "delta": {
+        "key_c7b7ec4f3e1d": 3
+      },
+      "note": "已脱敏_86135fe8bcff"
+    },
+    {
+      "name": "已脱敏_32cebe21827f",
+      "seconds": 53.0,
+      "delta": {
+        "key_1be317d7be67": 3
+      },
+      "note": "已脱敏_683c9b301785"
+    },
+    {
+      "name": "已脱敏_75f8f5218810",
+      "seconds": 21.0,
+      "delta": {
+        "key_61ce41861ec4": 3
+      },
+      "note": "已脱敏_25b4ead8d907"
+    },
+    {
+      "name": "已脱敏_bf05f698eed3",
+      "seconds": 58.0,
+      "delta": {
+        "key_61ce41861ec4": 14
+      },
+      "note": "已脱敏_fea976c3e7d4"
+    },
+    {
+      "name": "已脱敏_c41baaeddf3f",
+      "seconds": 66.0,
+      "delta": {
+        "key_61ce41861ec4": 6,
+        "key_1be317d7be67": 8
+      },
+      "note": "已脱敏_95c7e6f9cb9a"
+    },
+    {
+      "name": "已脱敏_9568398df9f7",
+      "seconds": 35.0,
+      "delta": {
+        "key_c7b7ec4f3e1d": 3
+      },
+      "note": "已脱敏_4dc28c41beb9"
+    },
+    {
+      "name": "已脱敏_8200814da864",
+      "seconds": 67.0,
+      "delta": {
+        "key_c7b7ec4f3e1d": 6
+      },
+      "note": "已脱敏_86852fe380ce"
+    },
+    {
+      "name": "已脱敏_fa8f3c1f8ef7",
+      "seconds": 38.0,
+      "delta": {
+        "key_c7b7ec4f3e1d": 2
+      },
+      "note": "已脱敏_a7c5a1a538ba"
+    },
+    {
+      "name": "已脱敏_ce5a08da3ba7",
+      "seconds": 158.0,
+      "delta": {
+        "key_c7b7ec4f3e1d": 6
+      },
+      "note": "已脱敏_cc5b3b32d4fb"
+    },
+    {
+      "name": "已脱敏_19e583033cf4",
+      "seconds": 68.0,
+      "delta": {
+        "key_c7b7ec4f3e1d": 4
+      },
+      "note": "已脱敏_a8b61b539b1f"
+    },
+    {
+      "name": "已脱敏_fc18492f3228",
+      "seconds": 160.0,
+      "delta": {
+        "key_61ce41861ec4": 8,
+        "key_1be317d7be67": 10
+      },
+      "note": "已脱敏_342a9bc7e016"
+    },
+    {
+      "name": "已脱敏_0116a80efcc7",
+      "seconds": 179.0,
+      "delta": {
+        "key_61ce41861ec4": 11
+      },
+      "note": "已脱敏_ab042a17d091"
+    },
+    {
+      "name": "已脱敏_659e12fc05fd",
+      "seconds": 254.0,
+      "delta": {
+        "key_61ce41861ec4": 11,
+        "key_1be317d7be67": 3
+      },
+      "note": "已脱敏_8e60199ae510"
+    },
+    {
+      "name": "已脱敏_af54eaf88a55",
+      "seconds": 40.0,
+      "delta": {
+        "key_1be317d7be67": 2
+      },
+      "note": "已脱敏_b6aeb582b96c"
+    },
+    {
+      "name": "已脱敏_d172ec671cd3",
+      "seconds": 59.0,
+      "delta": {},
+      "note": "已脱敏_7920d8555540"
+    },
+    {
+      "name": "已脱敏_37e710095b5d",
+      "seconds": 221.0,
+      "delta": {
+        "key_8d7b7a2debb4": 2,
+        "key_61ce41861ec4": 19,
+        "key_1be317d7be67": 5
+      },
+      "note": "已脱敏_8293e909901d"
+    },
+    {
+      "name": "已脱敏_1def7fb6e2fb",
+      "seconds": 111.00000000000023,
+      "delta": {
+        "key_1be317d7be67": 7
+      },
+      "note": "已脱敏_2984f393307b"
+    },
+    {
+      "name": "已脱敏_108114b1d26a",
+      "seconds": 75.0,
+      "delta": {
+        "key_61ce41861ec4": 3
+      },
+      "note": "已脱敏_65c85a3760d5"
+    },
+    {
+      "name": "已脱敏_1743aec0fb56",
+      "seconds": 114.0,
+      "delta": {
+        "key_61ce41861ec4": 60
+      },
+      "note": "已脱敏_9036bd36a22a"
+    },
+    {
+      "name": "已脱敏_26db0b77ff1c",
+      "seconds": 50.0,
+      "delta": {
+        "key_61ce41861ec4": 33
+      },
+      "note": "已脱敏_fe865e1737b5"
+    },
+    {
+      "name": "已脱敏_052011f78805",
+      "seconds": 132.0,
+      "delta": {
+        "key_61ce41861ec4": 30
+      },
+      "note": "已脱敏_43a57dc0fd60"
+    },
+    {
+      "name": "已脱敏_039432ae2804",
+      "seconds": 125.0,
+      "delta": {
+        "key_61ce41861ec4": 41
+      },
+      "note": "已脱敏_c92b13818d7a"
+    },
+    {
+      "name": "已脱敏_266835c7e164",
+      "seconds": 314.0,
+      "delta": {
+        "key_61ce41861ec4": 50
+      },
+      "note": "已脱敏_548736a93762"
+    },
+    {
+      "name": "已脱敏_21d9e605f29f",
+      "seconds": 104.0,
+      "delta": {
+        "key_8d7b7a2debb4": 1
+      },
+      "note": "已脱敏_041f8c99b422"
+    }
+  ],
+  "knowledgeAdded": [
+    "已脱敏_87759ba0bcb3",
+    "已脱敏_47d1ee1d1218"
+  ],
+  "knowledgeUpdated": [
+    "已脱敏_3e8dc1078019",
+    "已脱敏_7ef1ec8dbaee",
+    "已脱敏_d3ddb9886db5"
+  ],
+  "newRelationCandidates": {
+    "key_2a40efd1b8c0": {
+      "from": "已脱敏_87759ba0bcb3",
+      "targetHint": "已脱敏_3e8dc1078019",
+      "status": "pending",
+      "reason": "已脱敏_474588946f70",
+      "createdAt": "2000-01-01T00:00:00Z"
+    },
+    "key_f8e415b3ae42": {
+      "from": "已脱敏_87759ba0bcb3",
+      "targetHint": "已脱敏_1b4e59c797c5",
+      "status": "pending",
+      "reason": "已脱敏_474588946f70",
+      "createdAt": "2000-01-01T00:00:00Z"
+    },
+    "key_3ed05af8ec1b": {
+      "from": "已脱敏_47d1ee1d1218",
+      "targetHint": "已脱敏_d3ddb9886db5",
+      "status": "pending",
+      "reason": "已脱敏_474588946f70",
+      "createdAt": "2000-01-01T00:00:00Z"
+    },
+    "key_f9c382a801ef": {
+      "from": "已脱敏_47d1ee1d1218",
+      "targetHint": "已脱敏_87759ba0bcb3",
+      "status": "pending",
+      "reason": "已脱敏_474588946f70",
+      "createdAt": "2000-01-01T00:00:00Z"
+    }
+  },
+  "pendingChecks": [
+    {
+      "id": "ref_87720d77c4ab",
+      "type": "已脱敏_0fe6b3e4bbbb",
+      "sources": [
+        "已脱敏_93a6fda9194a",
+        "已脱敏_345831f38a5d"
+      ],
+      "issue": "已脱敏_0eb50d1f1e97",
+      "action": "已脱敏_e2fc3bd6cd35"
+    },
+    {
+      "id": "ref_5005bc909bdf",
+      "type": "已脱敏_756165a29a7c",
+      "sources": [
+        "已脱敏_5788cb52a1e9",
+        "已脱敏_2c116417af20"
+      ],
+      "issue": "已脱敏_4436daf53bc9",
+      "action": "已脱敏_a39e4097009c"
+    },
+    {
+      "sourceId": "ref_256745abe5b0",
+      "sourcePath": "已脱敏_6c963756434a",
+      "issue": "已脱敏_01a7abd27cba",
+      "action": "已脱敏_4c5fbbd6c71d"
+    }
+  ],
+  "historicalQualityNotes": [
+    {
+      "sourceId": "ref_e2093b684a71",
+      "finding": "已脱敏_9f3158c05678",
+      "action": "已脱敏_3456e186ed9a"
+    },
+    {
+      "sourceId": "ref_f356fbb3dc89",
+      "finding": "已脱敏_4fbb84fb124a",
+      "action": "已脱敏_f4909a248978"
+    },
+    {
+      "sourceId": "ref_c43fb042391f",
+      "issue": "已脱敏_de6cafbc24d0",
+      "action": "已脱敏_53f0f9be146e"
+    },
+    {
+      "sourceId": "ref_0f95ff8e00b6",
+      "sourcePath": "已脱敏_4e419b5c73a3",
+      "issue": "已脱敏_fd7ea2cf4af6",
+      "action": "已脱敏_052f02ce8b5e"
+    },
+    {
+      "sourceId": "ref_b7620011d608",
+      "sourcePath": "已脱敏_2609f8295b49",
+      "issue": "已脱敏_79f646ff913c",
+      "action": "已脱敏_acbbd2ff4a5f"
+    },
+    {
+      "sourceId": "ref_2221cf47cdbc",
+      "sourcePath": "已脱敏_6ca778cbf791",
+      "issue": "已脱敏_3eecb36c9b2e",
+      "action": "已脱敏_24cdf0b03dc7"
+    },
+    {
+      "sourceId": "ref_4e2964489421",
+      "sourcePath": "已脱敏_9ad078cbd94a",
+      "issue": "已脱敏_790c8f3aacc8",
+      "action": "已脱敏_b76caa147704"
+    }
+  ],
+  "operationalFailures": [
+    {
+      "type": "已脱敏_64c6d90b291a",
+      "status": "已脱敏_8b51bf5db43a",
+      "scope": "已脱敏_942133d568d3",
+      "count": "已脱敏_8554757ae3aa"
+    },
+    {
+      "type": "已脱敏_ddfc9ff173ff",
+      "status": "已脱敏_8b51bf5db43a",
+      "scope": "已脱敏_bebb1486b1a0"
+    },
+    {
+      "at": "2000-01-01T00:00:00Z",
+      "type": "已脱敏_75aa5a2c0c12",
+      "detail": "已脱敏_c63c95c16334",
+      "recovered": true
+    }
+  ],
+  "remainingBaselineGroups": 0,
+  "remainingBaselineIds": [],
+  "currentQueueTotal": 0,
+  "estimate": {
+    "calibrationGroupsPerHour": 250,
+    "calibrationBytesPerHour": 223743012180881,
+    "remainingByCountSeconds": 0.0,
+    "remainingByBytesSeconds": 0.0,
+    "planningRangeSeconds": [
+      0.0,
+      0.0
+    ],
+    "meaning": "已脱敏_f8250fcd9659"
+  },
+  "verification": {
+    "valid": true,
+    "failures": [],
+    "indexedSources": 488,
+    "knowledgeRecords": 13,
+    "reusable": 3,
+    "pending": 10,
+    "relationWarnings": [],
+    "activeRelations": 10,
+    "reliabilitySchema": 3,
+    "activeRelationStoreUnchangedFromStart": true,
+    "coreScriptsUnchangedFromStart": {
+      "key_8ed1cf6df70c": true,
+      "key_b19f9f8bca90": true,
+      "key_ff9d55fd9811": true
+    },
+    "sourceIntegrity": {
+      "checkedAt": "2000-01-01T00:00:00Z",
+      "initialIndexedPathsChecked": 484,
+      "originalChanges": [],
+      "completedGroups": 376,
+      "unconfirmed": [],
+      "partialReadCoverageGaps": [],
+      "meaning": "已脱敏_0f5546c19a00"
+    }
+  },
+  "sourceIntegrity": {
+    "checkedAt": "2000-01-01T00:00:00Z",
+    "initialIndexedPathsChecked": 484,
+    "originalChanges": [],
+    "completedGroups": 376,
+    "unconfirmed": [],
+    "partialReadCoverageGaps": [],
+    "meaning": "已脱敏_0f5546c19a00"
+  },
+  "evaluation": {
+    "status": "已脱敏_af5ecebf0635",
+    "runAt": "2000-01-01T00:00:00Z",
+    "executedIds": [
+      "ref_0a34469a3918",
+      "ref_8cfb330f7215",
+      "ref_1b2a3cc50aad",
+      "ref_0fd853eed3ad",
+      "ref_6b4372b74fac",
+      "ref_41a21da808e8",
+      "ref_93c4803db400",
+      "ref_f9a6868499a1",
+      "ref_b77574dfffdb",
+      "ref_fc41e1c07471",
+      "ref_dea0d4d42047",
+      "ref_496521e3f460"
+    ],
+    "remainingIds": [],
+    "counts": {
+      "passed": 12,
+      "failed": 0,
+      "pending": 0
+    },
+    "seconds": 6.829,
+    "meaning": "已脱敏_a66811099ef2"
+  },
+  "effect": "unknown",
+  "limits": [
+    "已脱敏_fef2e75fc0c2",
+    "已脱敏_47cb1afa3d43",
+    "已脱敏_b793c68fcfdf",
+    "已脱敏_a0bccfa8970a",
+    "已脱敏_38f323722e43"
+  ],
+  "reportPath": "已脱敏_5458999c473b"
+}

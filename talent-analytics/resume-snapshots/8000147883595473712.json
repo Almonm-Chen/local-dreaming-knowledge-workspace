@@ -1,0 +1,78 @@
+{
+  "applicationId": "ref_867fd52d2330",
+  "talentId": "ref_20d7f1de08d5",
+  "observedAt": "2000-01-01T00:00:00Z",
+  "source": "ref_07092a580ea2",
+  "educationList": [
+    {
+      "degree": 6,
+      "end_time": "已脱敏_9cff3948f238",
+      "field_of_study": "已脱敏_df504ed86d1f",
+      "id": "ref_287315addfc8",
+      "school": "已脱敏_9d7bf46590e3",
+      "start_time": "已脱敏_62cef1b7a0f7",
+      "tag_list": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "careerList": [
+    {
+      "career_type": 2,
+      "company": "已脱敏_e7b9788b97e3",
+      "desc": "已脱敏_955d1de3191d",
+      "end_time": "已脱敏_c3190b629f19",
+      "id": "ref_95d034804e00",
+      "start_time": "已脱敏_1defcd2de85a",
+      "title": "已脱敏_328648a024df"
+    },
+    {
+      "career_type": 2,
+      "company": "已脱敏_64a3f910b950",
+      "desc": "已脱敏_4ffa0019dae8",
+      "end_time": "已脱敏_acfed11a2288",
+      "id": "ref_8090ac99bd5b",
+      "start_time": "已脱敏_6696f812e450",
+      "title": "已脱敏_1e19ed9d8da9"
+    },
+    {
+      "career_type": 2,
+      "company": "已脱敏_e59bb378a392",
+      "desc": "已脱敏_b28f89d6f5c9",
+      "end_time": "已脱敏_9bd820195eeb",
+      "id": "ref_c08e90203a3c",
+      "start_time": "已脱敏_461e526a0f52",
+      "title": "已脱敏_d066b24fb930"
+    },
+    {
+      "career_type": 2,
+      "company": "已脱敏_c04b6835922d",
+      "desc": "已脱敏_b08ed0a5e771",
+      "end_time": "已脱敏_474572bec21b",
+      "id": "ref_303c7c8525b1",
+      "start_time": "已脱敏_a5b00dc380f6",
+      "title": "已脱敏_328648a024df"
+    },
+    {
+      "career_type": 2,
+      "company": "已脱敏_c04b6835922d",
+      "desc": "已脱敏_8d1d58f6f206",
+      "end_time": "已脱敏_6fdd8282e6f9",
+      "id": "ref_61c7bc8ce790",
+      "start_time": "已脱敏_112df61795c2",
+      "title": "已脱敏_a6665cac1dcd"
+    },
+    {
+      "career_type": 2,
+      "company": "已脱敏_c04b6835922d",
+      "desc": "已脱敏_0107e9ab4976",
+      "end_time": "已脱敏_d12118be9b71",
+      "id": "ref_91f9978ad37d",
+      "start_time": "已脱敏_f6c505585a25",
+      "title": "已脱敏_181b9906f622"
+    }
+  ],
+  "missing": []
+}

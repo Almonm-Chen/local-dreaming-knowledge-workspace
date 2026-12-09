@@ -1,0 +1,81 @@
+{
+  "runId": "ref_c83aa92c4812",
+  "startedAt": "2000-01-01T00:00:00Z",
+  "endedAt": "2000-01-01T00:00:00Z",
+  "indexedOnlySourceGroups": 8,
+  "newKnowledge": 0,
+  "sourceConflictAdded": "已脱敏_b3f47b7df7cd",
+  "conversationsChecked": 4,
+  "turnsRead": 13,
+  "fullyReviewedThreadsThisRun": 2,
+  "partialThreadsThisRun": 2,
+  "newMinimalExcerpts": 2,
+  "pendingFiles": 50,
+  "conversationStatus": {
+    "discoveredThreads": 68,
+    "eligibleThreads": 56,
+    "reviewedThreads": 3,
+    "pendingThreads": 53,
+    "inaccessibleThreads": 0,
+    "needsScope": 12,
+    "verifiedTurns": 18,
+    "sourceCandidates": 4,
+    "distinctExcerptGroups": 4,
+    "candidateMaterialProgress": {
+      "pending": 0,
+      "indexed_only": 3,
+      "synthesized": 1,
+      "not_scanned": 0
+    },
+    "knowledgeRecordsFromConversations": 1,
+    "coverage": "已脱敏_d46eddc58728",
+    "discoveryErrors": []
+  },
+  "weekly": {
+    "status": "已脱敏_86f786cfb997",
+    "nextDueDate": "2000-01-01",
+    "lastProductionWeek": "已脱敏_64cdfdbdcaf4"
+  },
+  "verification": {
+    "valid": true,
+    "failures": [],
+    "indexedSources": 586,
+    "knowledgeRecords": 15,
+    "reusable": 4,
+    "pending": 11,
+    "relationWarnings": [],
+    "activeRelations": 10,
+    "reliabilitySchema": 3,
+    "closureSchema": 4,
+    "conversationIntakeSchema": 1
+  },
+  "tracePending": 0,
+  "effect": "unknown",
+  "unknownInitialSeconds": 25.106,
+  "explicitPauseSeconds": 0,
+  "recoveredInputFailures": [
+    "已脱敏_d0d477a71bef",
+    "已脱敏_66a7e0f265f8",
+    "已脱敏_6f8eb15863f5",
+    "已脱敏_3102d06ca559",
+    "已脱敏_108395e6712c"
+  ],
+  "retainedGaps": [
+    "已脱敏_379045b7d665",
+    "已脱敏_65f971a41442",
+    "已脱敏_bbe680b7e67f"
+  ],
+  "readCheckpoints": {
+    "knowledge": {
+      "nextCursor": "ref_1c077bad6ff0"
+    },
+    "luoNextCursor": "ref_41715a0dccc9"
+  },
+  "backupBeforeCompletion": {
+    "path": "已脱敏_8b33f824cfb2",
+    "key_f4bdc7657598": "已脱敏_76928c061c5c",
+    "createdAt": "2000-01-01T00:00:00Z"
+  },
+  "backupZipTest": "已脱敏_1cb675939222",
+  "note": "已脱敏_06e8cee1e73f"
+}

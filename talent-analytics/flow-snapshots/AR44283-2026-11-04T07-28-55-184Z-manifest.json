@@ -1,0 +1,32 @@
+{
+  "job": {
+    "id": "ref_53fd1ff91079",
+    "code": "已脱敏_7b5914306125",
+    "title": "已脱敏_a79b991f7810",
+    "active_status": 1,
+    "process_id": "ref_4fb9d78f2ec9",
+    "process_name": "已脱敏_27f4d30cdbdb",
+    "department": {
+      "en_name": "已脱敏_25721dd2047f",
+      "id": "ref_083358899fa1",
+      "zh_name": "已脱敏_25721dd2047f"
+    },
+    "city": {
+      "city_code": "已脱敏_5a908416a3eb",
+      "en_name": "已脱敏_bf84f4268e8b",
+      "zh_name": "已脱敏_cd7218237fb0"
+    },
+    "required_degree": 6,
+    "min_salary": 15,
+    "max_salary": 30,
+    "update_time": 272211822059586
+  },
+  "acquiredAt": "2000-01-01T00:00:00Z",
+  "scanned": 821,
+  "matched": 3,
+  "files": [
+    "已脱敏_064ff459a21b"
+  ],
+  "source": "ref_2ad4907d3eee",
+  "complete": true
+}

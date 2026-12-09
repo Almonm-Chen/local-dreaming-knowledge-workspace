@@ -1,0 +1,900 @@
+{
+  "createdAt": "2000-01-01T00:00:00Z",
+  "sources": {
+    "key_3f6b0be1cae2": {
+      "url": "已脱敏_05a47e748a9a",
+      "key_f4bdc7657598": "已脱敏_869f490fdd77",
+      "snapshot": "已脱敏_382eeb666b56",
+      "note": "已脱敏_bb6dbeaa6363"
+    },
+    "key_95e570396da3": {
+      "url": "已脱敏_9ebedfc1d571",
+      "key_f4bdc7657598": "已脱敏_3f660a5dcfb1",
+      "snapshot": "已脱敏_1541c35f1cac",
+      "note": "已脱敏_bb6dbeaa6363"
+    }
+  },
+  "qs": {
+    "year": 107150057530724,
+    "type": "已脱敏_4e9d0d75c24a",
+    "source": "ref_dd397638bbd1",
+    "note": "已脱敏_13be79346292"
+  },
+  "schools": [
+    {
+      "school": "已脱敏_862bcb4ee33a",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_107ba01efbaf",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_f2bff7a4439c",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_5c9b755046de",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_2c37052bab77",
+      "key_3f6b0be1cae2": "已脱敏_e1533d71bd63",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_a2c8a6a89b93",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_0a5deb6742e1",
+      "key_3f6b0be1cae2": "已脱敏_e1533d71bd63",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": 452,
+      "key_115465d74682": "ref_dd397638bbd1"
+    },
+    {
+      "school": "已脱敏_d66e52fe5641",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_fcad89753672",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_16a1a3b8ca72",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_8d712bb2e992",
+      "key_3f6b0be1cae2": "已脱敏_e1533d71bd63",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_ec8ca2a7417f",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_750ff7948051",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_1320ce53f8db",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_83c220ab74ed",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_e60f829fb4bf",
+      "key_3f6b0be1cae2": "已脱敏_e1533d71bd63",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_eabb0d10d19e",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_30275e6bb782",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_e98415f2761d",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_34e3b8ff038c",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_19fe787e73f8",
+      "key_3f6b0be1cae2": "已脱敏_e1533d71bd63",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_9bd915c1fb2e",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_24a0d9c2d529",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_51273b3e1d04",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_e8e4634f0e98",
+      "key_3f6b0be1cae2": "已脱敏_e1533d71bd63",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_9d7bf46590e3",
+      "key_3f6b0be1cae2": "已脱敏_e1533d71bd63",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_ae672681b02f",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": 443,
+      "key_115465d74682": "ref_dd397638bbd1"
+    },
+    {
+      "school": "已脱敏_e86d72698fc3",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_2fa7f94e5d6c",
+      "key_3f6b0be1cae2": "已脱敏_e1533d71bd63",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_fc103bd65b1d",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_66edd2720815",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_b684412ab056",
+      "key_3f6b0be1cae2": "已脱敏_e1533d71bd63",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_2a18b59ea1c1",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_d1245a32356c",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_18b3cf241bce",
+      "key_3f6b0be1cae2": "已脱敏_e1533d71bd63",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_aba40f127405",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_35ae0add4a85",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_199d57828d77",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_928a581e1e94",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_0ad844f8d9e2",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_9dc7d60f25e5",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_1959487906bd",
+      "key_3f6b0be1cae2": "已脱敏_e1533d71bd63",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_4800a164c06a",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_b66221f04161",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_18774f59c889",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_a3f701a2352f",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_3661a49167b3",
+      "key_3f6b0be1cae2": "已脱敏_e1533d71bd63",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_f3ee4651775e",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_89ada06a193b",
+      "key_3f6b0be1cae2": "已脱敏_e1533d71bd63",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_337116ab5e5c",
+      "key_3f6b0be1cae2": "已脱敏_e1533d71bd63",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_22272b87d7be",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_1e939a7b1040",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_676f0ad50fcf",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_a115be3721b5",
+      "key_3f6b0be1cae2": "已脱敏_e1533d71bd63",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_61e1e8f7ddf6",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_261e544a6022",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_a711957a3643",
+      "key_3f6b0be1cae2": "已脱敏_e1533d71bd63",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": 463,
+      "key_115465d74682": "ref_dd397638bbd1"
+    },
+    {
+      "school": "已脱敏_7371268176c8",
+      "key_3f6b0be1cae2": "已脱敏_e1533d71bd63",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_46588141cd9e",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_bd339da00eeb",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_c4238931118f",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_9f519e1af23a",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_cdb7f9d255e1",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_0d7c50c8983f",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_db2f28d8458e",
+      "key_3f6b0be1cae2": "已脱敏_e1533d71bd63",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_961586aa1706",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_0c11e091c151",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_694a1c85cbbd",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_11106f58dae8",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_b40a131d76cd",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_16946d74537c",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_e962cc40d209",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_f680545dc15c",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_f5260140e1d0",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_8afdf83e3e65",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_0dfd23cf7525",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_07b44bc8aa60",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_a928d9fec252",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_b18dd16613ce",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_5efce9742d29",
+      "key_3f6b0be1cae2": "已脱敏_e1533d71bd63",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_32444fef142d",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_2856ff2596c5",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_005e354a8c0a",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_d3b2ae488c0d",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_39f29495b776",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_5f322fcb170b",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_461b05499f77",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_e40ddbfa0717",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_c5dcb21c3aa3",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_8a1690ff7e5e",
+      "key_3f6b0be1cae2": "已脱敏_e1533d71bd63",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_9e641f2d463d",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_fb52d619d038",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_602fa38b23f5",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_f120a797ae0b",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_36fed73cadbb",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_4488701985b8",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_444f8c3d315f",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_02451ebe6652",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_0e4ad00ddb6c",
+      "key_3f6b0be1cae2": "已脱敏_e1533d71bd63",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_d9d4eaf384f0",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_86f5e1ab7b3b",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_b895e022c3d3",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_582f55c8d5fe",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_9816cac41158",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_a37b84e23fcb",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_5681a7ee0bd3",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_4f90ff2850ff",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_e8756af2fe59",
+      "key_3f6b0be1cae2": "已脱敏_e1533d71bd63",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_23885bed7dc4",
+      "key_3f6b0be1cae2": "已脱敏_e1533d71bd63",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_2d004cd88736",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_d8004ab8df10",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_572c9841e7c0",
+      "key_3f6b0be1cae2": "已脱敏_e1533d71bd63",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": 296,
+      "key_115465d74682": "ref_dd397638bbd1"
+    },
+    {
+      "school": "已脱敏_cf58b1a184c6",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_bb7ac6ac5b25",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_3314f3aebed0",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_339b19185f49",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_61934c1e84cf",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_b8e1d570a142",
+      "key_3f6b0be1cae2": "已脱敏_e1533d71bd63",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_87f7fc66ead4",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_462afa29a1ef",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "已脱敏_e1533d71bd63",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_84b1247bdb62",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_99f501a0767f",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_a61c80fd0ecb",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_4834ec37ea49",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    },
+    {
+      "school": "已脱敏_6f0650cd1f43",
+      "key_3f6b0be1cae2": "unknown",
+      "key_95e570396da3": "unknown",
+      "key_cafdc6d14aae": null,
+      "key_115465d74682": null
+    }
+  ]
+}

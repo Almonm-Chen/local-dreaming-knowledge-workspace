@@ -1,0 +1,31 @@
+{
+  "bindingId": "ref_01bbf85b04b1",
+  "receiptId": "ref_5e78a1c01c52",
+  "requestId": "ref_0db78427f3b6",
+  "requestCode": "已脱敏_e8ff5b5f66ad",
+  "jobId": "ref_f87212cf5cc9",
+  "jobCode": "已脱敏_32613f826f76",
+  "jobName": "已脱敏_bc41418f830f",
+  "key_51c336271fb9": "已脱敏_0d1a78da6048",
+  "key_d70bdbcb8f11": "已脱敏_5ac3ec48b527",
+  "archivePath": "已脱敏_9f2c4171a929",
+  "businessApproval": {
+    "source": "ref_11946285ed17",
+    "operator": "已脱敏_0fc26fa5883e",
+    "confirmedAt": "2000-01-01T00:00:00Z",
+    "key_1e73812fb0a7": "已脱敏_0d1a78da6048"
+  },
+  "relationshipConfirmation": {
+    "source": "ref_6a81219991e6",
+    "operator": "已脱敏_0fc26fa5883e",
+    "confirmedAt": "2000-01-01T00:00:00Z",
+    "key_1e73812fb0a7": "已脱敏_0d1a78da6048",
+    "requestId": "ref_0db78427f3b6",
+    "requestCode": "已脱敏_e8ff5b5f66ad",
+    "jobId": "ref_f87212cf5cc9",
+    "jobCode": "已脱敏_32613f826f76"
+  },
+  "key_ad14cd6dafc6": "已脱敏_e8600a7e7f48",
+  "recordedAt": "2000-01-01T00:00:00Z",
+  "feishuWritePerformed": false
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "outputs": [
+    {
+      "receiptId": "ref_7b3f54ba647b",
+      "nodeId": "ref_ed6a2bdf26e3",
+      "kind": "已脱敏_5f20cad4936b",
+      "fileName": "已脱敏_9b5d50583807",
+      "key_f4bdc7657598": "已脱敏_6360f1acf142",
+      "identity": {
+        "jobId": "ref_b18fc807e529",
+        "jobCode": "已脱敏_79c8395abf61",
+        "jobName": "示例岗位c57f83c",
+        "applicationId": "ref_25e304738024",
+        "talentId": "ref_61cfc4e271bb",
+        "candidateName": "人员de18df6"
+      },
+      "runnerVersion": "已脱敏_b555ef3f99f1",
+      "ruleDigest": "已脱敏_16c27f2754c4",
+      "formalContractDigest": "已脱敏_9596c85c810c",
+      "sourceVersions": {
+        "key_fb0c0ac2665f": "已脱敏_91928cfcd445",
+        "key_0813ed7f099b": "已脱敏_728d51813a46",
+        "key_28e66003e352": "已脱敏_995822bad4cc",
+        "key_9322aa8e3339": "已脱敏_9b9db99b8cf1",
+        "key_ca5854ec0470": "已脱敏_5c1fd96a3f9c",
+        "operator": "已脱敏_b2e4d0a74b36"
+      },
+      "materials": {
+        "jobHandbook": {
+          "source": "ref_878555e0c222",
+          "key_f4bdc7657598": "已脱敏_109b90f04b4a",
+          "filePath": "已脱敏_9604bd50964c",
+          "complete": true
+        },
+        "key_0ea84286808d": {
+          "source": "ref_c32a1708234d",
+          "key_f4bdc7657598": "已脱敏_a83eb07183d9",
+          "filePath": "已脱敏_1139ef66dcc3",
+          "complete": null
+        },
+        "candidateResume": {
+          "source": "ref_ac0d21fda86d",
+          "key_f4bdc7657598": "已脱敏_ad7fc127b2e9",
+          "filePath": null,
+          "complete": null
+        },
+        "interviewPlan": {
+          "source": "ref_acb10304163f",
+          "key_f4bdc7657598": "已脱敏_8c36f7f0a90b",
+          "filePath": null,
+          "complete": null
+        },
+        "currentInterviewCard": {
+          "source": "ref_193b602941b8",
+          "key_f4bdc7657598": "已脱敏_3f5275b4953d",
+          "filePath": null,
+          "complete": null
+        },
+        "currentInterviewTranscript": {
+          "source": "ref_66d773639949",
+          "key_f4bdc7657598": "已脱敏_33244add9dfd",
+          "filePath": "已脱敏_644f475fa2c5",
+          "complete": true
+        },
+        "interviewPlanConfirmed": {
+          "key": "ref_e1cd7c401904",
+          "source": "ref_99c444d741c8",
+          "operator": "已脱敏_0fc26fa5883e",
+          "confirmedAt": "2000-01-01T00:00:00Z",
+          "key_1e73812fb0a7": "已脱敏_8c36f7f0a90b",
+          "outputFilePath": null
+        }
+      },
+      "archivedAt": "2000-01-01T00:00:00Z",
+      "validationStatus": "已脱敏_f3448ef86b3f",
+      "validationWarning": null
+    }
+  ]
+}

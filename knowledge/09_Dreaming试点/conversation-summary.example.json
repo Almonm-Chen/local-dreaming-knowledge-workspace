@@ -1,0 +1,11 @@
+{
+  "session_id": "example-session",
+  "revision": "v1",
+  "status": "completed",
+  "scope": "method-only",
+  "reference": "thread://example-session",
+  "topics": [
+    "hr-match"
+  ],
+  "summary": "样例（不入库）：已经问清的事实不重复问，后轮只补会改变判断的未知项。"
+}

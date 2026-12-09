@@ -1,0 +1,20 @@
+{
+  "threadId": "ref_30e1185324e9",
+  "verificationMethod": "已脱敏_61204eccd4ef",
+  "status": "已脱敏_9accd5280830",
+  "reviewedTurnIds": [
+    "ref_c29a26550b28",
+    "ref_0a3e558fce39",
+    "ref_70aeaac1fc11",
+    "ref_5c56087591bb",
+    "ref_af9ae2edb427",
+    "ref_ed40f0630075",
+    "ref_3eaaed436151",
+    "ref_24df46fa199d"
+  ],
+  "lastProcessedTurnId": "ref_c29a26550b28",
+  "readThreadHasMore": true,
+  "candidates": [],
+  "nextCursor": "ref_28ca53f0143a",
+  "gap": "已脱敏_5663c5ba1837"
+}

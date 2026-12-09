@@ -1,0 +1,20 @@
+{
+  "reviewedAt": "2000-01-01T00:00:00Z",
+  "status": "已脱敏_a2d5aa60c2ae",
+  "changedKnowledgeIds": [
+    "ref_87759ba0bcb3",
+    "ref_47d1ee1d1218",
+    "ref_3e8dc1078019",
+    "ref_7ef1ec8dbaee",
+    "ref_d3ddb9886db5"
+  ],
+  "basis": "已脱敏_a9c95fa27dc1",
+  "checks": [
+    "已脱敏_a9dd0b5d554b",
+    "已脱敏_5ecca3094357",
+    "已脱敏_c23aea334901",
+    "已脱敏_d8a3484a762f",
+    "已脱敏_cd9ce2e45254"
+  ],
+  "limitations": "已脱敏_a020aaf19fbb"
+}

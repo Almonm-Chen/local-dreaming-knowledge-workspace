@@ -1,0 +1,60 @@
+{
+  "runId": "ref_3f0387993cc4",
+  "calendar": "已脱敏_5fbfa6496c90",
+  "firstClockAt": "2000-01-01T00:00:00Z",
+  "checkpointAt": "2000-01-01T00:00:00Z",
+  "timingNote": "已脱敏_3afef00b8302",
+  "weekly": {
+    "planId": "ref_16fd83e65441",
+    "status": "completed",
+    "reviewed": 18,
+    "total": 18,
+    "operations": [
+      "已脱敏_7aac7eb7bc92",
+      "已脱敏_40409b75caa0",
+      "已脱敏_eb16173467b7",
+      "已脱敏_1f09a5d8cf99",
+      "已脱敏_b0c1d76e768e"
+    ]
+  },
+  "reviewedSourceBindings": 101,
+  "uniqueWeeklySources": 79,
+  "newOrRevisedRelations": 6,
+  "newKnowledge": 0,
+  "dailyReadSourceGroups": 9,
+  "businessOrTaskIndexedOnly": 9,
+  "ownReviewNotesIndexedOnly": 18,
+  "pendingContents": 80,
+  "conversation": {
+    "discoveredThreads": 114,
+    "eligibleThreads": 94,
+    "reviewedThreads": 2,
+    "pendingThreads": 92,
+    "inaccessibleThreads": 0,
+    "needsScope": 20,
+    "verifiedTurns": 59,
+    "sourceCandidates": 8,
+    "distinctExcerptGroups": 8,
+    "candidateMaterialProgress": {
+      "pending": 0,
+      "indexed_only": 6,
+      "synthesized": 2,
+      "not_scanned": 0
+    },
+    "knowledgeRecordsFromConversations": 2,
+    "coverage": "已脱敏_d46eddc58728",
+    "discoveryErrors": []
+  },
+  "chatPending": 0,
+  "defaultEvaluation": {
+    "passed": 2,
+    "pending": 10,
+    "failed": 0,
+    "note": "已脱敏_dcda7d064858"
+  },
+  "scopeReview": "已脱敏_e4520031d502",
+  "verificationValid": true,
+  "scheduleNote": "已脱敏_81738576c2bd",
+  "nextPriority": "已脱敏_dc898d2f826a",
+  "businessWrites": false
+}

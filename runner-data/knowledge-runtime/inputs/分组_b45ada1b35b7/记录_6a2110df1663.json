@@ -1,0 +1,18 @@
+{
+  "runId": "ref_b45ada1b35b7",
+  "status": "completed",
+  "startedAt": "2000-01-01T00:00:00Z",
+  "endedAt": "2000-01-01T00:00:00Z",
+  "segments": [
+    {
+      "start": "2000-01-01T00:00:00Z",
+      "end": "2000-01-01T00:00:00Z"
+    }
+  ],
+  "pauses": [],
+  "note": "已脱敏_df884d1a8de7",
+  "completionEvidence": {
+    "path": "已脱敏_c9e045c001ac",
+    "key_f4bdc7657598": "已脱敏_682f020e36a6"
+  }
+}

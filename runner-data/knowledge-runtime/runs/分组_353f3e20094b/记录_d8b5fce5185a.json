@@ -1,0 +1,14 @@
+{
+  "status": "已脱敏_858576662777",
+  "pausedAt": "2000-01-01T00:00:00Z",
+  "finishedGroups": 125,
+  "remainingBaselineGroups": 247,
+  "openUnconfirmedGroups": 1,
+  "knowledgeBackup": {
+    "path": "已脱敏_df97b67552b6",
+    "key_f4bdc7657598": "已脱敏_4c80ba011dbc",
+    "createdAt": "2000-01-01T00:00:00Z"
+  },
+  "checkpointBackup": "已脱敏_afe97fbf58fd",
+  "automationChanged": false
+}

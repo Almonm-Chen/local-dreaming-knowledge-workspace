@@ -1,0 +1,86 @@
+{
+  "status": "已脱敏_d2fc21356d88",
+  "candidate": "已脱敏_3a8324f98888",
+  "applicationId": "ref_0b402333a71a",
+  "jobCode": "已脱敏_5a8055e9c0dc",
+  "plan": {
+    "schema_version": 1,
+    "job_id": "ref_d9a60e2085de",
+    "version": "已脱敏_fd56866fa34d",
+    "confirmed": true,
+    "total_rounds": 3,
+    "required_dimensions": [
+      "已脱敏_86412d1a6199",
+      "已脱敏_e09daa1ee504",
+      "已脱敏_90ef5c724a87",
+      "已脱敏_1bd4b206afaa",
+      "已脱敏_cd19e2285d27",
+      "已脱敏_82d8e8ad1b43"
+    ],
+    "rounds": [
+      {
+        "number": 1,
+        "roles": [
+          "已脱敏_b2e4d0a74b36"
+        ],
+        "task": "已脱敏_5194fa2d4176",
+        "dimensions": [
+          "已脱敏_86412d1a6199",
+          "已脱敏_e09daa1ee504",
+          "已脱敏_90ef5c724a87",
+          "已脱敏_1bd4b206afaa",
+          "已脱敏_cd19e2285d27",
+          "已脱敏_82d8e8ad1b43"
+        ],
+        "required_evidence": [
+          "已脱敏_f445939fb505"
+        ],
+        "duration_minutes": 45
+      },
+      {
+        "number": 2,
+        "roles": [
+          "已脱敏_7a3458c2402d"
+        ],
+        "task": "已脱敏_eeb180619ecf",
+        "dimensions": [
+          "已脱敏_e09daa1ee504",
+          "已脱敏_cd19e2285d27"
+        ],
+        "required_evidence": [
+          "已脱敏_6202b5e75632"
+        ],
+        "duration_minutes": null
+      },
+      {
+        "number": 3,
+        "roles": [
+          "已脱敏_8df97fa8e1b0"
+        ],
+        "task": "已脱敏_a66b4d9de01d",
+        "dimensions": [
+          "已脱敏_82d8e8ad1b43"
+        ],
+        "required_evidence": [
+          "已脱敏_e01065750259"
+        ],
+        "duration_minutes": null
+      }
+    ],
+    "other_checks": []
+  },
+  "interviewPlanConfirmed": {
+    "source": "ref_39bb5d4f0727",
+    "operator": "已脱敏_b2e4d0a74b36",
+    "confirmedAt": "2000-01-01T00:00:00Z",
+    "key_1e73812fb0a7": "已脱敏_b9c4d8f990d2",
+    "key": "ref_e1cd7c401904"
+  },
+  "ruleTransitionConfirmation": {
+    "source": "ref_39bb5d4f0727",
+    "operator": "已脱敏_b2e4d0a74b36",
+    "confirmedAt": "2000-01-01T00:00:00Z",
+    "key_1e73812fb0a7": "已脱敏_5271aba59790"
+  },
+  "ruleTransitionText": "已脱敏_25a48b1be0af"
+}

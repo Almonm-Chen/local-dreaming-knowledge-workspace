@@ -1,0 +1,218 @@
+[
+  {
+    "applicationId": "ref_0e13b5f6a6bc",
+    "talentId": "ref_0941a947776c",
+    "activeStatus": 1,
+    "statusLabel": "已脱敏_dd1b91fbcee4",
+    "stage": "已脱敏_077b471fdd05",
+    "stageId": "ref_f41053ab8289",
+    "deliveryType": 1,
+    "createTime": "已脱敏_99009014f8fe",
+    "modifyTime": "已脱敏_99009014f8fe",
+    "candidateName": "人员85abc55",
+    "materials": {
+      "hasBasicInfo": true,
+      "educationCount": 1,
+      "careerCount": 1,
+      "projectCount": 7,
+      "resumeAttachmentCount": 1,
+      "resumeAttachments": [
+        {
+          "id": "ref_be54605751b4",
+          "name": "已脱敏_990fbb99b877",
+          "mime": "已脱敏_1463009ac4fd",
+          "createTime": "已脱敏_433f7b0db66f"
+        }
+      ]
+    }
+  },
+  {
+    "applicationId": "ref_e629bcb6be35",
+    "talentId": "ref_91bec29b2484",
+    "activeStatus": 1,
+    "statusLabel": "已脱敏_dd1b91fbcee4",
+    "stage": "已脱敏_077b471fdd05",
+    "stageId": "ref_f41053ab8289",
+    "deliveryType": 6,
+    "createTime": "已脱敏_451e46be1555",
+    "modifyTime": "已脱敏_b922f492c49d",
+    "candidateName": "人员fe5c194",
+    "materials": {
+      "hasBasicInfo": true,
+      "educationCount": 1,
+      "careerCount": 2,
+      "projectCount": 6,
+      "resumeAttachmentCount": 1,
+      "resumeAttachments": [
+        {
+          "id": "ref_3e0554975ca7",
+          "name": "已脱敏_d669f5159bde",
+          "mime": "已脱敏_4da4ed5968f7",
+          "createTime": "已脱敏_1940ef2aaa6c"
+        }
+      ]
+    }
+  },
+  {
+    "applicationId": "ref_bee1be8e0e9b",
+    "talentId": "ref_ec2fa1fb95b0",
+    "activeStatus": 1,
+    "statusLabel": "已脱敏_dd1b91fbcee4",
+    "stage": "已脱敏_077b471fdd05",
+    "stageId": "ref_f41053ab8289",
+    "deliveryType": 6,
+    "createTime": "已脱敏_6a844d469e7d",
+    "modifyTime": "已脱敏_6a844d469e7d",
+    "candidateName": "人员98d980f",
+    "materials": {
+      "hasBasicInfo": true,
+      "educationCount": 1,
+      "careerCount": 4,
+      "projectCount": 0,
+      "resumeAttachmentCount": 1,
+      "resumeAttachments": [
+        {
+          "id": "ref_1fec996105fd",
+          "name": "已脱敏_e304d727b347",
+          "mime": "已脱敏_4da4ed5968f7",
+          "createTime": "已脱敏_b72df5fee577"
+        }
+      ]
+    }
+  },
+  {
+    "applicationId": "ref_394ac3737949",
+    "talentId": "ref_69ce0dce965b",
+    "activeStatus": 1,
+    "statusLabel": "已脱敏_dd1b91fbcee4",
+    "stage": "已脱敏_077b471fdd05",
+    "stageId": "ref_f41053ab8289",
+    "deliveryType": 6,
+    "createTime": "已脱敏_4cf9a2f33835",
+    "modifyTime": "已脱敏_4cf9a2f33835",
+    "candidateName": "人员cc32186",
+    "materials": {
+      "hasBasicInfo": true,
+      "educationCount": 1,
+      "careerCount": 3,
+      "projectCount": 0,
+      "resumeAttachmentCount": 1,
+      "resumeAttachments": [
+        {
+          "id": "ref_8a404885e759",
+          "name": "已脱敏_d5b33f0b68ec",
+          "mime": "已脱敏_4da4ed5968f7",
+          "createTime": "已脱敏_db7387a2b937"
+        }
+      ]
+    }
+  },
+  {
+    "applicationId": "ref_e9b081a37c96",
+    "talentId": "ref_bd8a42cc1cdf",
+    "activeStatus": 1,
+    "statusLabel": "已脱敏_dd1b91fbcee4",
+    "stage": "已脱敏_077b471fdd05",
+    "stageId": "ref_f41053ab8289",
+    "deliveryType": 1,
+    "createTime": "已脱敏_480c760b4d82",
+    "modifyTime": "已脱敏_480c760b4d82",
+    "candidateName": "人员cf968db",
+    "materials": {
+      "hasBasicInfo": true,
+      "educationCount": 1,
+      "careerCount": 1,
+      "projectCount": 4,
+      "resumeAttachmentCount": 1,
+      "resumeAttachments": [
+        {
+          "id": "ref_3727ea81b58d",
+          "name": "已脱敏_10436e9f77bf",
+          "mime": "已脱敏_1463009ac4fd",
+          "createTime": "已脱敏_8af8cd1e0909"
+        }
+      ]
+    }
+  },
+  {
+    "applicationId": "ref_e73f7ca3c2a8",
+    "talentId": "ref_c21ecec18c1d",
+    "activeStatus": 1,
+    "statusLabel": "已脱敏_dd1b91fbcee4",
+    "stage": "已脱敏_077b471fdd05",
+    "stageId": "ref_f41053ab8289",
+    "deliveryType": 6,
+    "createTime": "已脱敏_d6fe83d50b70",
+    "modifyTime": "已脱敏_d6fe83d50b70",
+    "candidateName": "人员a0f4d42",
+    "materials": {
+      "hasBasicInfo": true,
+      "educationCount": 1,
+      "careerCount": 1,
+      "projectCount": 0,
+      "resumeAttachmentCount": 1,
+      "resumeAttachments": [
+        {
+          "id": "ref_3765a75ba683",
+          "name": "已脱敏_dc714c59adba",
+          "mime": "已脱敏_4da4ed5968f7",
+          "createTime": "已脱敏_d00fec2c0eda"
+        }
+      ]
+    }
+  },
+  {
+    "applicationId": "ref_1ed2c237b25f",
+    "talentId": "ref_399f840e35f2",
+    "activeStatus": 1,
+    "statusLabel": "已脱敏_dd1b91fbcee4",
+    "stage": "已脱敏_077b471fdd05",
+    "stageId": "ref_f41053ab8289",
+    "deliveryType": 6,
+    "createTime": "已脱敏_ada9502b69b6",
+    "modifyTime": "已脱敏_ada9502b69b6",
+    "candidateName": "人员b3e03fa",
+    "materials": {
+      "hasBasicInfo": true,
+      "educationCount": 1,
+      "careerCount": 1,
+      "projectCount": 3,
+      "resumeAttachmentCount": 1,
+      "resumeAttachments": [
+        {
+          "id": "ref_a45e63320be2",
+          "name": "已脱敏_fbd6c5461557",
+          "mime": "已脱敏_4da4ed5968f7",
+          "createTime": "已脱敏_ce4bb569e025"
+        }
+      ]
+    }
+  },
+  {
+    "applicationId": "ref_644f06288a37",
+    "talentId": "ref_6956637155d5",
+    "activeStatus": 1,
+    "statusLabel": "已脱敏_dd1b91fbcee4",
+    "stage": "已脱敏_077b471fdd05",
+    "stageId": "ref_f41053ab8289",
+    "deliveryType": 6,
+    "createTime": "已脱敏_b0ecb97d2b81",
+    "modifyTime": "已脱敏_b0ecb97d2b81",
+    "candidateName": "人员4b6f91e",
+    "materials": {
+      "hasBasicInfo": true,
+      "educationCount": 2,
+      "careerCount": 1,
+      "projectCount": 6,
+      "resumeAttachmentCount": 1,
+      "resumeAttachments": [
+        {
+          "id": "ref_f3433041bbe3",
+          "name": "已脱敏_7c1bfe671ec4",
+          "mime": "已脱敏_4da4ed5968f7",
+          "createTime": "已脱敏_cbdbed06db9d"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "status": "已脱敏_293a041184b2",
+  "sources": [
+    {
+      "path": "已脱敏_b4b303fe1947",
+      "key_f4bdc7657598": "已脱敏_3f40d8862a7b"
+    },
+    {
+      "path": "已脱敏_c1f89f9c5cf2",
+      "key_f4bdc7657598": "已脱敏_7994d9d0c40f"
+    },
+    {
+      "path": "已脱敏_9e0a76e82439",
+      "key_f4bdc7657598": "已脱敏_542bbc3b3263"
+    },
+    {
+      "path": "已脱敏_f71006c891db",
+      "key_f4bdc7657598": "已脱敏_de95a78bb2cc"
+    },
+    {
+      "path": "已脱敏_543851d0a388",
+      "key_f4bdc7657598": "已脱敏_237c0007f564"
+    }
+  ],
+  "topics": [
+    "已脱敏_b92100200fc4",
+    "已脱敏_c9c45f7c151d",
+    "已脱敏_eddb74ef51cb"
+  ],
+  "scenarios": [
+    "已脱敏_fc58ad09d680",
+    "已脱敏_16f1b2b9882c"
+  ],
+  "exceptions": "已脱敏_b7364a8ada47",
+  "id": "ref_b30637786135",
+  "title": "已脱敏_f3a1ea66e716",
+  "category": "已脱敏_72d15fdbb220",
+  "summary": "已脱敏_522697e65eff",
+  "scope": "已脱敏_58af1fbe27dc"
+}

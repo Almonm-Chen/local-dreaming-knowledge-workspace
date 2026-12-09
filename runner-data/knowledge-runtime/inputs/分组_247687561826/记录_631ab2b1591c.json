@@ -1,0 +1,45 @@
+{
+  "runId": "ref_247687561826",
+  "calendar": "已脱敏_69981bb789ee",
+  "firstClockAt": "2000-01-01T00:00:00Z",
+  "checkpointAt": "2000-01-01T00:00:00Z",
+  "timingNote": "已脱敏_0012622875d8",
+  "updatedKnowledgeIds": [
+    "ref_b30637786135"
+  ],
+  "newKnowledge": 0,
+  "synthesized": 1,
+  "indexedOnly": 2,
+  "sourceLocationsReviewed": 11,
+  "conversationTurnsReviewed": 9,
+  "conversationThreadsCompleted": 2,
+  "newConversationCandidates": 0,
+  "chatPending": 0,
+  "pendingContents": 85,
+  "conversation": {
+    "discoveredThreads": 124,
+    "eligibleThreads": 98,
+    "reviewedThreads": 5,
+    "pendingThreads": 93,
+    "inaccessibleThreads": 0,
+    "needsScope": 26,
+    "verifiedTurns": 81,
+    "sourceCandidates": 10,
+    "distinctExcerptGroups": 10,
+    "candidateMaterialProgress": {
+      "pending": 0,
+      "indexed_only": 8,
+      "synthesized": 2,
+      "not_scanned": 0
+    },
+    "knowledgeRecordsFromConversations": 2,
+    "coverage": "已脱敏_d46eddc58728",
+    "discoveryErrors": []
+  },
+  "verificationValid": true,
+  "relationWarnings": 8,
+  "weekly": "已脱敏_f3ea07f29a82",
+  "scheduleNote": "已脱敏_4518ceeeecfd",
+  "nextPriority": "已脱敏_61b8224321a4",
+  "businessWrites": false
+}

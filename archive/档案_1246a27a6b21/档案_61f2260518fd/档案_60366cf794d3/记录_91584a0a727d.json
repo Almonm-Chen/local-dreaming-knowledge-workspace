@@ -1,0 +1,2174 @@
+{
+  "source": "ref_889137469b00",
+  "applicationId": "ref_683f6718aa02",
+  "interviewId": "ref_b0e46012fe05",
+  "stage": "已脱敏_b4190f4e503d",
+  "round": 3,
+  "beginTime": 143833096998607,
+  "endTime": 206280969074036,
+  "records": [
+    {
+      "id": "ref_7cc822523287",
+      "commitStatus": 2,
+      "interviewerName": "已脱敏_b2aab5f5c018",
+      "content": null
+    },
+    {
+      "id": "ref_92c9e7807244",
+      "commitStatus": 2,
+      "interviewerName": "已脱敏_2ad6b7ac242a",
+      "content": null
+    }
+  ],
+  "minutes": {
+    "available": true,
+    "sentenceCount": 238,
+    "pagesRead": 5,
+    "transcriptComplete": true,
+    "stopReason": null,
+    "sentences": [
+      {
+        "content": "已脱敏_7e22ac396ab0",
+        "speak_time": "已脱敏_96dc011129e0",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_a51aadce0aea",
+        "speak_time": "已脱敏_ca138941fd15",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_1016182fe956",
+        "speak_time": "已脱敏_429ee36f5b8b",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_1dd25580e85c",
+        "speak_time": "已脱敏_d88e037c1d5f",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_1f4714e81871",
+        "speak_time": "已脱敏_e9e33f6eb691",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_2098bb813d6d",
+        "speak_time": "已脱敏_bd06eabf656a",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_9fc196eca63f",
+        "speak_time": "已脱敏_34c6d3446f00",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_46818b788a70",
+        "speak_time": "已脱敏_2fc8c3b2970d",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_857e53cbf60b",
+        "speak_time": "已脱敏_ec528875b7b1",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_5d0a9616a3cf",
+        "speak_time": "已脱敏_190f433e1278",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_aae4070be787",
+        "speak_time": "已脱敏_fb73eba19ac1",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_a79eed03e4c5",
+        "speak_time": "已脱敏_73af45082291",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_87a597209233",
+        "speak_time": "已脱敏_d8eae7d6ace0",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_970691b17a2f",
+        "speak_time": "已脱敏_e111d6889da4",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_6c60b4ef29b5",
+        "speak_time": "已脱敏_6fbac2bc8292",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_ab1a86b8a8bd",
+        "speak_time": "已脱敏_658e1701f454",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_d3409e23b464",
+        "speak_time": "已脱敏_8a022c5725b9",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_73baf440c965",
+        "speak_time": "已脱敏_9fe5278d6e28",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_1c0b9d1181c3",
+        "speak_time": "已脱敏_46c7ea5cc432",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_ad6feb8c92b1",
+        "speak_time": "已脱敏_15e47f5abfe1",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_385863900764",
+        "speak_time": "已脱敏_1647c7a44148",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_dd48bddac38b",
+        "speak_time": "已脱敏_0ce1a91ecec0",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_1dd25580e85c",
+        "speak_time": "已脱敏_8bde37cb7b97",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_bef0a316f61d",
+        "speak_time": "已脱敏_f99ee39552ba",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_39993acbb368",
+        "speak_time": "已脱敏_07b2484802e6",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_e16b07f63d9a",
+        "speak_time": "已脱敏_67ed86ada0ad",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_72985ca5400f",
+        "speak_time": "已脱敏_cfdd3107ffaa",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_d8910ec203a8",
+        "speak_time": "已脱敏_4e1606bb80e0",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_2c0fa148dee2",
+        "speak_time": "已脱敏_cd063e657589",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_45319377b3b8",
+        "speak_time": "已脱敏_08c84a62f5c0",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_be9f5842d6c3",
+        "speak_time": "已脱敏_25160b420294",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_70191d7a508e",
+        "speak_time": "已脱敏_bf94b223dcff",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_4211382156f2",
+        "speak_time": "已脱敏_2dffa42be6c4",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_48f12d536d26",
+        "speak_time": "已脱敏_27288fd04b03",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_7a8300215b13",
+        "speak_time": "已脱敏_cdcbc4a1b2c6",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_307c1d7cc815",
+        "speak_time": "已脱敏_02b1c1bd3839",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_1dd25580e85c",
+        "speak_time": "已脱敏_60c2b6b76643",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_19be87e88ad3",
+        "speak_time": "已脱敏_498347cac883",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_90286e130fc1",
+        "speak_time": "已脱敏_b8f848fd118f",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_c2b0f3391efa",
+        "speak_time": "已脱敏_93deb8ac687e",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_6733bf11155f",
+        "speak_time": "已脱敏_4c68a1a817f5",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_1551d9b2826e",
+        "speak_time": "已脱敏_e9b245faee85",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_2170a3e1d9d6",
+        "speak_time": "已脱敏_98612b814ae7",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_85fcb4c6ec96",
+        "speak_time": "已脱敏_1e6246a80576",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_0c31305f9fa9",
+        "speak_time": "已脱敏_5faf051f648a",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_4571b9408897",
+        "speak_time": "已脱敏_5bfbf58d6008",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_1006d0223cc0",
+        "speak_time": "已脱敏_c2463b6be7e6",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_7eff1be37a6e",
+        "speak_time": "已脱敏_ad98addb1022",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_eaba4c4e68ad",
+        "speak_time": "已脱敏_d6d895a4dc78",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_7d01cc3a7efd",
+        "speak_time": "已脱敏_aff30ab8482e",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_37e88f2b67c5",
+        "speak_time": "已脱敏_bddab4b81487",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_f6a29f55b465",
+        "speak_time": "已脱敏_c2f1e7dfde6e",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_33206c3f8243",
+        "speak_time": "已脱敏_5120399be6fa",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_6fe55927cadb",
+        "speak_time": "已脱敏_90ecd695d99b",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_d0e164f6d3d2",
+        "speak_time": "已脱敏_543f7066b9ac",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_1c698c1ee40c",
+        "speak_time": "已脱敏_4f99e4ff0902",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_d763ee618e02",
+        "speak_time": "已脱敏_6678d2737dc9",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_a2025aafd813",
+        "speak_time": "已脱敏_901089e55ab7",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_c1f4b092d654",
+        "speak_time": "已脱敏_9f3ae5334d70",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_e0688d23c91c",
+        "speak_time": "已脱敏_42de456fc53a",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_b72f285e797a",
+        "speak_time": "已脱敏_35c2dcd8809b",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_71e045b55912",
+        "speak_time": "已脱敏_fbf7faba2e5b",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_11949dd0e247",
+        "speak_time": "已脱敏_5b92c9615f01",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_2ce10f050994",
+        "speak_time": "已脱敏_a19f8c3c63b4",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_eb488628cf5d",
+        "speak_time": "已脱敏_98de6d78f713",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_f4e6723ca915",
+        "speak_time": "已脱敏_f8f67376cf30",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_ca2dc2cf77b1",
+        "speak_time": "已脱敏_026c5ba23ff8",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_2966d308a4bf",
+        "speak_time": "已脱敏_9d4d0f02cf56",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_aedb775a50b5",
+        "speak_time": "已脱敏_8b67fe904380",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_d0e054b14cfc",
+        "speak_time": "已脱敏_59e9f670b037",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_f5e22f9b92e3",
+        "speak_time": "已脱敏_d7704f8f76a7",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_53691f42577d",
+        "speak_time": "已脱敏_d1668ffcc751",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_a1824cc61bec",
+        "speak_time": "已脱敏_bbcc78e700cf",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_a9c2f32c0659",
+        "speak_time": "已脱敏_249590030d7c",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_f10eb107131d",
+        "speak_time": "已脱敏_e1e03253bb18",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_03d228a193b1",
+        "speak_time": "已脱敏_a6e9b5b02682",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_92ea1f758ac1",
+        "speak_time": "已脱敏_bf6ce8b13bc7",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_ab45254ef77a",
+        "speak_time": "已脱敏_4d24da37b149",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_4e8da3a37e80",
+        "speak_time": "已脱敏_b270566feb36",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_4c5a0963a1ab",
+        "speak_time": "已脱敏_852aaad54189",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_407b2ef1e444",
+        "speak_time": "已脱敏_39cf8e692e1e",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_e55903e853e8",
+        "speak_time": "已脱敏_8d03540c32bc",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_5f1293979ca2",
+        "speak_time": "已脱敏_95314774596f",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_060235febc3b",
+        "speak_time": "已脱敏_3c645af34d4d",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_b7f071479c3d",
+        "speak_time": "已脱敏_1366cfacacb1",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_0a6a2ecc1804",
+        "speak_time": "已脱敏_da56c8f991b8",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_1ea9418126aa",
+        "speak_time": "已脱敏_cbdc458e0c19",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_2d7c3ca83974",
+        "speak_time": "已脱敏_973441beac94",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_1dd25580e85c",
+        "speak_time": "已脱敏_b95b26df76ef",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_e2b4f5a8e6cd",
+        "speak_time": "已脱敏_17e27e6132df",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_529563150114",
+        "speak_time": "已脱敏_9c1758d270bd",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_4e93378e1de3",
+        "speak_time": "已脱敏_c6ac2d8e7b79",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_c0af3f0bddf0",
+        "speak_time": "已脱敏_3c00377470a1",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_3849ed628ff2",
+        "speak_time": "已脱敏_ea7712fa18f5",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_2a6324776fb2",
+        "speak_time": "已脱敏_b2a62f4cccdd",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_45424dd9895a",
+        "speak_time": "已脱敏_e7bc18b2dc8f",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_8d3bf7f333cf",
+        "speak_time": "已脱敏_d1a1752a6007",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_c2f7b77ffd8d",
+        "speak_time": "已脱敏_3c67c8a9e2d0",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_b31d5c7ae761",
+        "speak_time": "已脱敏_ffe61f0b82b8",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_9e3cc2894450",
+        "speak_time": "已脱敏_0fd28304eefb",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_efffdd77e048",
+        "speak_time": "已脱敏_84599dc66b1b",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_a1c1669c706b",
+        "speak_time": "已脱敏_20335632e271",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_44a63a449014",
+        "speak_time": "已脱敏_99a0eadd5948",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_cf463296f18c",
+        "speak_time": "已脱敏_b815dde3720f",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_d9ab39f149ef",
+        "speak_time": "已脱敏_81310b082f0c",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_da1525add70c",
+        "speak_time": "已脱敏_03ee5f7c5046",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_2298bad3e754",
+        "speak_time": "已脱敏_42d20cd8d9b1",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_8d69323e5346",
+        "speak_time": "已脱敏_63db090d199d",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_72a11800245e",
+        "speak_time": "已脱敏_3f49803dedf7",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_4565f789c1bd",
+        "speak_time": "已脱敏_04a5790fe5bb",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_0341ac073167",
+        "speak_time": "已脱敏_2125fa875f0e",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_5feb4496dc16",
+        "speak_time": "已脱敏_019b55918caa",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_9eb993303b7a",
+        "speak_time": "已脱敏_3850c47599fa",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_0e5f4805fa38",
+        "speak_time": "已脱敏_3eccf107bf7f",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_1dd25580e85c",
+        "speak_time": "已脱敏_8df6ac26ed9b",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_74697ed6f75c",
+        "speak_time": "已脱敏_d8adc242b2c9",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_b3eb9d5c37df",
+        "speak_time": "已脱敏_6da2954ab0e2",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_9b6f93163d23",
+        "speak_time": "已脱敏_0bd92e2e8d45",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_4efdccccdc18",
+        "speak_time": "已脱敏_4ae7eadc35b3",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_c69e415ee4ff",
+        "speak_time": "已脱敏_f2ff313ef5fc",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_0e251c904a6a",
+        "speak_time": "已脱敏_2dc79fb10bac",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_3c5fda9d7000",
+        "speak_time": "已脱敏_001508907ddd",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_cf50cd6eaaab",
+        "speak_time": "已脱敏_2457f946ea1f",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_15418b691156",
+        "speak_time": "已脱敏_6ba0e773bc11",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_3e947a2328c7",
+        "speak_time": "已脱敏_a52c820f0f71",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_dc7bcd3a871d",
+        "speak_time": "已脱敏_8c981fe2e5db",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_e3269522290a",
+        "speak_time": "已脱敏_3496e20f4bb5",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_0d1c768f0839",
+        "speak_time": "已脱敏_9bbccd712fce",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_b8f06b5d4e70",
+        "speak_time": "已脱敏_73eb9166384e",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_072256e6fb76",
+        "speak_time": "已脱敏_c98f192330d8",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_d347f2a88314",
+        "speak_time": "已脱敏_85d5fb3f2688",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_2a4ab36be750",
+        "speak_time": "已脱敏_d2f548e4f3a2",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_7e64367c3b75",
+        "speak_time": "已脱敏_8fc43220e976",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_45bca8ad7388",
+        "speak_time": "已脱敏_84066f215cb5",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_8e567e370071",
+        "speak_time": "已脱敏_9b0c0eff095f",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_7f7564639338",
+        "speak_time": "已脱敏_d9e76a2c8862",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_16e09faff501",
+        "speak_time": "已脱敏_0da8005a2508",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_508d657a57f3",
+        "speak_time": "已脱敏_fde1dfc4008d",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_6149a9df62de",
+        "speak_time": "已脱敏_7959007f6cfb",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_a89b7d927f6c",
+        "speak_time": "已脱敏_9fe27e330075",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_9234dca57766",
+        "speak_time": "已脱敏_7e8b2903b367",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_0f76deee97bc",
+        "speak_time": "已脱敏_81d316cbe67a",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_d021cea6debd",
+        "speak_time": "已脱敏_ee92ec2afed6",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_c24b70dccd2b",
+        "speak_time": "已脱敏_7d26b85d37e3",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_1d72f50f5979",
+        "speak_time": "已脱敏_9b26bfd8770f",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_886afcdb2f50",
+        "speak_time": "已脱敏_24b053d99e19",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_7ae12d814fa0",
+        "speak_time": "已脱敏_e5ace8780550",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_b4ddc1c4f736",
+        "speak_time": "已脱敏_4daed779e277",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_e55390c9159e",
+        "speak_time": "已脱敏_822b7aa4cafc",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_599de18a7ef5",
+        "speak_time": "已脱敏_bf125c00e0e5",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_c5a4bb8a16de",
+        "speak_time": "已脱敏_1e05dad0513a",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_8f99a9bf82a4",
+        "speak_time": "已脱敏_9a6169bc9be7",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_340016f654c1",
+        "speak_time": "已脱敏_fa120d350ba1",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_4d389b19635a",
+        "speak_time": "已脱敏_323c9a9b9590",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_da6237901536",
+        "speak_time": "已脱敏_601636c9c6f1",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_6ed4b2b2ba73",
+        "speak_time": "已脱敏_cf811ffae087",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_025c90880ba0",
+        "speak_time": "已脱敏_daea8a63130e",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_cd35f49f2508",
+        "speak_time": "已脱敏_f77e9a969287",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_9735befc67ba",
+        "speak_time": "已脱敏_665d490fc685",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_2c278767b662",
+        "speak_time": "已脱敏_ca8256edeaf1",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_de61a8759cce",
+        "speak_time": "已脱敏_8b3ee6d3f365",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_cfc5def391a5",
+        "speak_time": "已脱敏_e832f575f921",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_21f280464e36",
+        "speak_time": "已脱敏_394221775e59",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_34c8014a97c6",
+        "speak_time": "已脱敏_a97143e79aed",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_bc10fc52f646",
+        "speak_time": "已脱敏_ed71047f02db",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_8e5228465961",
+        "speak_time": "已脱敏_8d94b0b2992a",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_f8e9dda302a6",
+        "speak_time": "已脱敏_d93a82f6b876",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_952784130ddf",
+        "speak_time": "已脱敏_d257bd0d4de8",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_1d24b56de6ef",
+        "speak_time": "已脱敏_e5842ca466f7",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_3d359919f1c7",
+        "speak_time": "已脱敏_37564339d37a",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_a769fbb8f208",
+        "speak_time": "已脱敏_76533b1ccde6",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_da3ad6a5be2c",
+        "speak_time": "已脱敏_9cccd7078726",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_b09d8407bad5",
+        "speak_time": "已脱敏_dbf4b52e99c6",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_eeb9fe6c7c5b",
+        "speak_time": "已脱敏_5b599eeec796",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_230f0637f0e9",
+        "speak_time": "已脱敏_e8bad7e33183",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_c3945964762e",
+        "speak_time": "已脱敏_2a7d97b06adb",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_72f6b7889e89",
+        "speak_time": "已脱敏_cd58d2018faa",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_1aa4a8363a0c",
+        "speak_time": "已脱敏_ab87c5be4473",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_06dcae786b95",
+        "speak_time": "已脱敏_3e47b4d06312",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_89d032a374e1",
+        "speak_time": "已脱敏_70c59f844f98",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_92ba51a43059",
+        "speak_time": "已脱敏_68b5bae55c54",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_1dd25580e85c",
+        "speak_time": "已脱敏_19a7be1a0909",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_c34bdb34fde6",
+        "speak_time": "已脱敏_23a8b37cf0ca",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_e4c16342bcc0",
+        "speak_time": "已脱敏_d1eaf881b61a",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_654ef9b7ef8e",
+        "speak_time": "已脱敏_32c034d7c627",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_6e9a7d8730c5",
+        "speak_time": "已脱敏_62a2ad5d6cd1",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_612084c9cb15",
+        "speak_time": "已脱敏_180fe8c93143",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_8b2ac1586933",
+        "speak_time": "已脱敏_eb55b55d8fe5",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_e479a3704926",
+        "speak_time": "已脱敏_e1d49dc2a766",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_5f91c4cfaf67",
+        "speak_time": "已脱敏_d31ed75ff03d",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_7ee48477e4c3",
+        "speak_time": "已脱敏_7dcb7fb68126",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_d9151737f4ed",
+        "speak_time": "已脱敏_67de2e184662",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_2f042fc0e857",
+        "speak_time": "已脱敏_2a1e99abd5b2",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_35fb7aa473b7",
+        "speak_time": "已脱敏_28d9bc81b0e6",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_df07b28dd5be",
+        "speak_time": "已脱敏_caf6f326b6aa",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_ca606b1888fc",
+        "speak_time": "已脱敏_eaa6425604e1",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_4059975d2793",
+        "speak_time": "已脱敏_38ecd240b059",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_cdef69a323f6",
+        "speak_time": "已脱敏_63972f486578",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_89f4aac77d52",
+        "speak_time": "已脱敏_65513930eb0a",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_7be3cf3a9e52",
+        "speak_time": "已脱敏_b8dc9c475946",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_902a4bc6ebcb",
+        "speak_time": "已脱敏_d437dfa0d9d3",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_7df6ad1681da",
+        "speak_time": "已脱敏_f716bce1df0d",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_9c3c77f7ce2d",
+        "speak_time": "已脱敏_281eaa98de70",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_90955e205f17",
+        "speak_time": "已脱敏_24aefd8b959b",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_dc27e428a3b5",
+        "speak_time": "已脱敏_342a9d222d28",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_b61763d6e276",
+        "speak_time": "已脱敏_7403adeef1d8",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_54e4b13e4b71",
+        "speak_time": "已脱敏_4fcdf01c7574",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_330e64119726",
+        "speak_time": "已脱敏_bd9f9e4c0fb3",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_1d49da144b12",
+        "speak_time": "已脱敏_2d4d0261bd63",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_30e784c8d2dc",
+        "speak_time": "已脱敏_ee2370badf44",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_e37d302721aa",
+        "speak_time": "已脱敏_ecdecaa7a4b5",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_07e3ea650155",
+        "speak_time": "已脱敏_5f223d0c7095",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_627c5399be87",
+        "speak_time": "已脱敏_edc8a9b9e3fa",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_6439ca50eeb1",
+        "speak_time": "已脱敏_a67aed50b90b",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_7de161989a48",
+        "speak_time": "已脱敏_4ec920c1f18c",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_18743c44881a",
+        "speak_time": "已脱敏_baffc4a4f23f",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_baf5fed1c8c9",
+        "speak_time": "已脱敏_9c0057818129",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_8a39428a4826",
+        "speak_time": "已脱敏_b2cfec0252d2",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_1dd25580e85c",
+        "speak_time": "已脱敏_f69d8ea61db6",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_c971a0262af7",
+        "speak_time": "已脱敏_f09004931902",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_033ccec98535",
+        "speak_time": "已脱敏_9b123c602f2f",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_ba281f97a476",
+        "speak_time": "已脱敏_eebeac07bb4d",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_64a74a707e17",
+        "speak_time": "已脱敏_360983d3d756",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_c90c70f76efd",
+        "speak_time": "已脱敏_42d6d63f53a7",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_9629c17f7a71",
+        "speak_time": "已脱敏_9886381f29e8",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_1402b8e6c41b",
+        "speak_time": "已脱敏_32f678932fd9",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_80aff5674bd1",
+        "speak_time": "已脱敏_ef65e68ad4d9",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_3950f1f8b577",
+        "speak_time": "已脱敏_0cd3150ed003",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_0b45753804bc",
+        "speak_time": "已脱敏_eabcd2ab8056",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_6e126ac20dd8",
+        "speak_time": "已脱敏_0255d39c5de0",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_5ca1647f66af",
+        "speak_time": "已脱敏_11167422215c",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_44e1bb5fb1d1",
+        "speak_time": "已脱敏_f38ff536bb83",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_6dbf3b368a99",
+        "speak_time": "已脱敏_e055c794723b",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_5c3687c733fb",
+        "speak_time": "已脱敏_3705bd063fe6",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_fae9d763e065",
+        "speak_time": "已脱敏_be34eabaa1a8",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_66c2c113397b",
+        "speak_time": "已脱敏_596f4b937ba0",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      },
+      {
+        "content": "已脱敏_f5a9f7a099bf",
+        "speak_time": "已脱敏_80b0ede3fa91",
+        "speaker_name": {
+          "en_us": "已脱敏_b1b778367e6c",
+          "zh_cn": "已脱敏_b1b778367e6c"
+        },
+        "user_type": 2
+      },
+      {
+        "content": "已脱敏_43497df601a5",
+        "speak_time": "已脱敏_8a2a4a43f7d2",
+        "speaker_name": {
+          "en_us": "已脱敏_b2aab5f5c018",
+          "zh_cn": "已脱敏_b2aab5f5c018"
+        },
+        "user_type": 1
+      }
+    ]
+  }
+}

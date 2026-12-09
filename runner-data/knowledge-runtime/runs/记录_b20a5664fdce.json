@@ -1,0 +1,41 @@
+{
+  "runType": "已脱敏_6c29be286c9a",
+  "startedAt": "2000-01-01T00:00:00Z",
+  "finishedAt": "2000-01-01T00:00:00Z",
+  "dreaming": {
+    "status": "已脱敏_1a09686be530",
+    "productionRelease": "已脱敏_dca8ce4a0b97",
+    "published": false
+  },
+  "jobSummary": {
+    "asOf": "2000-01-01T00:00:00Z",
+    "since": "2000-01-01T00:00:00Z",
+    "completeActiveJobs": [
+      "已脱敏_1fb1cb740b2d",
+      "已脱敏_5da15a359a91",
+      "已脱敏_79c8395abf61",
+      "已脱敏_bf634dd0a520",
+      "已脱敏_58aa70c430e3",
+      "已脱敏_32613f826f76",
+      "已脱敏_aa171905114b"
+    ],
+    "incompleteActiveJobs": [
+      "已脱敏_5a8055e9c0dc"
+    ],
+    "timestampedChanges": 0,
+    "recentLocalArtifacts": 0,
+    "filesChanged": 0,
+    "coverageNote": "已脱敏_ccdaeb617cd1"
+  },
+  "backup": "已脱敏_0fd3bfddc154",
+  "isolatedPublishReplay": {
+    "result": "已脱敏_1cb675939222",
+    "affected": [
+      "已脱敏_c170b0e47d54"
+    ],
+    "untouchedPages": 2,
+    "nextPassNoChanges": true
+  },
+  "productionArtifactsUnchanged": true,
+  "scheduledRun": false
+}

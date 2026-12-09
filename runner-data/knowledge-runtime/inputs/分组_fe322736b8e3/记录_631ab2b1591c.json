@@ -1,0 +1,27 @@
+{
+  "conversationPending": 123,
+  "calendar": "已脱敏_aecbedd67368",
+  "chatPending": 0,
+  "runId": "ref_fe322736b8e3",
+  "needsScope": 44,
+  "verifyValid": true,
+  "newExplicitCorrection": 1,
+  "weekly": "已脱敏_59960954e5ed",
+  "closedAt": "2000-01-01T00:00:00Z",
+  "preservePreviousCursors": true,
+  "indexedOnly": 5,
+  "materialPending": 21,
+  "nextPriority": "已脱敏_6c662c71d811",
+  "businessWrites": false,
+  "materialGroupsProcessed": 5,
+  "localMessageCheck": "已脱敏_9ee7ebda537b",
+  "timing": "已脱敏_aee67faf3593",
+  "relationWarnings": 8,
+  "nextCursor": {
+    "threadId": "ref_a7d2d8237231",
+    "cursor": "ref_ba3fc495786d"
+  },
+  "newKnowledge": 0,
+  "schedule": "已脱敏_5d0e23384bc6",
+  "newReviewedTurns": 2
+}

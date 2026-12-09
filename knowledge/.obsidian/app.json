@@ -1,0 +1,10 @@
+{
+  "newFileLocation": "folder",
+  "newFileFolderPath": "01_待整理",
+  "attachmentFolderPath": "附件",
+  "alwaysUpdateLinks": true,
+  "useMarkdownLinks": true,
+  "showLineNumber": true,
+  "readableLineLength": true,
+  "promptDelete": true
+}

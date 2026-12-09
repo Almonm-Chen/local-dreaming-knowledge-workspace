@@ -1,0 +1,135 @@
+{
+  "valid": true,
+  "nodeId": "ref_1e574bf1b333",
+  "nodeName": "已脱敏_deb4efbfd993",
+  "validationPhase": "已脱敏_c238d814a82a",
+  "contractSchemaVersion": "已脱敏_493d1b36f5f3",
+  "assessmentRecommendation": null,
+  "continuationAllowed": null,
+  "hrDeliveryNotices": [
+    {
+      "outputIndex": 1,
+      "notice": "已脱敏_1b308ce68da1"
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "outputs": [
+    {
+      "index": 1,
+      "kind": "已脱敏_edd97978e615",
+      "fileName": "已脱敏_8532a07ee0f2",
+      "key_f4bdc7657598": "已脱敏_7948bc02f622"
+    }
+  ],
+  "formal": true,
+  "receipt": {
+    "receiptId": "ref_e886e50c8f4b",
+    "nodeId": "ref_1e574bf1b333",
+    "validationPhase": "已脱敏_c238d814a82a",
+    "contractSchemaVersion": "已脱敏_493d1b36f5f3",
+    "assessmentRecommendation": null,
+    "continuationAllowed": null,
+    "issuedAt": "2000-01-01T00:00:00Z",
+    "expiresAt": "2000-01-01T00:00:00Z",
+    "outputs": [
+      {
+        "index": 1,
+        "kind": "已脱敏_edd97978e615",
+        "fileName": "已脱敏_8532a07ee0f2",
+        "key_f4bdc7657598": "已脱敏_7948bc02f622"
+      }
+    ],
+    "runnerVersion": "已脱敏_eea209302de4",
+    "ruleDigest": "已脱敏_c940742052d8",
+    "formalContractDigest": "已脱敏_3a320825a0b5",
+    "priorAssessmentReceiptId": "ref_92c71aba04fb",
+    "identity": {
+      "jobId": "ref_b18fc807e529",
+      "jobCode": "已脱敏_79c8395abf61",
+      "jobName": "示例岗位c57f83c",
+      "applicationId": "ref_faeeccd6417a",
+      "talentId": "ref_226f497928d7",
+      "candidateName": "人员0b818e8"
+    },
+    "workspaceRoot": "已脱敏_07a2179dd309",
+    "contextId": "ref_eff824f63431",
+    "materials": {
+      "jobHandbook": {
+        "source": "ref_d6776324513a",
+        "key_f4bdc7657598": "已脱敏_109b90f04b4a",
+        "filePath": "已脱敏_9604bd50964c",
+        "complete": null
+      },
+      "key_0ea84286808d": {
+        "source": "ref_a685dc3843a7",
+        "key_f4bdc7657598": "已脱敏_109b90f04b4a",
+        "filePath": "已脱敏_9604bd50964c",
+        "complete": null
+      },
+      "candidateResume": {
+        "source": "ref_4340ec39e9a9",
+        "key_f4bdc7657598": "已脱敏_206b870138af",
+        "filePath": "已脱敏_0541a05af814",
+        "complete": null
+      },
+      "finalFirstInterviewCard": {
+        "source": "ref_4d8669b3f1fa",
+        "key_f4bdc7657598": "已脱敏_a11a6035fe1f",
+        "filePath": "已脱敏_7b8805e4e897",
+        "complete": null
+      },
+      "firstInterviewTranscript": {
+        "source": "ref_61614bc365e3",
+        "key_f4bdc7657598": "已脱敏_14453fc00b84",
+        "filePath": "已脱敏_4d0b813332c8",
+        "complete": true
+      },
+      "firstInterviewAiAssessment": {
+        "source": "ref_104ff74183df",
+        "key_f4bdc7657598": "已脱敏_6de966580a52",
+        "filePath": "已脱敏_b0e2fa452dec",
+        "complete": null
+      },
+      "interviewerEvaluation": {
+        "source": "ref_80c5771f4cf2",
+        "key_f4bdc7657598": "已脱敏_dc0e21f9005c",
+        "filePath": null,
+        "complete": null
+      },
+      "recruitmentJurisdiction": {
+        "source": "ref_fe78c3b6bba6",
+        "key_f4bdc7657598": "已脱敏_c5752e238948",
+        "filePath": null,
+        "complete": null
+      },
+      "interviewDuration": {
+        "source": "ref_4a327f5ec5ec",
+        "key_f4bdc7657598": "已脱敏_49a49528c685",
+        "filePath": null,
+        "complete": null
+      },
+      "dimensionsSelected": {
+        "source": "ref_30e7f7929902",
+        "key_f4bdc7657598": "已脱敏_009a2ac14ecb",
+        "filePath": null,
+        "complete": null
+      },
+      "hrCardConfirmed": {
+        "key": "ref_2aa0a764ccc8",
+        "source": "ref_cdae08536c44",
+        "operator": "已脱敏_b2e4d0a74b36",
+        "confirmedAt": "2000-01-01T00:00:00Z",
+        "key_1e73812fb0a7": "已脱敏_7948bc02f622",
+        "outputFilePath": "已脱敏_986931812050"
+      }
+    },
+    "jdSource": {
+      "type": "已脱敏_1efdc67b7180"
+    },
+    "archives": {}
+  },
+  "linkedAssessmentReceipt": "已脱敏_92c71aba04fb",
+  "continuationWarning": null,
+  "continuationAuthorization": null
+}

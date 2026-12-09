@@ -1,0 +1,19 @@
+{
+  "scenario": "已脱敏_20307ddc2954",
+  "sources": [
+    {
+      "path": "已脱敏_806d6e18acbb",
+      "key_f4bdc7657598": "已脱敏_bce584fd056b"
+    },
+    {
+      "path": "已脱敏_972b37e601a5",
+      "key_f4bdc7657598": "已脱敏_030052425d9b"
+    }
+  ],
+  "status": "open",
+  "type": "已脱敏_5be1cc7672a3",
+  "description": "已脱敏_4c6181236541",
+  "matchMode": "已脱敏_6e523b481b3b",
+  "action": "已脱敏_11e1c4dad2ce",
+  "id": "ref_369070df91d8"
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "outputs": [
+    {
+      "receiptId": "ref_52232ee360f1",
+      "nodeId": "ref_9da68e017842",
+      "kind": "已脱敏_edd97978e615",
+      "fileName": "已脱敏_5995b8fd0478",
+      "key_f4bdc7657598": "已脱敏_b330bd139528",
+      "identity": {
+        "jobId": "ref_b18fc807e529",
+        "jobCode": "已脱敏_79c8395abf61",
+        "jobName": "示例岗位c57f83c",
+        "applicationId": "ref_5310ce7382c5",
+        "talentId": "ref_b662207c0528",
+        "candidateName": "人员363ee4d"
+      },
+      "runnerVersion": "已脱敏_57f80f7f54bc",
+      "ruleDigest": "已脱敏_b9851e5fd92a",
+      "formalContractDigest": "已脱敏_3a320825a0b5",
+      "sourceVersions": {
+        "key_fb0c0ac2665f": "已脱敏_c0d83161e5b6",
+        "key_0813ed7f099b": "已脱敏_728d51813a46",
+        "key_28e66003e352": "已脱敏_995822bad4cc",
+        "key_9322aa8e3339": "已脱敏_9b9db99b8cf1",
+        "key_ca5854ec0470": "已脱敏_75eda5c17cb2",
+        "operator": "已脱敏_b2e4d0a74b36",
+        "legacy_jd_compatibility": "已脱敏_41a6dee07a4e",
+        "legacy_request_first": "已脱敏_2876d7a6201a"
+      },
+      "materials": {
+        "jobHandbook": {
+          "source": "ref_a6c640071092",
+          "key_f4bdc7657598": "已脱敏_109b90f04b4a",
+          "filePath": "已脱敏_9604bd50964c",
+          "complete": null
+        },
+        "key_0ea84286808d": {
+          "source": "ref_a77a57f57490",
+          "key_f4bdc7657598": "已脱敏_109b90f04b4a",
+          "filePath": "已脱敏_9604bd50964c",
+          "complete": null
+        },
+        "candidateResume": {
+          "source": "ref_26318f0d183e",
+          "key_f4bdc7657598": "已脱敏_37f59d8a9414",
+          "filePath": "已脱敏_72a00dd7ac1a",
+          "complete": null
+        },
+        "interviewRegistration": {
+          "source": "ref_2ff583d29710",
+          "key_f4bdc7657598": "已脱敏_6c633b94e6e3",
+          "filePath": null,
+          "complete": null
+        },
+        "interviewDuration": {
+          "source": "ref_f2a70f37195f",
+          "key_f4bdc7657598": "已脱敏_49a49528c685",
+          "filePath": null,
+          "complete": null
+        },
+        "recruitmentJurisdiction": {
+          "source": "ref_f2a70f37195f",
+          "key_f4bdc7657598": "已脱敏_5b943216f982",
+          "filePath": null,
+          "complete": null
+        },
+        "dimensionsSelected": {
+          "source": "ref_ca5b6ccecb06",
+          "key_f4bdc7657598": "已脱敏_3c569d05db79",
+          "filePath": null,
+          "complete": null
+        },
+        "phoneScreenPassed": {
+          "key": "ref_14f411b0a816",
+          "source": "ref_80157b38f95e",
+          "operator": "已脱敏_b2e4d0a74b36",
+          "confirmedAt": "2000-01-01",
+          "outputFilePath": null
+        },
+        "hrCardConfirmed": {
+          "key": "ref_2aa0a764ccc8",
+          "source": "ref_96cceb24bc07",
+          "operator": "已脱敏_b2e4d0a74b36",
+          "confirmedAt": "2000-01-01",
+          "outputFilePath": "已脱敏_9ca546e8e530",
+          "key_1e73812fb0a7": "已脱敏_b330bd139528"
+        }
+      },
+      "archivedAt": "2000-01-01T00:00:00Z",
+      "validationStatus": "已脱敏_f3448ef86b3f",
+      "validationWarning": null
+    }
+  ]
+}

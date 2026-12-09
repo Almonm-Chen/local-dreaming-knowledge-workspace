@@ -1,0 +1,96 @@
+{
+  "applicationId": "ref_e325324fdf9d",
+  "talentId": "ref_c8374a829b2d",
+  "observedAt": "2000-01-01T00:00:00Z",
+  "source": "ref_07092a580ea2",
+  "educationList": [
+    {
+      "degree": 6,
+      "education_type": 2,
+      "end_time": "已脱敏_eb0264f97080",
+      "field_of_study": "已脱敏_9c61b3025c99",
+      "id": "ref_7a7c934c7b5f",
+      "school": "已脱敏_83c220ab74ed",
+      "start_time": "已脱敏_d195a279b1e1",
+      "tag_list": [
+        2,
+        3
+      ]
+    }
+  ],
+  "careerList": [
+    {
+      "career_type": 2,
+      "company": "已脱敏_a5c78b6b5695",
+      "customized_data_list": [
+        {
+          "id": "ref_b40461a06da2",
+          "name": {
+            "en_us": "",
+            "zh_cn": "已脱敏_a5c7d457a304"
+          },
+          "object_id": "ref_11b27334407a",
+          "object_type": 1,
+          "value": {
+            "content": "已脱敏_caba39bc2431"
+          }
+        },
+        {
+          "id": "ref_207fa34b6416",
+          "name": {
+            "en_us": "",
+            "zh_cn": "已脱敏_6f518526f609"
+          },
+          "object_id": "ref_9b1008b8b518",
+          "object_type": 1,
+          "value": {
+            "content": "已脱敏_14aec2281517"
+          }
+        }
+      ],
+      "end_time": "已脱敏_57e6e93f9f15",
+      "id": "ref_8350547e1f8d",
+      "start_time": "已脱敏_99a21dacb6fc",
+      "tag_list": [
+        10,
+        14
+      ],
+      "title": "已脱敏_0bf1a0b731c5"
+    },
+    {
+      "career_type": 2,
+      "company": "已脱敏_d53b12dd67d0",
+      "customized_data_list": [
+        {
+          "id": "ref_65fc95988721",
+          "name": {
+            "en_us": "",
+            "zh_cn": "已脱敏_a5c7d457a304"
+          },
+          "object_id": "ref_11b27334407a",
+          "object_type": 1,
+          "value": {
+            "content": "已脱敏_9c0fd72e1725"
+          }
+        },
+        {
+          "id": "ref_caa25999f9d9",
+          "name": {
+            "en_us": "",
+            "zh_cn": "已脱敏_6f518526f609"
+          },
+          "object_id": "ref_9b1008b8b518",
+          "object_type": 1,
+          "value": {
+            "content": "已脱敏_14aec2281517"
+          }
+        }
+      ],
+      "end_time": "已脱敏_c7d130a1f20d",
+      "id": "ref_31b46e9eb322",
+      "start_time": "已脱敏_81140f17de25",
+      "title": "已脱敏_bbe25748a12d"
+    }
+  ],
+  "missing": []
+}

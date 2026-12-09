@@ -1,0 +1,16 @@
+{
+  "status": "已脱敏_af5ecebf0635",
+  "taskId": "ref_c6d9ca2c8c75",
+  "recorded": 1,
+  "failures": [],
+  "appliedDisclosures": [],
+  "deliveryLine": null,
+  "applicationSummary": {
+    "applied": 0,
+    "notUsed": 1,
+    "unchecked": 0,
+    "emptySummary": false
+  },
+  "applicationReviewStatus": "已脱敏_ed4dedeb6700",
+  "meaning": "已脱敏_d3d37d3c1e7a"
+}

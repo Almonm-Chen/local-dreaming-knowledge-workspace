@@ -1,0 +1,24 @@
+{
+  "runId": "ref_4a9948522f2a",
+  "closedAt": "2000-01-01T00:00:00Z",
+  "calendar": "已脱敏_2d01aa63f22f",
+  "materialProcessed": 7,
+  "indexedOnly": 6,
+  "synthesized": 1,
+  "materialPending": 0,
+  "updatedKnowledge": "已脱敏_f0949305f119",
+  "knowledgeStatus": "已脱敏_e2c277d5d5ea",
+  "reviewedTurns": 8,
+  "conversationPending": 84,
+  "needsScope": 42,
+  "chatPending": 0,
+  "weekly": "已脱敏_168092c5c061",
+  "schedule": "已脱敏_bc03916cb41d",
+  "cursors": {
+    "key_e943a77bf5d1": 92,
+    "key_dff7ccd8cc73": 399
+  },
+  "nextPriority": "已脱敏_68a2105b46be",
+  "businessWrites": false,
+  "note": "已脱敏_516a83631ac2"
+}

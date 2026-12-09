@@ -1,0 +1,15 @@
+{
+  "planId": "ref_2c3fda42f9f2",
+  "operationId": "ref_d561ff3b0665",
+  "reviewedKnowledgeIds": [],
+  "relations": [],
+  "dismissedCandidateIds": [
+    "ref_2a40efd1b8c0",
+    "ref_f8e415b3ae42"
+  ],
+  "dismissalNotes": {
+    "key_2a40efd1b8c0": "已脱敏_b1ad94b5481c",
+    "key_f8e415b3ae42": "已脱敏_8952aada0cdf"
+  },
+  "complete": false
+}

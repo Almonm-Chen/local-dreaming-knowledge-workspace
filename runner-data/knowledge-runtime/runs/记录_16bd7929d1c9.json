@@ -1,0 +1,23 @@
+{
+  "status": "已脱敏_af5ecebf0635",
+  "changedFiles": 10,
+  "indexedSources": 805,
+  "distinctContents": 698,
+  "pendingContents": 25,
+  "seconds": 32.868,
+  "errors": [],
+  "runAt": "2000-01-01T00:00:00Z",
+  "changedPaths": [
+    "已脱敏_806d6e18acbb",
+    "已脱敏_972b37e601a5",
+    "已脱敏_6c1e95e58b73",
+    "已脱敏_31709e33d7d8",
+    "已脱敏_ddddfc133c2d",
+    "已脱敏_030063a92897",
+    "已脱敏_72013a761c93",
+    "已脱敏_295234624369",
+    "已脱敏_f4fe58eb6264",
+    "已脱敏_9bdb8b98db91"
+  ],
+  "sourceWorkspaces": 4
+}

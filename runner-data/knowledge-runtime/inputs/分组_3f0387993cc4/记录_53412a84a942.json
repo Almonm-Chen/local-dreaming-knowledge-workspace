@@ -1,0 +1,55 @@
+{
+  "planId": "ref_16fd83e65441",
+  "operationId": "ref_7aac7eb7bc92",
+  "reviewedKnowledgeIds": [
+    "ref_d0611bb27bc9",
+    "ref_b30637786135",
+    "ref_10c16150b5f7",
+    "ref_19cbbdbbd8e4"
+  ],
+  "relations": [
+    {
+      "from": "已脱敏_b30637786135",
+      "to": "已脱敏_d0611bb27bc9",
+      "type": "已脱敏_305df9fdb959",
+      "reason": "已脱敏_b586f464ad1c",
+      "scope": "已脱敏_972747603b12",
+      "evidence": [
+        {
+          "path": "已脱敏_b4b303fe1947",
+          "key_f4bdc7657598": "已脱敏_3f40d8862a7b"
+        },
+        {
+          "path": "已脱敏_c1f89f9c5cf2",
+          "key_f4bdc7657598": "已脱敏_7994d9d0c40f"
+        },
+        {
+          "path": "已脱敏_9e0a76e82439",
+          "key_f4bdc7657598": "已脱敏_542bbc3b3263"
+        }
+      ]
+    },
+    {
+      "from": "已脱敏_10c16150b5f7",
+      "to": "已脱敏_b30637786135",
+      "type": "已脱敏_2923581e437e",
+      "reason": "已脱敏_720967e91222",
+      "scope": "已脱敏_e25133e7c775",
+      "evidence": [
+        {
+          "path": "已脱敏_9fe72c946dc9",
+          "key_f4bdc7657598": "已脱敏_a75377c8d7a5"
+        },
+        {
+          "path": "已脱敏_f71006c891db",
+          "key_f4bdc7657598": "已脱敏_de95a78bb2cc"
+        },
+        {
+          "path": "已脱敏_c1f89f9c5cf2",
+          "key_f4bdc7657598": "已脱敏_7994d9d0c40f"
+        }
+      ]
+    }
+  ],
+  "complete": false
+}

@@ -1,0 +1,65 @@
+{
+  "collapse-filter": false,
+  "search": "(path:\"生成_候选人\" OR path:\"生成_机构\" OR path:\"生成_岗位\") -tag:#图谱/公司主体",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": false,
+  "collapse-color-groups": true,
+  "colorGroups": [
+    {
+      "query": "tag:#图谱/候选人",
+      "color": {
+        "a": 1,
+        "rgb": 4359668
+      }
+    },
+    {
+      "query": "tag:#图谱/学校",
+      "color": {
+        "a": 1,
+        "rgb": 3450963
+      }
+    },
+    {
+      "query": "tag:#图谱/公司",
+      "color": {
+        "a": 1,
+        "rgb": 16485376
+      }
+    },
+    {
+      "query": "tag:#图谱/教育经历",
+      "color": {
+        "a": 1,
+        "rgb": 44225
+      }
+    },
+    {
+      "query": "tag:#图谱/工作经历",
+      "color": {
+        "a": 1,
+        "rgb": 9323693
+      }
+    },
+    {
+      "query": "tag:#图谱/岗位",
+      "color": {
+        "a": 1,
+        "rgb": 7396294
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": true,
+  "centerStrength": 0.8000037282671866959,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 0.8000228611006374943,
+  "close": true
+}

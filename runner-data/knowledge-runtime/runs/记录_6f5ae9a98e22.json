@@ -1,0 +1,37 @@
+{
+  "runId": "ref_81c9ba19c979",
+  "calendar": "已脱敏_7e98d20820f5",
+  "firstClockAt": "2000-01-01T00:00:00Z",
+  "checkpointAt": "2000-01-01T00:00:00Z",
+  "weekly": "已脱敏_a8f48b776825",
+  "updatedKnowledgeIds": [
+    "ref_d0611bb27bc9",
+    "ref_b30637786135",
+    "ref_3e8dc1078019",
+    "ref_b830ab3099b3"
+  ],
+  "newKnowledge": 0,
+  "indexedOnly": 5,
+  "pendingContents": 86,
+  "conversationPending": 95,
+  "needsScope": 29,
+  "chatPending": 0,
+  "conversationTurnsRead": 11,
+  "conversationTurnsRegistered": 4,
+  "newConversationTaskFacts": 1,
+  "methodEndorsementsRegistered": 0,
+  "regression": {
+    "priorPassed": 2,
+    "pending": 10,
+    "failed": 0
+  },
+  "verificationValid": true,
+  "relationWarnings": 0,
+  "activeRelations": 12,
+  "scopeGap": "已脱敏_2bcab2395989",
+  "observation": "已脱敏_e7893c164021",
+  "nextPriority": "已脱敏_96eac2ec22ef",
+  "timingNote": "已脱敏_02ab203f93a6",
+  "scheduleNote": "已脱敏_dd5a23b02f3f",
+  "businessWrites": false
+}

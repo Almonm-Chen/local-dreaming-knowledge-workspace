@@ -1,0 +1,132 @@
+{
+  "tool": "已脱敏_845880a93df5",
+  "dryRun": false,
+  "target": {
+    "applicationId": "ref_419561771c83",
+    "talentId": "ref_4a3bf48438a3",
+    "groupName": "已脱敏_b0270970030a",
+    "fieldName": "已脱敏_110ef1d41ff7",
+    "operatorId": "ref_944f395a55a1"
+  },
+  "fieldStructure": {
+    "uiPath": "已脱敏_afb681d2f979",
+    "groupName": "已脱敏_b0270970030a",
+    "fieldName": "已脱敏_110ef1d41ff7"
+  },
+  "matchedField": {
+    "source": "ref_c7a846a7d24f",
+    "fieldDefined": true,
+    "valuePresent": false,
+    "groupId": "ref_ae633eaf1aad",
+    "groupObjectId": "ref_ae633eaf1aad",
+    "groupObjectType": 11,
+    "childId": "ref_bffb4156ac5e",
+    "childObjectId": "ref_bffb4156ac5e",
+    "childObjectType": 2,
+    "existingContentLength": 0
+  },
+  "schema": {
+    "status": "已脱敏_7060cd85e666",
+    "path": "已脱敏_861e1a21b06a",
+    "groupCount": 18,
+    "response": {
+      "httpStatus": 200,
+      "code": 0,
+      "msg": "ok",
+      "errorCode": null,
+      "errorType": null,
+      "retryable": false,
+      "attempts": 1
+    }
+  },
+  "warnings": [
+    "已脱敏_c459a5582dc1",
+    "已脱敏_a7631b8000c0"
+  ],
+  "idempotency": {
+    "existingContent": false,
+    "contentMatchesExisting": false,
+    "actionIfConfirmed": "已脱敏_63fd31f8e279"
+  },
+  "formalValidation": {
+    "required": false,
+    "advisoryOnly": true,
+    "status": "已脱敏_fb876198ee71",
+    "reason": "已脱敏_e2d94b0b0add",
+    "receiptId": "ref_bbcc4acb0bad",
+    "nodeId": null
+  },
+  "groupPreservation": {
+    "required": true,
+    "safeToWrite": true,
+    "strategy": "已脱敏_2bb85142c0f0",
+    "reason": null,
+    "requiredFieldNames": [
+      "已脱敏_110ef1d41ff7",
+      "已脱敏_cac709330dd2",
+      "已脱敏_d0132aba1937"
+    ],
+    "writeFieldNames": [
+      "已脱敏_110ef1d41ff7"
+    ],
+    "preservedSiblingFields": []
+  },
+  "status": "已脱敏_387ad1398c49",
+  "response": {
+    "httpStatus": 200,
+    "code": 0,
+    "msg": "ok",
+    "errorCode": null,
+    "errorType": null,
+    "retryable": false,
+    "attempts": 1,
+    "dataKeys": [
+      "已脱敏_0fa657634122",
+      "已脱敏_d901f04f1f6f",
+      "已脱敏_30fa2e29faf8"
+    ]
+  },
+  "verification": {
+    "status": "已脱敏_7060cd85e666",
+    "matchedField": true,
+    "contentMatches": true,
+    "groupPreserved": true,
+    "groupVerification": {
+      "ok": true,
+      "strategy": "已脱敏_2bb85142c0f0",
+      "targetMatches": true,
+      "requiredFieldsPresentInSchema": true,
+      "missingSchemaFields": [],
+      "siblingValuesPreserved": true,
+      "siblingMismatches": [],
+      "verifiedFieldNames": [
+        "已脱敏_110ef1d41ff7"
+      ]
+    },
+    "response": {
+      "httpStatus": 200,
+      "code": 0,
+      "msg": "ok",
+      "errorCode": null,
+      "errorType": null,
+      "retryable": false,
+      "attempts": 1
+    }
+  },
+  "sideEffectContract": {
+    "targetType": "已脱敏_ff6186b1f652",
+    "target": {
+      "applicationId": "ref_419561771c83",
+      "talentId": "ref_4a3bf48438a3",
+      "groupName": "已脱敏_b0270970030a",
+      "fieldName": "已脱敏_110ef1d41ff7",
+      "operatorId": "ref_944f395a55a1"
+    },
+    "operation": "已脱敏_53de1528bad4",
+    "dryRun": false,
+    "wouldChange": true,
+    "externalWritePerformed": true,
+    "writeOutcomeUnknown": false,
+    "verificationPassed": true
+  }
+}

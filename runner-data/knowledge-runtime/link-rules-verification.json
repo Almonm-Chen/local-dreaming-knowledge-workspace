@@ -1,0 +1,21 @@
+{
+  "ruleDocument": "已脱敏_ad87a725bfcc",
+  "themes": 6,
+  "themeMembershipLinks": 13,
+  "internalBrokenLinks": [],
+  "verification": {
+    "valid": true,
+    "failures": [],
+    "indexedSources": 248,
+    "knowledgeRecords": 10,
+    "reusable": 3,
+    "pending": 7
+  },
+  "backup": {
+    "path": "已脱敏_4d29fff11046",
+    "key_f4bdc7657598": "已脱敏_66370df8c9d6",
+    "createdAt": "2000-01-01T00:00:00Z"
+  },
+  "cSourcesAdded": false,
+  "cWorkspaceModified": false
+}

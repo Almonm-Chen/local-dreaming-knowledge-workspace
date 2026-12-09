@@ -1,0 +1,26 @@
+{
+  "threadId": "ref_b8aa574e3811",
+  "verificationMethod": "已脱敏_61204eccd4ef",
+  "status": "已脱敏_9accd5280830",
+  "reviewedTurnIds": [
+    "ref_c23a38ea4591",
+    "ref_97beb5ddef7c",
+    "ref_e02368a9c810",
+    "ref_e6a00be4603b"
+  ],
+  "lastProcessedTurnId": "ref_e6a00be4603b",
+  "readThreadHasMore": true,
+  "candidates": [
+    {
+      "kind": "已脱敏_139e1ca1833a",
+      "turnId": "ref_97beb5ddef7c",
+      "userMessageId": "ref_927435b3d5f8",
+      "userQuote": "已脱敏_6070a49ad6aa",
+      "explicitBasis": "已脱敏_b9ee0b3f8483",
+      "finalAnswerMessageId": "ref_fb497e6374b9",
+      "finalAnswerQuote": "已脱敏_8f6726ef185b",
+      "jobCode": "已脱敏_32613f826f76",
+      "topic": "已脱敏_1eb420850858"
+    }
+  ]
+}

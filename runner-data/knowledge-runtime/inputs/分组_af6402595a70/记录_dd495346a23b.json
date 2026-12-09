@@ -1,0 +1,187 @@
+{
+  "taskId": "ref_d862d2dd9433",
+  "stage": "已脱敏_c156de014f9e",
+  "businessWorkspace": "已脱敏_07a2179dd309",
+  "knowledgeRoot": "已脱敏_a258e57c4bda",
+  "reusableKnowledge": [],
+  "advisoryKnowledge": [
+    {
+      "id": "ref_1b4e59c797c5",
+      "path": "已脱敏_d778551d327c",
+      "status": "已脱敏_293a041184b2",
+      "knowledgeVersion": "已脱敏_cbc640d8a493",
+      "sourceChanged": false,
+      "usableAsReference": false,
+      "score": 13,
+      "matchTerms": [
+        "已脱敏_e995dc8aa92c",
+        "已脱敏_82663effd9c2"
+      ],
+      "relatedBy": null,
+      "knowledgePurpose": "已脱敏_9ce29073c55b",
+      "applicability": {
+        "eligible": true,
+        "reasons": [],
+        "policyVersion": "已脱敏_378e036181d3",
+        "authority": "已脱敏_9c2bb02be19c"
+      },
+      "effectEvidence": "已脱敏_d9fca8929854"
+    },
+    {
+      "id": "ref_ba744b61d8f0",
+      "path": "已脱敏_28ee77727009",
+      "status": "已脱敏_293a041184b2",
+      "knowledgeVersion": "已脱敏_844dc2ec1481",
+      "sourceChanged": false,
+      "usableAsReference": false,
+      "score": 12,
+      "matchTerms": [
+        "已脱敏_ffdc4007d219",
+        "已脱敏_d83852faa2b9"
+      ],
+      "relatedBy": null,
+      "knowledgePurpose": "已脱敏_ea1a3e8088f3",
+      "applicability": {
+        "eligible": true,
+        "reasons": [],
+        "policyVersion": "已脱敏_378e036181d3",
+        "authority": "已脱敏_9c2bb02be19c"
+      },
+      "effectEvidence": "已脱敏_d9fca8929854"
+    },
+    {
+      "id": "ref_f54dc9c5fbf6",
+      "path": "已脱敏_3375a90760dc",
+      "status": "已脱敏_293a041184b2",
+      "knowledgeVersion": "已脱敏_766d41d100c4",
+      "sourceChanged": false,
+      "usableAsReference": false,
+      "score": 11,
+      "matchTerms": [
+        "已脱敏_82663effd9c2"
+      ],
+      "relatedBy": null,
+      "knowledgePurpose": "已脱敏_ea1a3e8088f3",
+      "applicability": {
+        "eligible": true,
+        "reasons": [],
+        "policyVersion": "已脱敏_378e036181d3",
+        "authority": "已脱敏_9c2bb02be19c"
+      },
+      "effectEvidence": "已脱敏_d9fca8929854"
+    }
+  ],
+  "sourceWarnings": [
+    {
+      "knowledgeId": "ref_b830ab3099b3",
+      "paths": [
+        "已脱敏_c1f89f9c5cf2",
+        "已脱敏_65b43c0ba00a"
+      ],
+      "kind": "已脱敏_9b1b45f157fa"
+    }
+  ],
+  "applicabilityWarnings": [],
+  "suggestion": {
+    "id": "ref_08c218a0cd39",
+    "taskId": "ref_d862d2dd9433",
+    "businessWorkspace": "已脱敏_07a2179dd309",
+    "knowledgeId": "ref_b830ab3099b3",
+    "knowledgeVersion": "已脱敏_51cccff57ded",
+    "trigger": "已脱敏_62990e1a69e1",
+    "basis": "已脱敏_41efd60fd60a",
+    "action": "已脱敏_2dfda5946243",
+    "limitations": "已脱敏_f4a8eedb3b6e",
+    "kind": "已脱敏_9b1b45f157fa",
+    "delivery": "已脱敏_ab916d8a1c61"
+  },
+  "uncertainKnowledge": [],
+  "excludedKnowledge": [
+    {
+      "id": "ref_d0611bb27bc9",
+      "reason": "已脱敏_e8130c83cb33"
+    },
+    {
+      "id": "ref_b30637786135",
+      "reason": "已脱敏_e8130c83cb33"
+    }
+  ],
+  "navigationKnowledge": [
+    {
+      "id": "ref_1b4e59c797c5",
+      "path": "已脱敏_d778551d327c",
+      "status": "已脱敏_293a041184b2",
+      "knowledgeVersion": "已脱敏_cbc640d8a493",
+      "sourceChanged": false,
+      "usableAsReference": false,
+      "score": 13,
+      "matchTerms": [
+        "已脱敏_e995dc8aa92c",
+        "已脱敏_82663effd9c2"
+      ],
+      "relatedBy": null,
+      "knowledgePurpose": "已脱敏_9ce29073c55b",
+      "applicability": {
+        "eligible": true,
+        "reasons": [],
+        "policyVersion": "已脱敏_378e036181d3",
+        "authority": "已脱敏_9c2bb02be19c"
+      },
+      "effectEvidence": "已脱敏_d9fca8929854"
+    }
+  ],
+  "approvedMethods": [],
+  "unverifiedExperiences": [
+    {
+      "id": "ref_ba744b61d8f0",
+      "path": "已脱敏_28ee77727009",
+      "status": "已脱敏_293a041184b2",
+      "knowledgeVersion": "已脱敏_844dc2ec1481",
+      "sourceChanged": false,
+      "usableAsReference": false,
+      "score": 12,
+      "matchTerms": [
+        "已脱敏_ffdc4007d219",
+        "已脱敏_d83852faa2b9"
+      ],
+      "relatedBy": null,
+      "knowledgePurpose": "已脱敏_ea1a3e8088f3",
+      "applicability": {
+        "eligible": true,
+        "reasons": [],
+        "policyVersion": "已脱敏_378e036181d3",
+        "authority": "已脱敏_9c2bb02be19c"
+      },
+      "effectEvidence": "已脱敏_d9fca8929854"
+    },
+    {
+      "id": "ref_f54dc9c5fbf6",
+      "path": "已脱敏_3375a90760dc",
+      "status": "已脱敏_293a041184b2",
+      "knowledgeVersion": "已脱敏_766d41d100c4",
+      "sourceChanged": false,
+      "usableAsReference": false,
+      "score": 11,
+      "matchTerms": [
+        "已脱敏_82663effd9c2"
+      ],
+      "relatedBy": null,
+      "knowledgePurpose": "已脱敏_ea1a3e8088f3",
+      "applicability": {
+        "eligible": true,
+        "reasons": [],
+        "policyVersion": "已脱敏_378e036181d3",
+        "authority": "已脱敏_9c2bb02be19c"
+      },
+      "effectEvidence": "已脱敏_d9fca8929854"
+    }
+  ],
+  "routineReuseSilent": true,
+  "usageMeaning": "已脱敏_8538002cfbc7",
+  "knowledgeVersions": {
+    "key_1b4e59c797c5": "已脱敏_cbc640d8a493",
+    "key_ba744b61d8f0": "已脱敏_844dc2ec1481",
+    "key_f54dc9c5fbf6": "已脱敏_766d41d100c4"
+  },
+  "relatedIssues": []
+}

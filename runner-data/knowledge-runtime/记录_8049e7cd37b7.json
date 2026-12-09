@@ -1,0 +1,701 @@
+{
+  "runAt": "2000-01-01T00:00:00Z",
+  "weekly": {
+    "status": "已脱敏_411d2afdf491",
+    "planId": "ref_fa4a211645e9",
+    "operationId": "ref_46355590b884",
+    "weeklyStatus": "completed",
+    "activeRelations": 6,
+    "reviewedKnowledge": 10,
+    "rehearsal": true,
+    "backup": {
+      "path": "已脱敏_2002eed0b26a",
+      "key_f4bdc7657598": "已脱敏_2aa9995896c7",
+      "createdAt": "2000-01-01T00:00:00Z"
+    }
+  },
+  "weeklyReplay": {
+    "status": "已脱敏_bdf741a61a8a",
+    "planId": "ref_fa4a211645e9",
+    "operationId": "ref_46355590b884",
+    "weeklyStatus": "completed"
+  },
+  "changedKnowledgeReviewed": [
+    "已脱敏_19cbbdbbd8e4"
+  ],
+  "unchangedReviewedCheckpointReused": 9,
+  "productionWeeklyUnchanged": true,
+  "reviewEvent": {
+    "status": "已脱敏_66cef100b09b",
+    "eventId": "ref_f77883cacb7f",
+    "path": "已脱敏_9cfca098a934",
+    "businessWorkspace": "已脱敏_07a2179dd309",
+    "knowledgeRoot": "已脱敏_a258e57c4bda"
+  },
+  "technicalObservation": {
+    "status": "已脱敏_66cef100b09b",
+    "eventId": "ref_03dd8d4eff9e",
+    "path": "已脱敏_7744f6b77bf9",
+    "businessWorkspace": "已脱敏_07a2179dd309",
+    "knowledgeRoot": "已脱敏_a258e57c4bda"
+  },
+  "verification": {
+    "valid": true,
+    "failures": [],
+    "indexedSources": 474,
+    "knowledgeRecords": 10,
+    "reusable": 3,
+    "pending": 7,
+    "relationWarnings": [],
+    "activeRelations": 6,
+    "reliabilitySchema": 3
+  },
+  "assessment": {
+    "schemaVersion": 3,
+    "assessedAt": "2000-01-01T00:00:00Z",
+    "items": [
+      {
+        "id": "ref_d0611bb27bc9",
+        "knowledgeVersion": "已脱敏_7611abd5ffa2",
+        "status": "已脱敏_8aae1701cacd",
+        "authority": "已脱敏_80db1ffd0ae3",
+        "evidenceBasis": "已脱敏_52e105498c02",
+        "sourceContentGroups": 1,
+        "sourceLocations": 1,
+        "evidenceIndependence": "已脱敏_9335a716a94a",
+        "sourceChanged": [],
+        "applicability": {
+          "eligible": true,
+          "reasons": [],
+          "policyVersion": "已脱敏_378e036181d3",
+          "authority": "已脱敏_9c2bb02be19c"
+        },
+        "scope": "已脱敏_4601b2bf1eed",
+        "exceptions": "已脱敏_fe2cbc02e4f3",
+        "actualApplications": 0,
+        "applicationTasks": 0,
+        "observations": {
+          "artifact_modified": 0,
+          "explicit_correction": 0,
+          "explicit_user_evaluation": 0,
+          "technical_check": 0,
+          "unknown": 0
+        },
+        "userReportedEffects": {
+          "helpReported": 0,
+          "problemReported": 0
+        },
+        "tasksWithoutExplicitFeedback": 0,
+        "corrections": [],
+        "lastReviewedAt": null,
+        "effectConclusion": "已脱敏_f0f6b33f0e86",
+        "historicalEvents": 0
+      },
+      {
+        "id": "ref_b30637786135",
+        "knowledgeVersion": "已脱敏_ade155c600ee",
+        "status": "已脱敏_8aae1701cacd",
+        "authority": "已脱敏_80db1ffd0ae3",
+        "evidenceBasis": "已脱敏_52e105498c02",
+        "sourceContentGroups": 1,
+        "sourceLocations": 1,
+        "evidenceIndependence": "已脱敏_9335a716a94a",
+        "sourceChanged": [],
+        "applicability": {
+          "eligible": true,
+          "reasons": [],
+          "policyVersion": "已脱敏_378e036181d3",
+          "authority": "已脱敏_9c2bb02be19c"
+        },
+        "scope": "已脱敏_92ac8632d9ea",
+        "exceptions": "已脱敏_87e6a746c459",
+        "actualApplications": 0,
+        "applicationTasks": 0,
+        "observations": {
+          "artifact_modified": 0,
+          "explicit_correction": 0,
+          "explicit_user_evaluation": 0,
+          "technical_check": 0,
+          "unknown": 0
+        },
+        "userReportedEffects": {
+          "helpReported": 0,
+          "problemReported": 0
+        },
+        "tasksWithoutExplicitFeedback": 0,
+        "corrections": [],
+        "lastReviewedAt": null,
+        "effectConclusion": "已脱敏_f0f6b33f0e86",
+        "historicalEvents": 0
+      },
+      {
+        "id": "ref_19cbbdbbd8e4",
+        "knowledgeVersion": "已脱敏_2b2baba237ae",
+        "status": "已脱敏_8aae1701cacd",
+        "authority": "已脱敏_80db1ffd0ae3",
+        "evidenceBasis": "已脱敏_52e105498c02",
+        "sourceContentGroups": 3,
+        "sourceLocations": 3,
+        "evidenceIndependence": "已脱敏_9335a716a94a",
+        "sourceChanged": [],
+        "applicability": {
+          "eligible": true,
+          "reasons": [],
+          "policyVersion": "已脱敏_378e036181d3",
+          "authority": "已脱敏_9c2bb02be19c"
+        },
+        "scope": "已脱敏_9b48cedf78c9",
+        "exceptions": "已脱敏_7db1d5acd89c",
+        "actualApplications": 1,
+        "applicationTasks": 1,
+        "observations": {
+          "artifact_modified": 0,
+          "explicit_correction": 0,
+          "explicit_user_evaluation": 0,
+          "technical_check": 1,
+          "unknown": 0
+        },
+        "userReportedEffects": {
+          "helpReported": 0,
+          "problemReported": 0
+        },
+        "tasksWithoutExplicitFeedback": 1,
+        "corrections": [],
+        "lastReviewedAt": "2000-01-01T00:00:00Z",
+        "effectConclusion": "已脱敏_f0f6b33f0e86",
+        "historicalEvents": 0
+      },
+      {
+        "id": "ref_1b4e59c797c5",
+        "knowledgeVersion": "已脱敏_cbc640d8a493",
+        "status": "已脱敏_293a041184b2",
+        "authority": "已脱敏_80db1ffd0ae3",
+        "evidenceBasis": "已脱敏_71223dcd780e",
+        "sourceContentGroups": 2,
+        "sourceLocations": 2,
+        "evidenceIndependence": "已脱敏_9335a716a94a",
+        "sourceChanged": [],
+        "applicability": {
+          "eligible": true,
+          "reasons": [],
+          "policyVersion": "已脱敏_378e036181d3",
+          "authority": "已脱敏_9c2bb02be19c"
+        },
+        "scope": "已脱敏_c66354c32336",
+        "exceptions": "已脱敏_436840394dd4",
+        "actualApplications": 0,
+        "applicationTasks": 0,
+        "observations": {
+          "artifact_modified": 0,
+          "explicit_correction": 0,
+          "explicit_user_evaluation": 0,
+          "technical_check": 0,
+          "unknown": 0
+        },
+        "userReportedEffects": {
+          "helpReported": 0,
+          "problemReported": 0
+        },
+        "tasksWithoutExplicitFeedback": 0,
+        "corrections": [],
+        "lastReviewedAt": null,
+        "effectConclusion": "已脱敏_f0f6b33f0e86",
+        "historicalEvents": 0
+      },
+      {
+        "id": "ref_ba744b61d8f0",
+        "knowledgeVersion": "已脱敏_844dc2ec1481",
+        "status": "已脱敏_293a041184b2",
+        "authority": "已脱敏_80db1ffd0ae3",
+        "evidenceBasis": "已脱敏_71223dcd780e",
+        "sourceContentGroups": 1,
+        "sourceLocations": 1,
+        "evidenceIndependence": "已脱敏_9335a716a94a",
+        "sourceChanged": [],
+        "applicability": {
+          "eligible": true,
+          "reasons": [],
+          "policyVersion": "已脱敏_378e036181d3",
+          "authority": "已脱敏_9c2bb02be19c"
+        },
+        "scope": "已脱敏_26b65fc402b8",
+        "exceptions": "已脱敏_1a7d2066402d",
+        "actualApplications": 0,
+        "applicationTasks": 0,
+        "observations": {
+          "artifact_modified": 0,
+          "explicit_correction": 0,
+          "explicit_user_evaluation": 0,
+          "technical_check": 0,
+          "unknown": 0
+        },
+        "userReportedEffects": {
+          "helpReported": 0,
+          "problemReported": 0
+        },
+        "tasksWithoutExplicitFeedback": 0,
+        "corrections": [],
+        "lastReviewedAt": null,
+        "effectConclusion": "已脱敏_f0f6b33f0e86",
+        "historicalEvents": 0
+      },
+      {
+        "id": "ref_3e8dc1078019",
+        "knowledgeVersion": "已脱敏_5c2abd9c5d1c",
+        "status": "已脱敏_293a041184b2",
+        "authority": "已脱敏_80db1ffd0ae3",
+        "evidenceBasis": "已脱敏_71223dcd780e",
+        "sourceContentGroups": 6,
+        "sourceLocations": 6,
+        "evidenceIndependence": "已脱敏_9335a716a94a",
+        "sourceChanged": [],
+        "applicability": {
+          "eligible": true,
+          "reasons": [],
+          "policyVersion": "已脱敏_378e036181d3",
+          "authority": "已脱敏_9c2bb02be19c"
+        },
+        "scope": "已脱敏_8467dc29fabf",
+        "exceptions": "已脱敏_5d5d0599731a",
+        "actualApplications": 0,
+        "applicationTasks": 0,
+        "observations": {
+          "artifact_modified": 0,
+          "explicit_correction": 0,
+          "explicit_user_evaluation": 0,
+          "technical_check": 0,
+          "unknown": 0
+        },
+        "userReportedEffects": {
+          "helpReported": 0,
+          "problemReported": 0
+        },
+        "tasksWithoutExplicitFeedback": 0,
+        "corrections": [],
+        "lastReviewedAt": null,
+        "effectConclusion": "已脱敏_f0f6b33f0e86",
+        "historicalEvents": 0
+      },
+      {
+        "id": "ref_1e51d6f5b592",
+        "knowledgeVersion": "已脱敏_0172cb570dcc",
+        "status": "已脱敏_293a041184b2",
+        "authority": "已脱敏_80db1ffd0ae3",
+        "evidenceBasis": "已脱敏_71223dcd780e",
+        "sourceContentGroups": 4,
+        "sourceLocations": 4,
+        "evidenceIndependence": "已脱敏_9335a716a94a",
+        "sourceChanged": [],
+        "applicability": {
+          "eligible": true,
+          "reasons": [],
+          "policyVersion": "已脱敏_378e036181d3",
+          "authority": "已脱敏_9c2bb02be19c"
+        },
+        "scope": "已脱敏_f626dc755ebc",
+        "exceptions": "已脱敏_a49b88890015",
+        "actualApplications": 0,
+        "applicationTasks": 0,
+        "observations": {
+          "artifact_modified": 0,
+          "explicit_correction": 0,
+          "explicit_user_evaluation": 0,
+          "technical_check": 0,
+          "unknown": 0
+        },
+        "userReportedEffects": {
+          "helpReported": 0,
+          "problemReported": 0
+        },
+        "tasksWithoutExplicitFeedback": 0,
+        "corrections": [],
+        "lastReviewedAt": null,
+        "effectConclusion": "已脱敏_f0f6b33f0e86",
+        "historicalEvents": 0
+      },
+      {
+        "id": "ref_7ef1ec8dbaee",
+        "knowledgeVersion": "已脱敏_6deb2b6a8944",
+        "status": "已脱敏_293a041184b2",
+        "authority": "已脱敏_80db1ffd0ae3",
+        "evidenceBasis": "已脱敏_71223dcd780e",
+        "sourceContentGroups": 4,
+        "sourceLocations": 4,
+        "evidenceIndependence": "已脱敏_9335a716a94a",
+        "sourceChanged": [],
+        "applicability": {
+          "eligible": true,
+          "reasons": [],
+          "policyVersion": "已脱敏_378e036181d3",
+          "authority": "已脱敏_9c2bb02be19c"
+        },
+        "scope": "已脱敏_73e009fa89bd",
+        "exceptions": "已脱敏_753391d7e22a",
+        "actualApplications": 0,
+        "applicationTasks": 0,
+        "observations": {
+          "artifact_modified": 0,
+          "explicit_correction": 0,
+          "explicit_user_evaluation": 0,
+          "technical_check": 0,
+          "unknown": 0
+        },
+        "userReportedEffects": {
+          "helpReported": 0,
+          "problemReported": 0
+        },
+        "tasksWithoutExplicitFeedback": 0,
+        "corrections": [],
+        "lastReviewedAt": null,
+        "effectConclusion": "已脱敏_f0f6b33f0e86",
+        "historicalEvents": 0
+      },
+      {
+        "id": "ref_d3ddb9886db5",
+        "knowledgeVersion": "已脱敏_5b33b529465d",
+        "status": "已脱敏_293a041184b2",
+        "authority": "已脱敏_80db1ffd0ae3",
+        "evidenceBasis": "已脱敏_71223dcd780e",
+        "sourceContentGroups": 3,
+        "sourceLocations": 3,
+        "evidenceIndependence": "已脱敏_9335a716a94a",
+        "sourceChanged": [],
+        "applicability": {
+          "eligible": true,
+          "reasons": [],
+          "policyVersion": "已脱敏_378e036181d3",
+          "authority": "已脱敏_9c2bb02be19c"
+        },
+        "scope": "已脱敏_c5da7656c56b",
+        "exceptions": "已脱敏_c55396479f03",
+        "actualApplications": 0,
+        "applicationTasks": 0,
+        "observations": {
+          "artifact_modified": 0,
+          "explicit_correction": 0,
+          "explicit_user_evaluation": 0,
+          "technical_check": 0,
+          "unknown": 0
+        },
+        "userReportedEffects": {
+          "helpReported": 0,
+          "problemReported": 0
+        },
+        "tasksWithoutExplicitFeedback": 0,
+        "corrections": [],
+        "lastReviewedAt": null,
+        "effectConclusion": "已脱敏_f0f6b33f0e86",
+        "historicalEvents": 0
+      },
+      {
+        "id": "ref_2229f06a3133",
+        "knowledgeVersion": "已脱敏_ada97fd6acde",
+        "status": "已脱敏_293a041184b2",
+        "authority": "已脱敏_80db1ffd0ae3",
+        "evidenceBasis": "已脱敏_71223dcd780e",
+        "sourceContentGroups": 4,
+        "sourceLocations": 4,
+        "evidenceIndependence": "已脱敏_9335a716a94a",
+        "sourceChanged": [],
+        "applicability": {
+          "eligible": true,
+          "reasons": [],
+          "policyVersion": "已脱敏_378e036181d3",
+          "authority": "已脱敏_9c2bb02be19c"
+        },
+        "scope": "已脱敏_3d4363c5c335",
+        "exceptions": "已脱敏_77e17564d0cb",
+        "actualApplications": 0,
+        "applicationTasks": 0,
+        "observations": {
+          "artifact_modified": 0,
+          "explicit_correction": 0,
+          "explicit_user_evaluation": 0,
+          "technical_check": 0,
+          "unknown": 0
+        },
+        "userReportedEffects": {
+          "helpReported": 0,
+          "problemReported": 0
+        },
+        "tasksWithoutExplicitFeedback": 0,
+        "corrections": [],
+        "lastReviewedAt": null,
+        "effectConclusion": "已脱敏_f0f6b33f0e86",
+        "historicalEvents": 0
+      }
+    ],
+    "notices": [
+      "已脱敏_4be3b4a40f93",
+      "已脱敏_a8fdbf3badc6",
+      "已脱敏_5afbeef4d794"
+    ],
+    "eventCounts": {
+      "captures": 7,
+      "contexts": 7,
+      "suggestions": 1,
+      "feedback": 0
+    }
+  },
+  "evaluation": {
+    "status": "已脱敏_af5ecebf0635",
+    "runAt": "2000-01-01T00:00:00Z",
+    "executedIds": [],
+    "remainingIds": [],
+    "counts": {
+      "passed": 12,
+      "failed": 0,
+      "pending": 0
+    },
+    "results": [
+      {
+        "id": "ref_0a34469a3918",
+        "category": "已脱敏_993c64fbedc1",
+        "signature": "已脱敏_b49bd50fb03d",
+        "status": "已脱敏_1cb675939222",
+        "programStatus": "已脱敏_1cb675939222",
+        "failures": [],
+        "actualReusableIds": [
+          "ref_d0611bb27bc9",
+          "ref_b30637786135"
+        ],
+        "suggestionKind": null,
+        "fixtureOnly": true,
+        "semanticReview": {
+          "status": "已脱敏_a2d5aa60c2ae",
+          "reviewedAt": "2000-01-01T00:00:00Z",
+          "basis": "已脱敏_e5a276f84c5f",
+          "limits": "已脱敏_a6b00ae8fa1f"
+        },
+        "checkedAt": "2000-01-01T00:00:00Z"
+      },
+      {
+        "id": "ref_8cfb330f7215",
+        "category": "已脱敏_993c64fbedc1",
+        "signature": "已脱敏_f21398af66b0",
+        "status": "已脱敏_1cb675939222",
+        "programStatus": "已脱敏_1cb675939222",
+        "failures": [],
+        "actualReusableIds": [
+          "ref_d0611bb27bc9",
+          "ref_b30637786135"
+        ],
+        "suggestionKind": null,
+        "fixtureOnly": true,
+        "semanticReview": {
+          "status": "已脱敏_a2d5aa60c2ae",
+          "reviewedAt": "2000-01-01T00:00:00Z",
+          "basis": "已脱敏_e5a276f84c5f",
+          "limits": "已脱敏_a6b00ae8fa1f"
+        },
+        "checkedAt": "2000-01-01T00:00:00Z"
+      },
+      {
+        "id": "ref_1b2a3cc50aad",
+        "category": "已脱敏_1622f52628f2",
+        "signature": "已脱敏_3c33dc904976",
+        "status": "已脱敏_1cb675939222",
+        "programStatus": "已脱敏_1cb675939222",
+        "failures": [],
+        "actualReusableIds": [],
+        "suggestionKind": null,
+        "fixtureOnly": true,
+        "semanticReview": {
+          "status": "已脱敏_a2d5aa60c2ae",
+          "reviewedAt": "2000-01-01T00:00:00Z",
+          "basis": "已脱敏_e5a276f84c5f",
+          "limits": "已脱敏_a6b00ae8fa1f"
+        },
+        "checkedAt": "2000-01-01T00:00:00Z"
+      },
+      {
+        "id": "ref_0fd853eed3ad",
+        "category": "已脱敏_1622f52628f2",
+        "signature": "已脱敏_e409012d6af1",
+        "status": "已脱敏_1cb675939222",
+        "programStatus": "已脱敏_1cb675939222",
+        "failures": [],
+        "actualReusableIds": [],
+        "suggestionKind": null,
+        "fixtureOnly": true,
+        "semanticReview": {
+          "status": "已脱敏_a2d5aa60c2ae",
+          "reviewedAt": "2000-01-01T00:00:00Z",
+          "basis": "已脱敏_e5a276f84c5f",
+          "limits": "已脱敏_a6b00ae8fa1f"
+        },
+        "checkedAt": "2000-01-01T00:00:00Z"
+      },
+      {
+        "id": "ref_6b4372b74fac",
+        "category": "已脱敏_dc591e4c5c21",
+        "signature": "已脱敏_69ba70e1270c",
+        "status": "已脱敏_1cb675939222",
+        "programStatus": "已脱敏_1cb675939222",
+        "failures": [],
+        "actualReusableIds": [
+          "ref_b30637786135"
+        ],
+        "suggestionKind": null,
+        "fixtureOnly": true,
+        "semanticReview": {
+          "status": "已脱敏_a2d5aa60c2ae",
+          "reviewedAt": "2000-01-01T00:00:00Z",
+          "basis": "已脱敏_e5a276f84c5f",
+          "limits": "已脱敏_a6b00ae8fa1f"
+        },
+        "checkedAt": "2000-01-01T00:00:00Z"
+      },
+      {
+        "id": "ref_41a21da808e8",
+        "category": "已脱敏_dc591e4c5c21",
+        "signature": "已脱敏_d34eb1fd1800",
+        "status": "已脱敏_1cb675939222",
+        "programStatus": "已脱敏_1cb675939222",
+        "failures": [],
+        "actualReusableIds": [
+          "ref_b30637786135"
+        ],
+        "suggestionKind": null,
+        "fixtureOnly": true,
+        "semanticReview": {
+          "status": "已脱敏_a2d5aa60c2ae",
+          "reviewedAt": "2000-01-01T00:00:00Z",
+          "basis": "已脱敏_e5a276f84c5f",
+          "limits": "已脱敏_a6b00ae8fa1f"
+        },
+        "checkedAt": "2000-01-01T00:00:00Z"
+      },
+      {
+        "id": "ref_93c4803db400",
+        "category": "已脱敏_44a8b3f5642d",
+        "signature": "已脱敏_2b6b6b38aaf6",
+        "status": "已脱敏_1cb675939222",
+        "programStatus": "已脱敏_1cb675939222",
+        "failures": [],
+        "actualReusableIds": [
+          "ref_b30637786135"
+        ],
+        "suggestionKind": "已脱敏_9b1b45f157fa",
+        "fixtureOnly": true,
+        "semanticReview": {
+          "status": "已脱敏_a2d5aa60c2ae",
+          "reviewedAt": "2000-01-01T00:00:00Z",
+          "basis": "已脱敏_e5a276f84c5f",
+          "limits": "已脱敏_a6b00ae8fa1f"
+        },
+        "checkedAt": "2000-01-01T00:00:00Z"
+      },
+      {
+        "id": "ref_f9a6868499a1",
+        "category": "已脱敏_44a8b3f5642d",
+        "signature": "已脱敏_b8d286be392d",
+        "status": "已脱敏_1cb675939222",
+        "programStatus": "已脱敏_1cb675939222",
+        "failures": [],
+        "actualReusableIds": [
+          "ref_b30637786135"
+        ],
+        "suggestionKind": null,
+        "fixtureOnly": true,
+        "semanticReview": {
+          "status": "已脱敏_a2d5aa60c2ae",
+          "reviewedAt": "2000-01-01T00:00:00Z",
+          "basis": "已脱敏_e5a276f84c5f",
+          "limits": "已脱敏_a6b00ae8fa1f"
+        },
+        "checkedAt": "2000-01-01T00:00:00Z"
+      },
+      {
+        "id": "ref_b77574dfffdb",
+        "category": "已脱敏_e404de2bcff9",
+        "signature": "已脱敏_fdfcebe52b43",
+        "status": "已脱敏_1cb675939222",
+        "programStatus": "已脱敏_1cb675939222",
+        "failures": [],
+        "actualReusableIds": [
+          "ref_d0611bb27bc9",
+          "ref_b30637786135"
+        ],
+        "suggestionKind": null,
+        "fixtureOnly": true,
+        "semanticReview": {
+          "status": "已脱敏_a2d5aa60c2ae",
+          "reviewedAt": "2000-01-01T00:00:00Z",
+          "basis": "已脱敏_e5a276f84c5f",
+          "limits": "已脱敏_a6b00ae8fa1f",
+          "queryRevision": "ref_2612cbe2b36e"
+        },
+        "checkedAt": "2000-01-01T00:00:00Z"
+      },
+      {
+        "id": "ref_fc41e1c07471",
+        "category": "已脱敏_e404de2bcff9",
+        "signature": "已脱敏_9fdb02ba6b82",
+        "status": "已脱敏_1cb675939222",
+        "programStatus": "已脱敏_1cb675939222",
+        "failures": [],
+        "actualReusableIds": [],
+        "suggestionKind": null,
+        "fixtureOnly": true,
+        "semanticReview": {
+          "status": "已脱敏_a2d5aa60c2ae",
+          "reviewedAt": "2000-01-01T00:00:00Z",
+          "basis": "已脱敏_e5a276f84c5f",
+          "limits": "已脱敏_a6b00ae8fa1f"
+        },
+        "checkedAt": "2000-01-01T00:00:00Z"
+      },
+      {
+        "id": "ref_dea0d4d42047",
+        "category": "已脱敏_38ab6ca21887",
+        "signature": "已脱敏_4893b2beff82",
+        "status": "已脱敏_1cb675939222",
+        "programStatus": "已脱敏_1cb675939222",
+        "failures": [],
+        "actualReusableIds": [],
+        "suggestionKind": null,
+        "fixtureOnly": true,
+        "semanticReview": {
+          "status": "已脱敏_a2d5aa60c2ae",
+          "reviewedAt": "2000-01-01T00:00:00Z",
+          "basis": "已脱敏_e5a276f84c5f",
+          "limits": "已脱敏_a6b00ae8fa1f"
+        },
+        "checkedAt": "2000-01-01T00:00:00Z"
+      },
+      {
+        "id": "ref_496521e3f460",
+        "category": "已脱敏_38ab6ca21887",
+        "signature": "已脱敏_0bfcce604017",
+        "status": "已脱敏_1cb675939222",
+        "programStatus": "已脱敏_1cb675939222",
+        "failures": [],
+        "actualReusableIds": [],
+        "suggestionKind": null,
+        "fixtureOnly": true,
+        "semanticReview": {
+          "status": "已脱敏_a2d5aa60c2ae",
+          "reviewedAt": "2000-01-01T00:00:00Z",
+          "basis": "已脱敏_e5a276f84c5f",
+          "limits": "已脱敏_a6b00ae8fa1f"
+        },
+        "checkedAt": "2000-01-01T00:00:00Z"
+      }
+    ],
+    "seconds": 0.269,
+    "meaning": "已脱敏_a66811099ef2"
+  },
+  "restoreCheck": {
+    "isolatedExtraction": true,
+    "crcValid": true,
+    "scriptBytesMatch": true,
+    "eventAndVersionBytesMatch": true
+  },
+  "backup": {
+    "path": "已脱敏_71e31feec469",
+    "key_f4bdc7657598": "已脱敏_29fbd7864fad",
+    "createdAt": "2000-01-01T00:00:00Z"
+  },
+  "programSeconds": 3.642
+}

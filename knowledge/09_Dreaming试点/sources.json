@@ -1,0 +1,28 @@
+{
+  "sources": [
+    {
+      "id": "prescreen-method",
+      "path": "templates/独立预筛选-岗位证据与面试交接.md",
+      "label": "独立预筛选：岗位证据、求职预期与面试交接",
+      "kind": "已有工作文档"
+    },
+    {
+      "id": "spoken-card",
+      "path": "templates/HR初面题卡生成规则-口语递进工作版.md",
+      "label": "HR 初面题卡生成规则补充",
+      "kind": "工作版、待确认"
+    },
+    {
+      "id": "single-event",
+      "path": "knowledge/02_工作方法/interview-single-event_访谈收口：从技术说明回到一次本人动作和结果依据.md",
+      "label": "访谈收口：一次本人动作和结果依据",
+      "kind": "待核实的既有方法笔记"
+    },
+    {
+      "id": "handoff-method",
+      "path": "knowledge/02_工作方法/handoff-known-unknown_后轮交接：已知事实、关键未知和核验动作分别记录.md",
+      "label": "后轮交接：已知事实、关键未知和核验动作分别记录",
+      "kind": "待核实的既有方法笔记"
+    }
+  ]
+}

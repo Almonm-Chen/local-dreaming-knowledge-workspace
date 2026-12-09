@@ -1,0 +1,38 @@
+{
+  "verifiedAt": "2000-01-01T00:00:00Z",
+  "testsPassed": 9,
+  "repeatScanSeconds": 1.677,
+  "repeatChanges": 0,
+  "freshProcessRetrieval": {
+    "query": "已脱敏_b92100200fc4",
+    "reusableHits": 2
+  },
+  "newChatValidation": "已脱敏_4a86972cbfc5",
+  "obsidian": {
+    "installedVersion": "已脱敏_5ec6dbf6ea41",
+    "vaultOpened": true,
+    "thirdPartyPlugins": 0
+  },
+  "knowledge": {
+    "valid": true,
+    "failures": [],
+    "indexedSources": 248,
+    "knowledgeRecords": 6,
+    "reusable": 3,
+    "pending": 3
+  },
+  "pendingSourceGroups": 209,
+  "automation": {
+    "id": "ref_85db0792ff8b",
+    "kind": "已脱敏_eb4de94a6cb7",
+    "status": "已脱敏_010ee0015a41",
+    "timezone": "已脱敏_efbb35d29ceb",
+    "time": "已脱敏_28e10ee1ffdf",
+    "friday": "已脱敏_8e37ef1f00b7"
+  },
+  "backup": {
+    "path": "已脱敏_6e9ec6371c97",
+    "key_f4bdc7657598": "已脱敏_b6482b14017b",
+    "createdAt": "2000-01-01T00:00:00Z"
+  }
+}

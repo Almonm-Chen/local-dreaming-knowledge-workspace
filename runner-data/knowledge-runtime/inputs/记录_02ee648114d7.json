@@ -1,0 +1,26 @@
+{
+  "taskId": "ref_05324aaaa986",
+  "currentSources": [
+    {
+      "path": "已脱敏_d96d8304c0dc",
+      "key_f4bdc7657598": "已脱敏_5d058817c6aa"
+    },
+    {
+      "path": "已脱敏_d11d32d095f1",
+      "key_f4bdc7657598": "已脱敏_b7d655f1c6ec"
+    },
+    {
+      "path": "已脱敏_89aa91512b22",
+      "key_f4bdc7657598": "已脱敏_dcad5878542f"
+    },
+    {
+      "path": "已脱敏_bc5695129673",
+      "key_f4bdc7657598": "已脱敏_f1dd4ae5796f"
+    }
+  ],
+  "jobCode": "已脱敏_bf634dd0a520",
+  "scenario": "已脱敏_e25ebacf12b4",
+  "stage": "已脱敏_c156de014f9e",
+  "businessWorkspace": "已脱敏_07a2179dd309",
+  "intent": "已脱敏_5390b92ed993"
+}

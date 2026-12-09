@@ -1,0 +1,56 @@
+[
+  {
+    "interviewId": "ref_b0e46012fe05",
+    "stage": "已脱敏_b4190f4e503d",
+    "round": 3,
+    "records": [
+      {
+        "id": "ref_7cc822523287",
+        "commitStatus": 2,
+        "interviewerName": "已脱敏_b2aab5f5c018",
+        "content": null
+      },
+      {
+        "id": "ref_92c9e7807244",
+        "commitStatus": 2,
+        "interviewerName": "已脱敏_2ad6b7ac242a",
+        "content": null
+      }
+    ]
+  },
+  {
+    "interviewId": "ref_77417fed16a4",
+    "stage": "已脱敏_b4190f4e503d",
+    "round": 2,
+    "records": [
+      {
+        "id": "ref_67d3a9d3c194",
+        "conclusion": 1,
+        "commitStatus": 1,
+        "interviewerName": "已脱敏_79d4e70d175a",
+        "content": "已脱敏_a1cdc2f24f1b"
+      },
+      {
+        "id": "ref_03b16efaeeaf",
+        "conclusion": 1,
+        "commitStatus": 1,
+        "interviewerName": "已脱敏_2ad6b7ac242a",
+        "content": "已脱敏_1f2ca3d9253e"
+      }
+    ]
+  },
+  {
+    "interviewId": "ref_aec91be01df8",
+    "stage": "已脱敏_7aac31a4ad56",
+    "round": 1,
+    "records": [
+      {
+        "id": "ref_826eb56da661",
+        "conclusion": 1,
+        "commitStatus": 1,
+        "interviewerName": "已脱敏_2ad6b7ac242a",
+        "content": "已脱敏_4b508224b47b"
+      }
+    ]
+  }
+]

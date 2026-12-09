@@ -1,0 +1,29 @@
+{
+  "id": "ref_b135b992c8f0",
+  "type": "已脱敏_a7c2cb678e3a",
+  "status": "open",
+  "scenario": "已脱敏_edd97978e615",
+  "description": "已脱敏_8be5b852f087",
+  "action": "已脱敏_10b9f0c0c0ba",
+  "sources": [
+    {
+      "path": "已脱敏_1070bb367e09",
+      "key_f4bdc7657598": "已脱敏_dfea591c9c60"
+    },
+    {
+      "path": "已脱敏_c1f89f9c5cf2",
+      "key_f4bdc7657598": "已脱敏_cc6fc4d9e3a4"
+    }
+  ],
+  "jobCode": "已脱敏_bf634dd0a520",
+  "replayOutputs": [
+    "已脱敏_ec77017c66b5",
+    "已脱敏_c90a89062898",
+    "已脱敏_fb707d675cc9",
+    "已脱敏_e0be4dd72c86"
+  ],
+  "version": "已脱敏_17a45070a9f7",
+  "latestReviewAt": "2000-01-01",
+  "latestReview": "已脱敏_fb5742393997",
+  "latestReplayOutput": "已脱敏_c34113f6184a"
+}

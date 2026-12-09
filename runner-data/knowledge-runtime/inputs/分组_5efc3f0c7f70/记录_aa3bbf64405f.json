@@ -1,0 +1,55 @@
+{
+  "automationId": "ref_85db0792ff8b",
+  "expectedTimeAsiaShanghai": "已脱敏_28e10ee1ffdf",
+  "scheduler": "已脱敏_c35d5ae40248",
+  "automationStatus": "已脱敏_010ee0015a41",
+  "nextNominalAt": "2000-01-01T00:00:00Z",
+  "nextRunAt": "2000-01-01T00:00:00Z",
+  "lastRunAt": "2000-01-01T00:00:00Z",
+  "timeMatch": true,
+  "scheduleConclusion": "已脱敏_f3448ef86b3f",
+  "recentRuns": [
+    {
+      "status": "已脱敏_1f800ecb9b65",
+      "created_at": 65585491602771,
+      "updated_at": 154330115686421,
+      "thread_id": "ref_4fc0ee7dabb9"
+    },
+    {
+      "status": "已脱敏_1f800ecb9b65",
+      "created_at": 28663380176703,
+      "updated_at": 184787292534665,
+      "thread_id": "ref_de02b228d157"
+    },
+    {
+      "status": "已脱敏_1f800ecb9b65",
+      "created_at": 200411029956178,
+      "updated_at": 279274140581967,
+      "thread_id": "ref_fa3188947e55"
+    }
+  ],
+  "checkpoint": {
+    "runId": "ref_5efc3f0c7f70",
+    "status": "completed",
+    "plannedAt": "2000-01-01T00:00:00Z",
+    "startedAt": "2000-01-01T00:00:00Z",
+    "endedAt": "2000-01-01T00:00:00Z",
+    "segments": [
+      {
+        "start": "2000-01-01T00:00:00Z",
+        "end": "2000-01-01T00:00:00Z"
+      }
+    ],
+    "pauses": [],
+    "note": "已脱敏_8a85483e9510",
+    "completionEvidence": {
+      "path": "已脱敏_6c9be2d99e3b",
+      "key_f4bdc7657598": "已脱敏_98650cf3b4cf"
+    },
+    "activeSeconds": 623.98507,
+    "pausedSeconds": 0,
+    "wallSeconds": 623.98507,
+    "unknownGapSeconds": 0,
+    "updatedAt": "2000-01-01T00:00:00Z"
+  }
+}

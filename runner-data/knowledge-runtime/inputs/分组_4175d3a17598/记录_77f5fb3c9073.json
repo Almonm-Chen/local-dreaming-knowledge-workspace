@@ -1,0 +1,20 @@
+{
+  "discoveredThreads": 95,
+  "eligibleThreads": 77,
+  "reviewedThreads": 2,
+  "pendingThreads": 75,
+  "inaccessibleThreads": 0,
+  "needsScope": 18,
+  "verifiedTurns": 44,
+  "sourceCandidates": 6,
+  "distinctExcerptGroups": 6,
+  "candidateMaterialProgress": {
+    "pending": 0,
+    "indexed_only": 4,
+    "synthesized": 2,
+    "not_scanned": 0
+  },
+  "knowledgeRecordsFromConversations": 2,
+  "coverage": "已脱敏_d46eddc58728",
+  "discoveryErrors": []
+}

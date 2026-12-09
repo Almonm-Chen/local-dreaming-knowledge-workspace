@@ -1,0 +1,19 @@
+{
+  "plannedAt": "2000-01-01T00:00:00Z",
+  "pauses": [],
+  "endedAt": "2000-01-01T00:00:00Z",
+  "startedAt": "2000-01-01T00:00:00Z",
+  "runId": "ref_86e736bd2f04",
+  "note": "已脱敏_589a343fbd00",
+  "segments": [
+    {
+      "start": "2000-01-01T00:00:00Z",
+      "end": "2000-01-01T00:00:00Z"
+    }
+  ],
+  "status": "completed",
+  "completionEvidence": {
+    "path": "已脱敏_c16f85fbeb21",
+    "key_f4bdc7657598": "已脱敏_04cad24b051c"
+  }
+}

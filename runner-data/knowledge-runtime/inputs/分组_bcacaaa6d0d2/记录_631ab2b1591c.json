@@ -1,0 +1,59 @@
+{
+  "runId": "ref_bcacaaa6d0d2",
+  "date": "2000-01-01",
+  "timezone": "已脱敏_efbb35d29ceb",
+  "closedAt": "2000-01-01T00:00:00Z",
+  "calendar": "已脱敏_170a22f725b9",
+  "runStatus": "已脱敏_e40dfe54af5e",
+  "chatStatus": "已脱敏_9776327416f1",
+  "discovery": {
+    "discovered": 108,
+    "suppliedCodexMetadata": 102,
+    "needsScope": 71,
+    "changed": 56,
+    "excluded": 40,
+    "eligible": 106,
+    "coverage": "已脱敏_be3f96022f1d",
+    "errors": 0
+  },
+  "conversationQueue": {
+    "reviewedThisRun": 0,
+    "pending": 93,
+    "ownAutomationThreadSkipped": 1,
+    "note": "已脱敏_f9d2e6ba7335"
+  },
+  "scan": {
+    "observedBefore": 847,
+    "pendingMaterialGroups": 68,
+    "secondsOption": 120,
+    "indexedSources": 861,
+    "result": "已脱敏_c8ee84bb3fa8"
+  },
+  "roleSummaryUpdates": [
+    {
+      "jobCode": "已脱敏_79c8395abf61",
+      "path": "已脱敏_378960b922e4",
+      "candidate": "已脱敏_de18df62d3a6",
+      "key_f4bdc7657598": "已脱敏_50d8a68fc441",
+      "note": "已脱敏_d1d660af938b"
+    }
+  ],
+  "weekly": "已脱敏_34de94b6cf46",
+  "verify": {
+    "relationWarnings": 10,
+    "indexedSources": 861,
+    "failures": [
+      "已脱敏_29af6b9d7136",
+      "已脱敏_2cea851f9bf4",
+      "已脱敏_b135b992c8f0"
+    ],
+    "knowledgeRecords": 27,
+    "valid": false,
+    "activeRelations": 14,
+    "pending": 22,
+    "reusable": 5
+  },
+  "nextRunPriority": "已脱敏_15202c4e8ff8",
+  "businessWrites": false,
+  "feishuWritesByThisAutomation": false
+}

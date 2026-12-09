@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "timezone": "已脱敏_efbb35d29ceb",
+  "backupRoot": "已脱敏_f6b276d37f18",
+  "referenceFiles": [
+    "已脱敏_806d6e18acbb",
+    "已脱敏_bce698c5b5e2"
+  ],
+  "dailyBudgetSeconds": 600,
+  "fridayBudgetSeconds": 45505817201388,
+  "cloudPublication": "已脱敏_3275838d6d7d",
+  "sourcePolicy": "已脱敏_93527d485e14"
+}

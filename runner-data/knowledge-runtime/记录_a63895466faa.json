@@ -1,0 +1,47 @@
+{
+  "planId": "ref_fa4a211645e9",
+  "firstBatch": {
+    "status": "已脱敏_bdf741a61a8a",
+    "planId": "ref_fa4a211645e9",
+    "operationId": "ref_89d0443d4c93",
+    "weeklyStatus": "已脱敏_aaf747eab3ce"
+  },
+  "firstReplay": {
+    "status": "已脱敏_bdf741a61a8a",
+    "planId": "ref_fa4a211645e9",
+    "operationId": "ref_89d0443d4c93",
+    "weeklyStatus": "已脱敏_aaf747eab3ce"
+  },
+  "secondBatch": {
+    "status": "已脱敏_411d2afdf491",
+    "planId": "ref_fa4a211645e9",
+    "operationId": "ref_5e1e5980cacd",
+    "weeklyStatus": "completed",
+    "activeRelations": 6,
+    "reviewedKnowledge": 10,
+    "rehearsal": true,
+    "backup": {
+      "path": "已脱敏_877639606db7",
+      "key_f4bdc7657598": "已脱敏_a24a8cd7941a",
+      "createdAt": "2000-01-01T00:00:00Z"
+    }
+  },
+  "secondReplay": {
+    "status": "已脱敏_bdf741a61a8a",
+    "planId": "ref_fa4a211645e9",
+    "operationId": "ref_5e1e5980cacd",
+    "weeklyStatus": "completed"
+  },
+  "submissionSeconds": 0.536,
+  "reviewAndSubmissionSeconds": 163.32,
+  "productionWeeklyCompletionUnchanged": true,
+  "verification": {
+    "valid": true,
+    "failures": [],
+    "indexedSources": 467,
+    "knowledgeRecords": 10,
+    "reusable": 3,
+    "pending": 7,
+    "activeRelations": 6
+  }
+}

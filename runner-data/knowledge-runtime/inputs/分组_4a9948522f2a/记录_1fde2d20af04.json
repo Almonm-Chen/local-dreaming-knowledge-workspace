@@ -1,0 +1,29 @@
+{
+  "id": "ref_f0949305f119",
+  "title": "已脱敏_1735c59e8969",
+  "summary": "已脱敏_1f9767a6c2d8",
+  "scope": "已脱敏_3093355e1eec",
+  "exceptions": "已脱敏_2651796e6d2b",
+  "category": "已脱敏_72d15fdbb220",
+  "status": "已脱敏_8aae1701cacd",
+  "topics": [
+    "已脱敏_04561fc5bc2d",
+    "已脱敏_5aa055205e13",
+    "已脱敏_bfcb8900ae9f"
+  ],
+  "sources": [
+    {
+      "path": "已脱敏_a85143006b08",
+      "key_f4bdc7657598": "已脱敏_05edecc4ac77"
+    },
+    {
+      "path": "已脱敏_8891df76cfde",
+      "key_f4bdc7657598": "已脱敏_7d5cd50bbff2"
+    }
+  ],
+  "confirmation": {
+    "path": "已脱敏_8891df76cfde",
+    "quote": "已脱敏_9b62189067d2",
+    "reference": "已脱敏_aaa1c1b80abf"
+  }
+}

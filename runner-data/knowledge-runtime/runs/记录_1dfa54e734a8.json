@@ -1,0 +1,27 @@
+{
+  "runId": "ref_7d258e7d13ff",
+  "endedAt": "2000-01-01T00:00:00Z",
+  "startedAt": "2000-01-01T00:00:00Z",
+  "wallSeconds": 430.199,
+  "unknownInitialSeconds": 18.275,
+  "sourceGroupsFullyRead": 9,
+  "synthesizedGroups": 3,
+  "indexedOnlyGroups": 6,
+  "newKnowledge": 1,
+  "knowledgeStatus": "已脱敏_293a041184b2",
+  "pendingFiles": 47,
+  "pendingConversations": 48,
+  "needsScope": 11,
+  "inaccessibleRegistered": 0,
+  "verifyValid": true,
+  "backupZipTest": "已脱敏_1cb675939222",
+  "backup": {
+    "path": "已脱敏_717400223537",
+    "key_f4bdc7657598": "已脱敏_53e65c4138d9",
+    "createdAt": "2000-01-01T00:00:00Z"
+  },
+  "weekly": "已脱敏_ace707ef01f2",
+  "effect": "unknown",
+  "tracePending": 0,
+  "classificationFailure": "已脱敏_da2de1138977"
+}

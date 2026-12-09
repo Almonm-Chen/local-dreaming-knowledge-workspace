@@ -1,0 +1,186 @@
+[
+  {
+    "path": "已脱敏_b4b303fe1947",
+    "key_f4bdc7657598": "已脱敏_3f40d8862a7b",
+    "expected": "已脱敏_3f40d8862a7b",
+    "fullyReadThisRun": false,
+    "priorReadRun": "已脱敏_947810376752",
+    "readCoverageVerified": true
+  },
+  {
+    "path": "已脱敏_bce698c5b5e2",
+    "key_f4bdc7657598": "已脱敏_0b96bdf12aa1",
+    "expected": "已脱敏_0b96bdf12aa1",
+    "fullyReadThisRun": false,
+    "priorReadRun": "已脱敏_947810376752",
+    "readCoverageVerified": true
+  },
+  {
+    "path": "已脱敏_d999fe4afc8e",
+    "key_f4bdc7657598": "已脱敏_dd6c3f92edf3",
+    "expected": "已脱敏_dd6c3f92edf3",
+    "fullyReadThisRun": true,
+    "priorReadRun": "已脱敏_947810376752",
+    "readCoverageVerified": true
+  },
+  {
+    "path": "已脱敏_0314b8be244c",
+    "key_f4bdc7657598": "已脱敏_dedf8d5d3c85",
+    "expected": "已脱敏_dedf8d5d3c85",
+    "fullyReadThisRun": false,
+    "priorReadRun": "已脱敏_947810376752",
+    "readCoverageVerified": true
+  },
+  {
+    "path": "已脱敏_d5b7c65f7dbd",
+    "key_f4bdc7657598": "已脱敏_ca1ee1254609",
+    "expected": "已脱敏_ca1ee1254609",
+    "fullyReadThisRun": true,
+    "priorReadRun": "已脱敏_947810376752",
+    "readCoverageVerified": true
+  },
+  {
+    "path": "已脱敏_0958f767221e",
+    "key_f4bdc7657598": "已脱敏_1ad3aff15424",
+    "expected": "已脱敏_1ad3aff15424",
+    "fullyReadThisRun": false,
+    "priorReadRun": "已脱敏_aee09ccb89c7",
+    "readCoverageVerified": true
+  },
+  {
+    "path": "已脱敏_efeab9a00352",
+    "key_f4bdc7657598": "已脱敏_5159f876e4cd",
+    "expected": "已脱敏_5159f876e4cd",
+    "fullyReadThisRun": false,
+    "priorReadRun": "已脱敏_aee09ccb89c7",
+    "readCoverageVerified": true
+  },
+  {
+    "path": "已脱敏_d652169dd5c1",
+    "key_f4bdc7657598": "已脱敏_91e8ac84ca22",
+    "expected": "已脱敏_91e8ac84ca22",
+    "fullyReadThisRun": false,
+    "priorReadRun": "已脱敏_aee09ccb89c7",
+    "readCoverageVerified": true
+  },
+  {
+    "path": "已脱敏_3f2ca6d1266a",
+    "key_f4bdc7657598": "已脱敏_f31bc8501a97",
+    "expected": "已脱敏_f31bc8501a97",
+    "fullyReadThisRun": false,
+    "priorReadRun": "已脱敏_aee09ccb89c7",
+    "readCoverageVerified": true
+  },
+  {
+    "path": "已脱敏_5423cba1dc46",
+    "key_f4bdc7657598": "已脱敏_2091d8f74a0b",
+    "expected": "已脱敏_2091d8f74a0b",
+    "fullyReadThisRun": false,
+    "priorReadRun": "已脱敏_aee09ccb89c7",
+    "readCoverageVerified": true
+  },
+  {
+    "path": "已脱敏_63249414b309",
+    "key_f4bdc7657598": "已脱敏_e0249b725e91",
+    "expected": "已脱敏_e0249b725e91",
+    "fullyReadThisRun": false,
+    "priorReadRun": "已脱敏_aee09ccb89c7",
+    "readCoverageVerified": true
+  },
+  {
+    "path": "已脱敏_6d9c65887ee9",
+    "key_f4bdc7657598": "已脱敏_2bec3e5c65c0",
+    "expected": "已脱敏_2bec3e5c65c0",
+    "fullyReadThisRun": false,
+    "priorReadRun": "已脱敏_aee09ccb89c7",
+    "readCoverageVerified": true
+  },
+  {
+    "path": "已脱敏_4a4e4fa97887",
+    "key_f4bdc7657598": "已脱敏_503b91e5bd6d",
+    "expected": "已脱敏_503b91e5bd6d",
+    "fullyReadThisRun": false,
+    "priorReadRun": "已脱敏_aee09ccb89c7",
+    "readCoverageVerified": true
+  },
+  {
+    "path": "已脱敏_4ded0afc6c90",
+    "key_f4bdc7657598": "已脱敏_798bfc41953d",
+    "expected": "已脱敏_798bfc41953d",
+    "fullyReadThisRun": false,
+    "priorReadRun": "已脱敏_aee09ccb89c7",
+    "readCoverageVerified": true
+  },
+  {
+    "path": "已脱敏_ab0604ce1e42",
+    "key_f4bdc7657598": "已脱敏_2b30b894f525",
+    "expected": "已脱敏_2b30b894f525",
+    "fullyReadThisRun": false,
+    "priorReadRun": "已脱敏_aee09ccb89c7",
+    "readCoverageVerified": true
+  },
+  {
+    "path": "已脱敏_386a1d0244ac",
+    "key_f4bdc7657598": "已脱敏_17c30fe08fa2",
+    "expected": "已脱敏_17c30fe08fa2",
+    "fullyReadThisRun": false,
+    "priorReadRun": "已脱敏_aee09ccb89c7",
+    "readCoverageVerified": true
+  },
+  {
+    "path": "已脱敏_606b65deda4f",
+    "key_f4bdc7657598": "已脱敏_bf50928b16d9",
+    "expected": "已脱敏_bf50928b16d9",
+    "fullyReadThisRun": false,
+    "priorReadRun": "已脱敏_aee09ccb89c7",
+    "readCoverageVerified": true
+  },
+  {
+    "path": "已脱敏_92f7c5292caf",
+    "key_f4bdc7657598": "已脱敏_829ff0b2e0e3",
+    "expected": "已脱敏_829ff0b2e0e3",
+    "fullyReadThisRun": false,
+    "priorReadRun": "已脱敏_aee09ccb89c7",
+    "readCoverageVerified": true
+  },
+  {
+    "path": "已脱敏_f27ad147556c",
+    "key_f4bdc7657598": "已脱敏_5622a4e5f345",
+    "expected": "已脱敏_5622a4e5f345",
+    "fullyReadThisRun": false,
+    "priorReadRun": "已脱敏_aee09ccb89c7",
+    "readCoverageVerified": true
+  },
+  {
+    "path": "已脱敏_1e0a9f7aca2f",
+    "key_f4bdc7657598": "已脱敏_d287628f2b7a",
+    "expected": "已脱敏_d287628f2b7a",
+    "fullyReadThisRun": false,
+    "priorReadRun": "已脱敏_aee09ccb89c7",
+    "readCoverageVerified": true
+  },
+  {
+    "path": "已脱敏_d5f5d733ec5b",
+    "key_f4bdc7657598": "已脱敏_9618e984cb05",
+    "expected": "已脱敏_9618e984cb05",
+    "fullyReadThisRun": true,
+    "priorReadRun": null,
+    "readCoverageVerified": true
+  },
+  {
+    "path": "已脱敏_590b85b71e7b",
+    "key_f4bdc7657598": "已脱敏_e8e44d57763c",
+    "expected": "已脱敏_e8e44d57763c",
+    "fullyReadThisRun": true,
+    "priorReadRun": null,
+    "readCoverageVerified": true
+  },
+  {
+    "path": "已脱敏_4fde5977b849",
+    "key_f4bdc7657598": "已脱敏_7bfb0ec3c8d4",
+    "expected": "已脱敏_7bfb0ec3c8d4",
+    "fullyReadThisRun": true,
+    "priorReadRun": null,
+    "readCoverageVerified": true
+  }
+]

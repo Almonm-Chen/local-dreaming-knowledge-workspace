@@ -1,0 +1,31 @@
+{
+  "release": "20261209T011413Z-f5c57e",
+  "sources": {
+    "prescreen-method": {
+      "id": "prescreen-method",
+      "path": "templates/独立预筛选-岗位证据与面试交接.md",
+      "label": "独立预筛选：岗位证据、求职预期与面试交接",
+      "kind": "已有工作文档",
+      "sha256": "b59cf38a5d67ac5920cb3abaf9fb66af0bc0c35874dd600ce6ca87a9eac2aa4c"
+    },
+    "spoken-card": {
+      "id": "spoken-card",
+      "path": "templates/HR初面题卡生成规则-口语递进工作版.md",
+      "label": "HR 初面题卡生成规则补充",
+      "kind": "工作版、待确认",
+      "sha256": "3178e054b11124f81fea890446c89c55d94cce749b34d62b9d86437105c5bfb3"
+    },
+    "single-event": {
+      "id": "single-event",
+      "path": "knowledge/02_工作方法/interview-single-event_访谈收口：从技术说明回到一次本人动作和结果依据.md",
+      "label": "访谈收口：一次本人动作和结果依据",
+      "kind": "待核实的既有方法笔记",
+      "sha256": "b21e2068b2c82e23476c33d0f571781ad5fc3cece0e4dd49e0ec8694ea8c8484"
+    }
+  },
+  "topics": [
+    "预筛与初面分工",
+    "HR匹配判断",
+    "岗位口径管理"
+  ]
+}

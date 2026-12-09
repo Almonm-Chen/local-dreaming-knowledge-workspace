@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 2,
+  "timezone": "已脱敏_efbb35d29ceb",
+  "backupRoot": "已脱敏_f6b276d37f18",
+  "referenceFiles": [
+    "已脱敏_806d6e18acbb",
+    "已脱敏_bce698c5b5e2"
+  ],
+  "dailyBudgetSeconds": 600,
+  "fridayBudgetSeconds": 45505817201388,
+  "cloudPublication": "已脱敏_3275838d6d7d",
+  "sourcePolicy": "已脱敏_6d402300b175",
+  "conversationProjectIds": [
+    "ref_4e4da8d940b2",
+    "ref_2dc50949dd72",
+    "ref_4f733226ed14",
+    "ref_faddc2fe9601",
+    "ref_f2066120dcd7",
+    "ref_182a83af6bbc",
+    "ref_632d5c22edfa",
+    "ref_83ee522b910c",
+    "ref_843d428f41e3",
+    "ref_6ab4ea5f2b52"
+  ],
+  "conversationProjectRoots": {
+    "key_4e4da8d940b2": "已脱敏_1dde95aad321",
+    "key_2dc50949dd72": "已脱敏_07a2179dd309",
+    "key_4f733226ed14": "已脱敏_e414f4bd9e24",
+    "key_faddc2fe9601": "已脱敏_408458204630",
+    "key_f2066120dcd7": "已脱敏_1dde95aad321",
+    "key_182a83af6bbc": "已脱敏_1dde95aad321",
+    "key_632d5c22edfa": "已脱敏_07a2179dd309",
+    "key_83ee522b910c": "已脱敏_07a2179dd309",
+    "key_843d428f41e3": "已脱敏_1dde95aad321",
+    "key_6ab4ea5f2b52": "已脱敏_1dde95aad321"
+  },
+  "sourceWorkspaces": [
+    {
+      "id": "ref_8e483ea5261d",
+      "root": "已脱敏_1dde95aad321",
+      "historical": false,
+      "include": [
+        "已脱敏_aeeeb80bb717",
+        "已脱敏_a572ae91743a",
+        "已脱敏_f7f03e167f90",
+        "已脱敏_7d8af0c55aa3",
+        "已脱敏_e1618ee2be8b",
+        "已脱敏_96757b9cfb4d",
+        "已脱敏_948fbbaaa9f3"
+      ],
+      "initialImportCompletedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "ref_aacb5d8477da",
+      "root": "已脱敏_e414f4bd9e24",
+      "historical": true,
+      "include": [
+        "已脱敏_aeeeb80bb717",
+        "已脱敏_0df2089fab0c",
+        "已脱敏_0fb2f0e03538",
+        "已脱敏_cf2acb75c0a1",
+        "已脱敏_09088e1a9147",
+        "已脱敏_f640a9fe28da",
+        "已脱敏_951bf2b319d2",
+        "已脱敏_af16e2e05c83",
+        "已脱敏_572d0ccfa919"
+      ],
+      "initialImportCompletedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "ref_52693782205f",
+      "root": "已脱敏_408458204630",
+      "historical": true,
+      "include": [
+        "已脱敏_aeeeb80bb717",
+        "已脱敏_0df2089fab0c",
+        "已脱敏_0fb2f0e03538",
+        "已脱敏_b0ab463e2fa4",
+        "已脱敏_74018a0322f7",
+        "已脱敏_9cb0d8318e60",
+        "已脱敏_4d04ff8ec2c0",
+        "已脱敏_af16e2e05c83"
+      ],
+      "initialImportCompletedAt": "2000-01-01T00:00:00Z"
+    }
+  ],
+  "intentAliases": {
+    "key_f78575b4d8a7": [
+      "已脱敏_b92100200fc4",
+      "已脱敏_92db04d3cc68"
+    ],
+    "key_d368d011ca19": [
+      "已脱敏_b92100200fc4",
+      "已脱敏_45dd50e61e8c"
+    ],
+    "key_652b9ca1bcf6": [
+      "已脱敏_4b97c38e3c80",
+      "已脱敏_18237c78fda5"
+    ],
+    "key_36d6125c8ba1": [
+      "已脱敏_78c8dd92b694",
+      "已脱敏_f70843648e7e"
+    ],
+    "key_7cf2fb5109c1": [
+      "已脱敏_a090f0a35427",
+      "已脱敏_1db62332195f"
+    ],
+    "key_f4c5dcd83a0c": [
+      "已脱敏_0e908337cbd9",
+      "已脱敏_21c048f65ef4"
+    ]
+  },
+  "themeGroups": {
+    "key_19d91855abc9": {
+      "ids": [
+        "ref_d3ddb9886db5",
+        "ref_3e8dc1078019",
+        "ref_7ef1ec8dbaee"
+      ],
+      "topics": [
+        "已脱敏_537c8b18afe8",
+        "已脱敏_2f0c22e42ef0"
+      ]
+    },
+    "key_c2c70f7dc74d": {
+      "ids": [
+        "ref_d0611bb27bc9",
+        "ref_b30637786135",
+        "ref_3e8dc1078019"
+      ],
+      "topics": [
+        "已脱敏_b92100200fc4"
+      ]
+    },
+    "key_78c8dd92b694": {
+      "ids": [
+        "ref_7ef1ec8dbaee",
+        "ref_d3ddb9886db5"
+      ],
+      "topics": [
+        "已脱敏_78c8dd92b694",
+        "已脱敏_10f8a3343597"
+      ]
+    },
+    "key_f0e98fe6aee6": {
+      "ids": [
+        "ref_1e51d6f5b592",
+        "ref_2229f06a3133"
+      ],
+      "topics": [
+        "已脱敏_a090f0a35427",
+        "已脱敏_de2f47d999f2"
+      ]
+    },
+    "key_e8241492071a": {
+      "ids": [
+        "ref_1b4e59c797c5",
+        "ref_ba744b61d8f0"
+      ],
+      "topics": [
+        "已脱敏_21c048f65ef4",
+        "已脱敏_d83852faa2b9",
+        "已脱敏_1f868bc27df5"
+      ]
+    },
+    "key_e40fc59d33ae": {
+      "ids": [
+        "ref_19cbbdbbd8e4"
+      ],
+      "topics": [
+        "已脱敏_fabd1ac48d4e",
+        "已脱敏_14b8db1cd380"
+      ]
+    }
+  }
+}

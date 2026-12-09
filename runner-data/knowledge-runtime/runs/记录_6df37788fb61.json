@@ -1,0 +1,58 @@
+{
+  "status": "已脱敏_42607b5542e6",
+  "startedAt": "2000-01-01T00:00:00Z",
+  "completedAt": "2000-01-01T00:00:00Z",
+  "elapsedSeconds": 218.9,
+  "scanChangedFiles": 0,
+  "sourceGroupsRead": 11,
+  "sourceGroupsSynthesized": 9,
+  "sourceGroupsIndexedOnly": 2,
+  "newKnowledge": 4,
+  "updatedKnowledge": 1,
+  "records": [
+    {
+      "status": "已脱敏_ee2cdaaee08f",
+      "path": "已脱敏_aee88b44504b",
+      "id": "ref_1e51d6f5b592"
+    },
+    {
+      "status": "已脱敏_ee2cdaaee08f",
+      "path": "已脱敏_460bc8e402e7",
+      "id": "ref_7ef1ec8dbaee"
+    },
+    {
+      "status": "已脱敏_ee2cdaaee08f",
+      "path": "已脱敏_b6dddddcaf05",
+      "id": "ref_d3ddb9886db5"
+    },
+    {
+      "status": "已脱敏_ee2cdaaee08f",
+      "path": "已脱敏_18da89428b84",
+      "id": "ref_2229f06a3133"
+    },
+    {
+      "status": "已脱敏_ee2cdaaee08f",
+      "path": "已脱敏_ef72433e2d55",
+      "id": "ref_3e8dc1078019"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "failures": [],
+    "indexedSources": 248,
+    "knowledgeRecords": 10,
+    "reusable": 3,
+    "pending": 7
+  },
+  "remainingQueue": 198,
+  "sourceIntegrityVerified": true,
+  "backup": {
+    "path": "已脱敏_c8459612b370",
+    "key_f4bdc7657598": "已脱敏_5f00f07aec96",
+    "createdAt": "2000-01-01T00:00:00Z"
+  },
+  "weeklyReview": "已脱敏_3eccf2604a95",
+  "writesFeishu": false,
+  "changesBusinessRules": false,
+  "limitations": "已脱敏_8e7f07185254"
+}

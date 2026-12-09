@@ -1,0 +1,62 @@
+{
+  "id": "ref_ec4d874aca3c",
+  "title": "已脱敏_f416527becd0",
+  "category": "已脱敏_72d15fdbb220",
+  "status": "已脱敏_8aae1701cacd",
+  "summary": "已脱敏_98032005de14",
+  "scope": "已脱敏_02870fb72b58",
+  "exceptions": "已脱敏_7001d96d3a5f",
+  "topics": [
+    "已脱敏_497b4203063d",
+    "已脱敏_6e9641b62afd",
+    "已脱敏_22d718b89519",
+    "已脱敏_b0f3871380d4",
+    "已脱敏_977cd500477e",
+    "已脱敏_5cdc5a2c8b3d"
+  ],
+  "aliases": [
+    "已脱敏_ac1d0414140e",
+    "已脱敏_32de16d7698b",
+    "已脱敏_7261d9e806a7",
+    "已脱敏_a5ccd4ad6606"
+  ],
+  "scenarios": [
+    "已脱敏_497b4203063d",
+    "已脱敏_caa6528b1eff",
+    "已脱敏_6e9641b62afd",
+    "已脱敏_ac1d0414140e"
+  ],
+  "stages": [
+    "已脱敏_f2c270f9c2d0",
+    "已脱敏_c156de014f9e",
+    "已脱敏_a6a1efeeb8b0",
+    "已脱敏_b28ff40221d0"
+  ],
+  "sources": [
+    {
+      "path": "已脱敏_07dd2c92b867",
+      "key_f4bdc7657598": "已脱敏_34d82ce5b28d"
+    },
+    {
+      "path": "已脱敏_5b3b6b9f5d1f",
+      "key_f4bdc7657598": "已脱敏_360a61e59ef4"
+    },
+    {
+      "path": "已脱敏_8b46178b0015",
+      "key_f4bdc7657598": "已脱敏_501575cd4dae"
+    },
+    {
+      "path": "已脱敏_563006a8893c",
+      "key_f4bdc7657598": "已脱敏_0171062e1ede"
+    },
+    {
+      "path": "已脱敏_9db1abec8e31",
+      "key_f4bdc7657598": "已脱敏_262db6174e9e"
+    }
+  ],
+  "confirmation": {
+    "path": "已脱敏_07dd2c92b867",
+    "quote": "已脱敏_7d81f136af81",
+    "reference": "已脱敏_86769ee0fedf"
+  }
+}

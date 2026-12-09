@@ -1,0 +1,75 @@
+{
+  "taskId": "ref_3ec7143ac773",
+  "stage": "已脱敏_fc8cbfd2d8cd",
+  "businessWorkspace": "已脱敏_07a2179dd309",
+  "knowledgeRoot": "已脱敏_a258e57c4bda",
+  "reusableKnowledge": [],
+  "advisoryKnowledge": [
+    {
+      "id": "ref_d3ddb9886db5",
+      "path": "已脱敏_b6dddddcaf05",
+      "status": "已脱敏_293a041184b2",
+      "knowledgeVersion": "已脱敏_159d35620a13",
+      "sourceChanged": false,
+      "usableAsReference": false,
+      "score": 8,
+      "matchTerms": [
+        "已脱敏_7aac31a4ad56"
+      ],
+      "relatedBy": null,
+      "knowledgePurpose": "已脱敏_ea1a3e8088f3",
+      "applicability": {
+        "eligible": true,
+        "reasons": [],
+        "policyVersion": "已脱敏_378e036181d3",
+        "authority": "已脱敏_9c2bb02be19c"
+      },
+      "effectEvidence": "已脱敏_d9fca8929854"
+    }
+  ],
+  "sourceWarnings": [],
+  "applicabilityWarnings": [],
+  "suggestion": null,
+  "uncertainKnowledge": [],
+  "excludedKnowledge": [
+    {
+      "id": "ref_d0611bb27bc9",
+      "reason": "已脱敏_e8130c83cb33"
+    },
+    {
+      "id": "ref_b30637786135",
+      "reason": "已脱敏_e8130c83cb33"
+    }
+  ],
+  "navigationKnowledge": [],
+  "approvedMethods": [],
+  "unverifiedExperiences": [
+    {
+      "id": "ref_d3ddb9886db5",
+      "path": "已脱敏_b6dddddcaf05",
+      "status": "已脱敏_293a041184b2",
+      "knowledgeVersion": "已脱敏_159d35620a13",
+      "sourceChanged": false,
+      "usableAsReference": false,
+      "score": 8,
+      "matchTerms": [
+        "已脱敏_7aac31a4ad56"
+      ],
+      "relatedBy": null,
+      "knowledgePurpose": "已脱敏_ea1a3e8088f3",
+      "applicability": {
+        "eligible": true,
+        "reasons": [],
+        "policyVersion": "已脱敏_378e036181d3",
+        "authority": "已脱敏_9c2bb02be19c"
+      },
+      "effectEvidence": "已脱敏_d9fca8929854"
+    }
+  ],
+  "routineReuseSilent": true,
+  "usageMeaning": "已脱敏_8538002cfbc7",
+  "knowledgeVersions": {
+    "key_d3ddb9886db5": "已脱敏_159d35620a13"
+  },
+  "relatedIssues": []
+}

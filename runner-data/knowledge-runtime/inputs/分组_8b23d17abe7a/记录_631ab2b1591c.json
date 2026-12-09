@@ -1,0 +1,97 @@
+{
+  "runId": "ref_922d03d56794",
+  "startedAt": "2000-01-01T00:00:00Z",
+  "checkpointAt": "2000-01-01T00:00:00Z",
+  "calendar": "已脱敏_7b54e74d3c55",
+  "updatedKnowledgeIds": [
+    "ref_d0611bb27bc9",
+    "ref_b30637786135",
+    "ref_10c16150b5f7"
+  ],
+  "newKnowledge": 0,
+  "newContentStatus": "已脱敏_a03f76fb23cd",
+  "synthesizedSourceGroups": 7,
+  "indexedOnlySourceGroups": 2,
+  "issueChanges": {
+    "key_2cea851f9bf4": "已脱敏_06c1bc52b891",
+    "key_369070df91d8": "已脱敏_de3755390881"
+  },
+  "weekly": {
+    "planId": "ref_2c3fda42f9f2",
+    "status": "已脱敏_aaf747eab3ce",
+    "reviewed": 14,
+    "total": 17,
+    "remainingKnowledgeIds": [
+      "ref_3e8dc1078019",
+      "ref_d3ddb9886db5",
+      "ref_47d1ee1d1218"
+    ],
+    "pendingRelationCandidates": [
+      "已脱敏_3ed05af8ec1b",
+      "已脱敏_f9c382a801ef",
+      "已脱敏_4aa5b697bb8a"
+    ]
+  },
+  "pendingContents": 67,
+  "conversation": {
+    "discoveredThreads": 85,
+    "eligibleThreads": 70,
+    "reviewedThreads": 2,
+    "pendingThreads": 68,
+    "inaccessibleThreads": 0,
+    "needsScope": 15,
+    "verifiedTurns": 30,
+    "sourceCandidates": 5,
+    "distinctExcerptGroups": 5,
+    "candidateMaterialProgress": {
+      "pending": 0,
+      "indexed_only": 3,
+      "synthesized": 2,
+      "not_scanned": 0
+    },
+    "knowledgeRecordsFromConversations": 2,
+    "coverage": "已脱敏_d46eddc58728",
+    "discoveryErrors": []
+  },
+  "chat": {
+    "pending": 0,
+    "gaps": 0,
+    "verified": 0,
+    "methodEndorsements": 0,
+    "taskAcceptances": 0,
+    "queue": []
+  },
+  "closure": {
+    "status": "已脱敏_af5ecebf0635",
+    "taskId": "ref_8b23d17abe7a",
+    "recorded": 1,
+    "failures": [],
+    "appliedDisclosures": [],
+    "deliveryLine": null,
+    "meaning": "已脱敏_d3d37d3c1e7a"
+  },
+  "verification": {
+    "valid": true,
+    "failures": [],
+    "indexedSources": 624,
+    "knowledgeRecords": 17,
+    "reusable": 2,
+    "pending": 15,
+    "relationWarnings": [],
+    "activeRelations": 4,
+    "reliabilitySchema": 3,
+    "closureSchema": 4,
+    "conversationIntakeSchema": 1,
+    "reuseDisclosureSchema": 1
+  },
+  "runtimeSecondsAtCheckpoint": 381.096,
+  "readCheckpoints": {
+    "key_cda16422e1f1": "ref_3cfd2841290f",
+    "key_59d899c0b7f4": "已脱敏_244e690ee7ce"
+  },
+  "nextPriority": "已脱敏_fefca4c35925",
+  "technicalNotes": "已脱敏_0f767f5f5172",
+  "businessWrites": false,
+  "feishuWrites": false,
+  "note": "已脱敏_808bed363fe4"
+}

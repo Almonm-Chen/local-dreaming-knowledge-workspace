@@ -1,0 +1,19 @@
+{
+  "completionEvidence": {
+    "key_f4bdc7657598": "已脱敏_931fba62d739",
+    "path": "已脱敏_4588481e38f0"
+  },
+  "note": "已脱敏_957a572ab553",
+  "endedAt": "2000-01-01T00:00:00Z",
+  "status": "completed",
+  "runId": "ref_be500dd4eead",
+  "pauses": [],
+  "segments": [
+    {
+      "start": "2000-01-01T00:00:00Z",
+      "end": "2000-01-01T00:00:00Z"
+    }
+  ],
+  "automationId": "ref_85db0792ff8b",
+  "startedAt": "2000-01-01T00:00:00Z"
+}

@@ -1,0 +1,37 @@
+{
+  "records": [
+    {
+      "status": "已脱敏_ee2cdaaee08f",
+      "path": "已脱敏_6833934c5707",
+      "id": "ref_d0611bb27bc9"
+    },
+    {
+      "status": "已脱敏_ee2cdaaee08f",
+      "path": "已脱敏_08c4b94d3806",
+      "id": "ref_b30637786135"
+    },
+    {
+      "status": "已脱敏_ee2cdaaee08f",
+      "path": "已脱敏_953317ac8cbd",
+      "id": "ref_19cbbdbbd8e4"
+    },
+    {
+      "status": "已脱敏_ee2cdaaee08f",
+      "path": "已脱敏_d778551d327c",
+      "id": "ref_1b4e59c797c5"
+    },
+    {
+      "status": "已脱敏_ee2cdaaee08f",
+      "path": "已脱敏_28ee77727009",
+      "id": "ref_ba744b61d8f0"
+    },
+    {
+      "status": "已脱敏_ee2cdaaee08f",
+      "path": "已脱敏_ef72433e2d55",
+      "id": "ref_3e8dc1078019"
+    }
+  ],
+  "seconds": 0.187,
+  "sourceGroupsProcessed": 6,
+  "remainingQueue": 209
+}

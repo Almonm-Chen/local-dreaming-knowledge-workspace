@@ -1,0 +1,102 @@
+{
+  "runId": "ref_823fd297db0b",
+  "startedAt": "2000-01-01T00:00:00Z",
+  "checkpointAt": "2000-01-01T00:00:00Z",
+  "manualBudget": "已脱敏_7d89e12a2da6",
+  "calendar": "已脱敏_431fa7b0669b",
+  "initialMaterialGroups": 58,
+  "initialGroupsFinished": {
+    "indexed_only": 53,
+    "synthesized": 5
+  },
+  "additionalConversationSourceGroups": 2,
+  "additionalGroupsFinished": {
+    "synthesized": 1,
+    "indexed_only": 1
+  },
+  "pendingMaterials": 0,
+  "updatedKnowledge": [
+    "已脱敏_3f6395d214f0",
+    "已脱敏_1e51d6f5b592",
+    "已脱敏_2e26b5bd55ea"
+  ],
+  "newKnowledge": [
+    "已脱敏_e2ce01df6914"
+  ],
+  "knowledgeAuthority": "已脱敏_562299a2a21b",
+  "sourceQualityIssuesAdded": [
+    "已脱敏_dacec996122f"
+  ],
+  "conversationStatus": {
+    "discoveredThreads": 99,
+    "eligibleThreads": 69,
+    "reviewedThreads": 14,
+    "pendingThreads": 55,
+    "inaccessibleThreads": 0,
+    "needsScope": 30,
+    "verifiedTurns": 174,
+    "sourceCandidates": 13,
+    "distinctExcerptGroups": 13,
+    "candidateMaterialProgress": {
+      "pending": 0,
+      "indexed_only": 10,
+      "synthesized": 3,
+      "not_scanned": 0
+    },
+    "knowledgeRecordsFromConversations": 4,
+    "coverage": "已脱敏_d46eddc58728",
+    "discoveryErrors": []
+  },
+  "conversationQueueBefore": 95,
+  "key_d2463d92a28f": [
+    "已脱敏_0f5418c72216",
+    "已脱敏_2d3118243822",
+    "已脱敏_347b3de1a101",
+    "已脱敏_93c59a1e47d2",
+    "已脱敏_49c4278d2fc4",
+    "已脱敏_da19c63db982",
+    "已脱敏_43fdbd1a768e",
+    "已脱敏_c448b3273007",
+    "已脱敏_8d2f9ee44525",
+    "已脱敏_b17a0fe66d4a",
+    "已脱敏_18466ec672d6",
+    "已脱敏_3c79b359718d",
+    "已脱敏_b9c216705ff1",
+    "已脱敏_2b1e4c9ab9ca",
+    "已脱敏_456643ab569e"
+  ],
+  "scopeNote": "已脱敏_f39972de9b96",
+  "conversationCursors": {
+    "key_2b6b4f40498b": "已脱敏_40c8d7e6e466",
+    "key_30e1185324e9": "已脱敏_28ca53f0143a"
+  },
+  "reviewInputs": "已脱敏_0657636ddb92",
+  "technicalFix": {
+    "path": "已脱敏_0b51ba089850",
+    "behavior": "已脱敏_219e686e3b6d",
+    "targetedTests": 10,
+    "allKnowledgeTests": 109,
+    "testsPassed": true,
+    "testSeconds": 36.698,
+    "realRetry": "已脱敏_e32af26fa09c"
+  },
+  "verify": {
+    "valid": true,
+    "failures": [],
+    "indexedSources": 739,
+    "knowledgeRecords": 23,
+    "reusable": 3,
+    "pending": 20,
+    "relationWarnings": [],
+    "activeRelations": 12,
+    "reliabilitySchema": 3,
+    "closureSchema": 4,
+    "conversationIntakeSchema": 1,
+    "reuseDisclosureSchema": 1
+  },
+  "weekly": "已脱敏_8c4cdc9546cb",
+  "graphMutations": false,
+  "businessWrites": false,
+  "remaining": "已脱敏_f0f319affa4f",
+  "timingNote": "已脱敏_7ae7648f771f"
+}

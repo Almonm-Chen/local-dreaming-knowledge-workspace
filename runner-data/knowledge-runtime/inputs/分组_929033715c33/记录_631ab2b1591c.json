@@ -1,0 +1,66 @@
+{
+  "runId": "ref_c228149f8c65",
+  "startedAt": "2000-01-01T00:00:00Z",
+  "checkpointAt": "2000-01-01T00:00:00Z",
+  "runtimeSecondsAtCheckpoint": 460.126956,
+  "calendar": "已脱敏_5197be473a2e",
+  "synthesizedSourceGroups": 2,
+  "indexedOnlySourceGroups": 3,
+  "updatedKnowledge": [
+    "已脱敏_7ef1ec8dbaee"
+  ],
+  "knowledgeReviews": [
+    "已脱敏_5985373515eb"
+  ],
+  "weekly": {
+    "planId": "ref_2c3fda42f9f2",
+    "snapshotRevision": 6,
+    "status": "已脱敏_aaf747eab3ce",
+    "reviewed": 14,
+    "total": 18,
+    "remainingKnowledgeIds": [
+      "ref_3e8dc1078019",
+      "ref_7ef1ec8dbaee",
+      "ref_d3ddb9886db5",
+      "ref_f54dc9c5fbf6"
+    ],
+    "pendingRelationCandidates": 4,
+    "dismissedThisRun": 1,
+    "newSemanticRelations": 0
+  },
+  "pendingContents": 72,
+  "conversationPending": 73,
+  "needsScope": 17,
+  "chatPending": 0,
+  "readCheckpoints": {
+    "dingtaoOldestReviewedTurnId": "ref_e2e6b8f41057",
+    "note": "已脱敏_2a583ea2c803"
+  },
+  "gaps": [
+    "已脱敏_af6db3220b4b",
+    "已脱敏_29b73bc932d5",
+    "已脱敏_4ce2d3c146ff"
+  ],
+  "nextPriority": "已脱敏_1241e99ad8ea",
+  "status": "已脱敏_17e2f7f9e835",
+  "businessWrites": false,
+  "feishuWrites": false,
+  "verification": {
+    "valid": true,
+    "failures": [],
+    "indexedSources": 642,
+    "knowledgeRecords": 18,
+    "reusable": 2,
+    "pending": 16,
+    "relationWarnings": [],
+    "activeRelations": 4,
+    "reliabilitySchema": 3,
+    "closureSchema": 4,
+    "conversationIntakeSchema": 1,
+    "reuseDisclosureSchema": 1
+  },
+  "recoveredTechnicalErrors": [
+    "已脱敏_b35e19227ee7",
+    "已脱敏_f71f1f8f32a3"
+  ]
+}

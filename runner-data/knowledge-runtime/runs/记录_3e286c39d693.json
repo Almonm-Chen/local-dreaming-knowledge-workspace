@@ -1,0 +1,212 @@
+{
+  "runId": "ref_da511ca9974a",
+  "startedAt": "2000-01-01T00:00:00Z",
+  "endedAt": "2000-01-01T00:00:00Z",
+  "indexedOnlySourceGroups": 8,
+  "synthesizedSourceGroups": 1,
+  "newKnowledge": [
+    "已脱敏_2e26b5bd55ea"
+  ],
+  "newKnowledgeStatus": "已脱敏_293a041184b2",
+  "newIssue": "已脱敏_2cea851f9bf4",
+  "newRelations": 1,
+  "pendingFiles": 48,
+  "conversationStatus": {
+    "discoveredThreads": 78,
+    "eligibleThreads": 66,
+    "reviewedThreads": 1,
+    "pendingThreads": 65,
+    "inaccessibleThreads": 0,
+    "needsScope": 12,
+    "verifiedTurns": 25,
+    "sourceCandidates": 5,
+    "distinctExcerptGroups": 5,
+    "candidateMaterialProgress": {
+      "pending": 0,
+      "indexed_only": 3,
+      "synthesized": 2,
+      "not_scanned": 0
+    },
+    "knowledgeRecordsFromConversations": 2,
+    "coverage": "已脱敏_d46eddc58728",
+    "discoveryErrors": []
+  },
+  "chatStatus": {
+    "pending": 0,
+    "gaps": 0,
+    "verified": 0,
+    "methodEndorsements": 0,
+    "taskAcceptances": 0,
+    "queue": []
+  },
+  "conversationsChecked": 3,
+  "newTurnsRegistered": 7,
+  "allThreeConversationsRemainPartial": true,
+  "newMinimalExcerpts": 1,
+  "weekly": {
+    "planId": "ref_2c3fda42f9f2",
+    "status": "已脱敏_aaf747eab3ce",
+    "reviewed": 11,
+    "total": 16,
+    "remainingIds": [
+      "ref_3e8dc1078019",
+      "ref_87759ba0bcb3",
+      "ref_7ef1ec8dbaee",
+      "ref_d3ddb9886db5",
+      "ref_47d1ee1d1218"
+    ],
+    "pendingRelationCandidates": [
+      "已脱敏_2a40efd1b8c0",
+      "已脱敏_f8e415b3ae42",
+      "已脱敏_3ed05af8ec1b",
+      "已脱敏_f9c382a801ef",
+      "已脱敏_4aa5b697bb8a"
+    ]
+  },
+  "sourceReadHashBindings": [
+    {
+      "path": "已脱敏_ed1e895989fd",
+      "key_f4bdc7657598": "已脱敏_874173e57914"
+    },
+    {
+      "path": "已脱敏_77d1385bfefd",
+      "key_f4bdc7657598": "已脱敏_de79d049b873"
+    },
+    {
+      "path": "已脱敏_b4b303fe1947",
+      "key_f4bdc7657598": "已脱敏_cdcff707ec2e"
+    },
+    {
+      "path": "已脱敏_c1f89f9c5cf2",
+      "key_f4bdc7657598": "已脱敏_9ac11c4a03e1"
+    },
+    {
+      "path": "已脱敏_69618cbbd150",
+      "key_f4bdc7657598": "已脱敏_6ee5ad6f8fd4"
+    },
+    {
+      "path": "已脱敏_d7cf93a207e3",
+      "key_f4bdc7657598": "已脱敏_9ce5dbffd221"
+    },
+    {
+      "path": "已脱敏_3e04b6ea6fdd",
+      "key_f4bdc7657598": "已脱敏_5912e217a612"
+    },
+    {
+      "path": "已脱敏_57ff3bf4f1b7",
+      "key_f4bdc7657598": "已脱敏_4a5e6826f712"
+    },
+    {
+      "path": "已脱敏_1737800495d4",
+      "key_f4bdc7657598": "已脱敏_7be8a30ee76f"
+    },
+    {
+      "path": "已脱敏_d999fe4afc8e",
+      "key_f4bdc7657598": "已脱敏_dd6c3f92edf3"
+    },
+    {
+      "path": "已脱敏_0958f767221e",
+      "key_f4bdc7657598": "已脱敏_1ad3aff15424"
+    },
+    {
+      "path": "已脱敏_718f6b1f1011",
+      "key_f4bdc7657598": "已脱敏_c8110e21a08a"
+    },
+    {
+      "path": "已脱敏_92f973b64245",
+      "key_f4bdc7657598": "已脱敏_e5b359edd9ec"
+    },
+    {
+      "path": "已脱敏_40484185e1b8",
+      "key_f4bdc7657598": "已脱敏_cfa93020ba30"
+    },
+    {
+      "path": "已脱敏_aaeb57fa81a6",
+      "key_f4bdc7657598": "已脱敏_34d82ce5b28d"
+    },
+    {
+      "path": "已脱敏_c766f35f0c1f",
+      "key_f4bdc7657598": "已脱敏_360a61e59ef4"
+    },
+    {
+      "path": "已脱敏_9e72e68f95b0",
+      "key_f4bdc7657598": "已脱敏_501575cd4dae"
+    },
+    {
+      "path": "已脱敏_f1ffc163da2e",
+      "key_f4bdc7657598": "已脱敏_0171062e1ede"
+    },
+    {
+      "path": "已脱敏_f260f3a19581",
+      "key_f4bdc7657598": "已脱敏_262db6174e9e"
+    },
+    {
+      "path": "已脱敏_1070bb367e09",
+      "key_f4bdc7657598": "已脱敏_dfea591c9c60"
+    },
+    {
+      "path": "已脱敏_f19b0e177078",
+      "key_f4bdc7657598": "已脱敏_19281b9263d1"
+    },
+    {
+      "path": "已脱敏_301c5204be9b",
+      "key_f4bdc7657598": "已脱敏_4909711641ba"
+    },
+    {
+      "path": "已脱敏_b18fb40c81d8",
+      "key_f4bdc7657598": "已脱敏_c88d76383d0d"
+    },
+    {
+      "path": "已脱敏_705098427d82",
+      "key_f4bdc7657598": "已脱敏_e023227aa9cd"
+    }
+  ],
+  "evaluation": {
+    "status": "已脱敏_af5ecebf0635",
+    "counts": {
+      "passed": 12,
+      "failed": 0,
+      "pending": 0
+    },
+    "seconds": 4.067,
+    "meaning": "已脱敏_28d9accd9d58"
+  },
+  "verification": {
+    "valid": true,
+    "failures": [],
+    "indexedSources": 589,
+    "knowledgeRecords": 16,
+    "reusable": 4,
+    "pending": 12,
+    "relationWarnings": [],
+    "activeRelations": 11,
+    "reliabilitySchema": 3,
+    "closureSchema": 4,
+    "conversationIntakeSchema": 1,
+    "reuseDisclosureSchema": 1
+  },
+  "tracePending": 0,
+  "closure": {
+    "status": "已脱敏_af5ecebf0635",
+    "taskId": "ref_22cce0acda8b",
+    "recorded": 1,
+    "failures": [],
+    "appliedDisclosures": [],
+    "deliveryLine": null,
+    "meaning": "已脱敏_d3d37d3c1e7a"
+  },
+  "timing": {
+    "firstToolReportedWallSeconds": 720.8,
+    "explicitPauseSeconds": 0,
+    "note": "已脱敏_6181ef99a5a0"
+  },
+  "readCheckpoints": {
+    "yangNewestNextCursor": "ref_d1d5dcd8bbc8",
+    "knowledgeNewestNextCursor": "ref_257a2963a70b",
+    "luoNewestNextCursor": "ref_840725dc0138",
+    "olderKnowledgeCursor": "ref_1c077bad6ff0",
+    "olderLuoCursor": "ref_41715a0dccc9"
+  },
+  "nextRunPriority": "已脱敏_db3e95e1a991",
+  "note": "已脱敏_ac46b7e32e6b"
+}

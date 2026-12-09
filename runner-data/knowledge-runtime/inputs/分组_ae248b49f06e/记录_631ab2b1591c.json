@@ -1,0 +1,49 @@
+{
+  "runId": "ref_ae248b49f06e",
+  "closedAt": "2000-01-01T00:00:00Z",
+  "calendar": "已脱敏_e61830ebb3ae",
+  "weekly": {
+    "planId": "ref_672bb9abf797",
+    "status": "completed",
+    "knowledgeReviewed": 27,
+    "relationsRefreshed": 8,
+    "activeRelations": 14,
+    "savedTasksReviewed": 33,
+    "limits": "已脱敏_afc3bdca4a06"
+  },
+  "materialGroupsProcessed": 14,
+  "synthesized": 2,
+  "indexedOnly": 12,
+  "recordsRefreshed": 4,
+  "newKnowledge": 0,
+  "materialPending": 20,
+  "conversationPending": 124,
+  "needsScope": 44,
+  "chatPending": 0,
+  "reviewedTurns": 5,
+  "newConversationCandidates": 0,
+  "regression": {
+    "passedPreviously": 2,
+    "executedPending": 10,
+    "failed": 0,
+    "note": "已脱敏_362c32b6a1b0"
+  },
+  "retrievalIssue": "已脱敏_0ae5cde61a85",
+  "verifyValid": true,
+  "relationWarnings": 0,
+  "schedule": "已脱敏_f4dbb1e35341",
+  "businessWrites": false,
+  "nextPriority": "已脱敏_87f1d5743112",
+  "preservePreviousCursors": true,
+  "cursors": [
+    {
+      "threadId": "ref_82f44c84bc61",
+      "cursor": "ref_1a97f669ab8e"
+    },
+    {
+      "threadId": "ref_9f0702042832",
+      "cursor": "ref_434b7b935eb7"
+    }
+  ],
+  "timing": "已脱敏_87607eea57fc"
+}

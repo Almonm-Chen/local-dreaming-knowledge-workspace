@@ -1,0 +1,23 @@
+{
+  "runId": "ref_7d9dfd12e614",
+  "checkpointAt": "2000-01-01T00:00:00Z",
+  "calendar": "已脱敏_40ce22130d66",
+  "materialQueue": 0,
+  "scan": {
+    "changedFiles": 0,
+    "indexedSources": 739,
+    "seconds": 51.634
+  },
+  "chatPending": 0,
+  "conversationPending": 68,
+  "needsScope": 30,
+  "newKnowledge": 0,
+  "assessSaved": true,
+  "verifyValid": true,
+  "weekly": "已脱敏_ae34872d01e0",
+  "scheduler": "已脱敏_8b82f5507906",
+  "readThreadReview": "已脱敏_867532322b64",
+  "next": "已脱敏_e5edc2e766b5",
+  "timing": "已脱敏_20cc76077a97",
+  "businessWrites": false
+}

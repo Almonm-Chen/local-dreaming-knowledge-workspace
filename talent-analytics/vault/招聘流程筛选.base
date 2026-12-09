@@ -1,0 +1,13 @@
+filters:
+  and:
+    - file.inFolder("生成_应聘")
+views:
+  - type: table
+    name: 招聘流程
+    order:
+      - file.name
+      - 岗位
+      - 流程状态
+      - 当前或终止时阶段
+      - 终止阶段
+      - 状态读取时间

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "job_id": "ref_b18fc807e529",
+  "version": "已脱敏_295cd0e3ebd4",
+  "confirmed": true,
+  "total_rounds": 2,
+  "required_dimensions": [
+    "已脱敏_af5bb07f9bac",
+    "已脱敏_c1f707838c3a",
+    "已脱敏_c1829b80a945",
+    "已脱敏_18e3f90c9e98",
+    "已脱敏_da0bad9ea206",
+    "已脱敏_84547fb122b0"
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "roles": [
+        "已脱敏_b2e4d0a74b36"
+      ],
+      "task": "已脱敏_8d0d100e7e8f",
+      "dimensions": [
+        "已脱敏_af5bb07f9bac",
+        "已脱敏_c1f707838c3a",
+        "已脱敏_c1829b80a945",
+        "已脱敏_18e3f90c9e98",
+        "已脱敏_da0bad9ea206"
+      ],
+      "required_evidence": [
+        "已脱敏_5600402bd5db",
+        "已脱敏_28e69e5a5a4d"
+      ],
+      "duration_minutes": 45
+    },
+    {
+      "number": 2,
+      "roles": [
+        "已脱敏_7a3458c2402d"
+      ],
+      "task": "已脱敏_809adfc5d67d",
+      "dimensions": [
+        "已脱敏_84547fb122b0",
+        "已脱敏_af5bb07f9bac",
+        "已脱敏_c1829b80a945"
+      ],
+      "required_evidence": [
+        "已脱敏_80064c617e2b"
+      ],
+      "duration_minutes": null
+    }
+  ],
+  "other_checks": []
+}

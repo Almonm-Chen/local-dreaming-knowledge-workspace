@@ -1,0 +1,179 @@
+{
+  "version": 2,
+  "completedAt": "2000-01-01T00:00:00Z",
+  "testsPassed": 32,
+  "independentReadOnlySessions": [
+    {
+      "threadId": "ref_378d5c7a157e",
+      "workspace": "已脱敏_07a2179dd309",
+      "exitCode": 0,
+      "actualCommand": "已脱敏_3887fca9c3a4",
+      "businessWorkspace": "已脱敏_07a2179dd309",
+      "knowledgeRoot": "已脱敏_a258e57c4bda",
+      "reusableIds": [
+        "ref_d0611bb27bc9",
+        "ref_b30637786135",
+        "ref_19cbbdbbd8e4"
+      ],
+      "sourceWarnings": [],
+      "readOnlyCommand": true,
+      "durationMs": 92171085626239,
+      "valid": true
+    },
+    {
+      "threadId": "ref_a5f1b5dbe271",
+      "workspace": "已脱敏_e414f4bd9e24",
+      "exitCode": 0,
+      "actualCommand": "已脱敏_098f50a7f318",
+      "businessWorkspace": "已脱敏_e414f4bd9e24",
+      "knowledgeRoot": "已脱敏_a258e57c4bda",
+      "reusableIds": [
+        "ref_d0611bb27bc9",
+        "ref_b30637786135",
+        "ref_19cbbdbbd8e4"
+      ],
+      "sourceWarnings": [],
+      "readOnlyCommand": true,
+      "durationMs": 214442249100175,
+      "valid": true
+    },
+    {
+      "threadId": "ref_df6e96aea454",
+      "workspace": "已脱敏_408458204630",
+      "exitCode": 0,
+      "actualCommand": "已脱敏_88d1491d9813",
+      "businessWorkspace": "已脱敏_408458204630",
+      "knowledgeRoot": "已脱敏_a258e57c4bda",
+      "reusableIds": [
+        "ref_d0611bb27bc9",
+        "ref_b30637786135",
+        "ref_19cbbdbbd8e4"
+      ],
+      "sourceWarnings": [],
+      "readOnlyCommand": true,
+      "durationMs": 78270363987644,
+      "valid": true
+    }
+  ],
+  "sourceFiles": 467,
+  "distinctSourceContents": 397,
+  "sourceWorkspaceCounts": {
+    "reference": 2,
+    "primary": 251,
+    "key_52693782205f": 42,
+    "key_aacb5d8477da": 172
+  },
+  "remainingSourceGroups": 377,
+  "verification": {
+    "valid": true,
+    "failures": [],
+    "indexedSources": 467,
+    "knowledgeRecords": 10,
+    "reusable": 3,
+    "pending": 7,
+    "relationWarnings": [],
+    "activeRelations": 6
+  },
+  "dailyExercise": {
+    "capture": {
+      "status": "已脱敏_66cef100b09b",
+      "eventId": "ref_79afa28ad333",
+      "path": "已脱敏_d7cf93a207e3",
+      "businessWorkspace": "已脱敏_07a2179dd309",
+      "knowledgeRoot": "已脱敏_a258e57c4bda"
+    },
+    "scanSummary": {
+      "status": "已脱敏_af5ecebf0635",
+      "changedFiles": 1,
+      "indexedSources": 467,
+      "distinctContents": 397,
+      "pendingContents": 382,
+      "seconds": 3.737
+    },
+    "updatedKnowledge": {
+      "status": "已脱敏_ee2cdaaee08f",
+      "path": "已脱敏_953317ac8cbd",
+      "id": "ref_19cbbdbbd8e4",
+      "knowledgeStatus": "已脱敏_8aae1701cacd",
+      "warnings": []
+    },
+    "indexedEntryGroups": 4,
+    "dailyGraphUnchanged": true,
+    "verification": {
+      "valid": true,
+      "failures": [],
+      "indexedSources": 467,
+      "knowledgeRecords": 10,
+      "reusable": 3,
+      "pending": 7,
+      "activeRelations": 0
+    },
+    "remainingQueue": 377,
+    "seconds": 4.529,
+    "backup": {
+      "path": "已脱敏_e7a2c81b0bb9",
+      "key_f4bdc7657598": "已脱敏_aedb5beb247e",
+      "createdAt": "2000-01-01T00:00:00Z"
+    }
+  },
+  "weeklyExercise": {
+    "planId": "ref_fa4a211645e9",
+    "firstBatch": {
+      "status": "已脱敏_bdf741a61a8a",
+      "planId": "ref_fa4a211645e9",
+      "operationId": "ref_89d0443d4c93",
+      "weeklyStatus": "已脱敏_aaf747eab3ce"
+    },
+    "firstReplay": {
+      "status": "已脱敏_bdf741a61a8a",
+      "planId": "ref_fa4a211645e9",
+      "operationId": "ref_89d0443d4c93",
+      "weeklyStatus": "已脱敏_aaf747eab3ce"
+    },
+    "secondBatch": {
+      "status": "已脱敏_411d2afdf491",
+      "planId": "ref_fa4a211645e9",
+      "operationId": "ref_5e1e5980cacd",
+      "weeklyStatus": "completed",
+      "activeRelations": 6,
+      "reviewedKnowledge": 10,
+      "rehearsal": true,
+      "backup": {
+        "path": "已脱敏_877639606db7",
+        "key_f4bdc7657598": "已脱敏_a24a8cd7941a",
+        "createdAt": "2000-01-01T00:00:00Z"
+      }
+    },
+    "secondReplay": {
+      "status": "已脱敏_bdf741a61a8a",
+      "planId": "ref_fa4a211645e9",
+      "operationId": "ref_5e1e5980cacd",
+      "weeklyStatus": "completed"
+    },
+    "submissionSeconds": 0.536,
+    "reviewAndSubmissionSeconds": 163.32,
+    "productionWeeklyCompletionUnchanged": true,
+    "verification": {
+      "valid": true,
+      "failures": [],
+      "indexedSources": 467,
+      "knowledgeRecords": 10,
+      "reusable": 3,
+      "pending": 7,
+      "activeRelations": 6
+    }
+  },
+  "sourceIntegrityChanges": [],
+  "automation": {
+    "id": "ref_85db0792ff8b",
+    "status": "已脱敏_010ee0015a41",
+    "time": "已脱敏_868dc95a75b5",
+    "friday": "已脱敏_fe9749a5b1f7"
+  },
+  "backup": {
+    "path": "已脱敏_a34507514d09",
+    "key_f4bdc7657598": "已脱敏_c91a8de61f73",
+    "createdAt": "2000-01-01T00:00:00Z"
+  },
+  "cliProbeLimitation": "已脱敏_0152b4e090d1"
+}

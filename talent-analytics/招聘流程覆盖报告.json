@@ -1,0 +1,101 @@
+{
+  "snapshotJobs": 10,
+  "totalJobs": 10,
+  "inserted": 0,
+  "updated": 223,
+  "problems": [],
+  "jobs": [
+    {
+      "key_6bddb2104161": "已脱敏_8880279dede5",
+      "key_d76b38385b1c": 5,
+      "key_9a1387ee9a9c": true,
+      "key_dd1b91fbcee4": 1,
+      "key_d2423f7512eb": 4,
+      "key_fd3d23dc2ea1": 0,
+      "key_3021cc7e04f2": "2000-01-01T00:00:00Z"
+    },
+    {
+      "key_6bddb2104161": "已脱敏_79c8395abf61",
+      "key_d76b38385b1c": 6,
+      "key_9a1387ee9a9c": true,
+      "key_dd1b91fbcee4": 5,
+      "key_d2423f7512eb": 1,
+      "key_fd3d23dc2ea1": 0,
+      "key_3021cc7e04f2": "2000-01-01T00:00:00Z"
+    },
+    {
+      "key_6bddb2104161": "已脱敏_5a8055e9c0dc",
+      "key_d76b38385b1c": 8,
+      "key_9a1387ee9a9c": true,
+      "key_dd1b91fbcee4": 7,
+      "key_d2423f7512eb": 1,
+      "key_fd3d23dc2ea1": 0,
+      "key_3021cc7e04f2": "2000-01-01T00:00:00Z"
+    },
+    {
+      "key_6bddb2104161": "已脱敏_bf634dd0a520",
+      "key_d76b38385b1c": 143,
+      "key_9a1387ee9a9c": true,
+      "key_dd1b91fbcee4": 87,
+      "key_d2423f7512eb": 54,
+      "key_fd3d23dc2ea1": 2,
+      "key_3021cc7e04f2": "2000-01-01T00:00:00Z"
+    },
+    {
+      "key_6bddb2104161": "已脱敏_58aa70c430e3",
+      "key_d76b38385b1c": 0,
+      "key_9a1387ee9a9c": true,
+      "key_dd1b91fbcee4": 0,
+      "key_d2423f7512eb": 0,
+      "key_fd3d23dc2ea1": 0,
+      "key_3021cc7e04f2": "2000-01-01T00:00:00Z"
+    },
+    {
+      "key_6bddb2104161": "已脱敏_32613f826f76",
+      "key_d76b38385b1c": 4,
+      "key_9a1387ee9a9c": true,
+      "key_dd1b91fbcee4": 4,
+      "key_d2423f7512eb": 0,
+      "key_fd3d23dc2ea1": 0,
+      "key_3021cc7e04f2": "2000-01-01T00:00:00Z"
+    },
+    {
+      "key_6bddb2104161": "已脱敏_5e4519ee5d6e",
+      "key_d76b38385b1c": 18,
+      "key_9a1387ee9a9c": true,
+      "key_dd1b91fbcee4": 9,
+      "key_d2423f7512eb": 9,
+      "key_fd3d23dc2ea1": 0,
+      "key_3021cc7e04f2": "2000-01-01T00:00:00Z"
+    },
+    {
+      "key_6bddb2104161": "已脱敏_dd829d9ad6d3",
+      "key_d76b38385b1c": 12,
+      "key_9a1387ee9a9c": true,
+      "key_dd1b91fbcee4": 1,
+      "key_d2423f7512eb": 11,
+      "key_fd3d23dc2ea1": 0,
+      "key_3021cc7e04f2": "2000-01-01T00:00:00Z"
+    },
+    {
+      "key_6bddb2104161": "已脱敏_22d1e9e051ba",
+      "key_d76b38385b1c": 26,
+      "key_9a1387ee9a9c": true,
+      "key_dd1b91fbcee4": 8,
+      "key_d2423f7512eb": 18,
+      "key_fd3d23dc2ea1": 0,
+      "key_3021cc7e04f2": "2000-01-01T00:00:00Z"
+    },
+    {
+      "key_6bddb2104161": "已脱敏_c12922375feb",
+      "key_d76b38385b1c": 3,
+      "key_9a1387ee9a9c": true,
+      "key_dd1b91fbcee4": 1,
+      "key_d2423f7512eb": 2,
+      "key_fd3d23dc2ea1": 0,
+      "key_3021cc7e04f2": "2000-01-01T00:00:00Z"
+    }
+  ],
+  "backup": "已脱敏_4fdbe6ddc22a",
+  "note": "已脱敏_af7ee72a4f2d"
+}

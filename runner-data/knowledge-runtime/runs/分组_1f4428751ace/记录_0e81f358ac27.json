@@ -1,0 +1,98 @@
+{
+  "planId": "ref_64cdfdbdcaf4",
+  "operationId": "ref_c47b2524f2d3",
+  "reviewedKnowledgeIds": [
+    "ref_d0611bb27bc9",
+    "ref_b30637786135",
+    "ref_19cbbdbbd8e4",
+    "ref_1b4e59c797c5",
+    "ref_ba744b61d8f0",
+    "ref_3e8dc1078019",
+    "ref_1e51d6f5b592",
+    "ref_7ef1ec8dbaee",
+    "ref_d3ddb9886db5",
+    "ref_2229f06a3133",
+    "ref_b830ab3099b3"
+  ],
+  "relations": [
+    {
+      "from": "已脱敏_b30637786135",
+      "to": "已脱敏_d0611bb27bc9",
+      "type": "已脱敏_305df9fdb959",
+      "reason": "已脱敏_a2c5e43496db",
+      "scope": "已脱敏_53e06ec80914",
+      "evidence": [
+        {
+          "path": "已脱敏_c1f89f9c5cf2",
+          "key_f4bdc7657598": "已脱敏_9ac11c4a03e1"
+        }
+      ]
+    },
+    {
+      "from": "已脱敏_3e8dc1078019",
+      "to": "已脱敏_d0611bb27bc9",
+      "type": "已脱敏_2923581e437e",
+      "reason": "已脱敏_033c0c07035a",
+      "scope": "已脱敏_899d193587b8",
+      "evidence": [
+        {
+          "path": "已脱敏_b4b303fe1947",
+          "key_f4bdc7657598": "已脱敏_cdcff707ec2e"
+        }
+      ]
+    },
+    {
+      "from": "已脱敏_7ef1ec8dbaee",
+      "to": "已脱敏_b30637786135",
+      "type": "已脱敏_2923581e437e",
+      "reason": "已脱敏_10da519d65bd",
+      "scope": "已脱敏_84dc1ab994a1",
+      "evidence": [
+        {
+          "path": "已脱敏_d999fe4afc8e",
+          "key_f4bdc7657598": "已脱敏_dd6c3f92edf3"
+        }
+      ]
+    },
+    {
+      "from": "已脱敏_d3ddb9886db5",
+      "to": "已脱敏_3e8dc1078019",
+      "type": "已脱敏_305df9fdb959",
+      "reason": "已脱敏_b6d6d5db037b",
+      "scope": "已脱敏_a4103935e52f",
+      "evidence": [
+        {
+          "path": "已脱敏_5fd95a3c5c45",
+          "key_f4bdc7657598": "已脱敏_79781d5e271d"
+        }
+      ]
+    },
+    {
+      "from": "已脱敏_2229f06a3133",
+      "to": "已脱敏_1e51d6f5b592",
+      "type": "已脱敏_305df9fdb959",
+      "reason": "已脱敏_3ef2e627c1d4",
+      "scope": "已脱敏_4889bbcc42c7",
+      "evidence": [
+        {
+          "path": "已脱敏_1737800495d4",
+          "key_f4bdc7657598": "已脱敏_7be8a30ee76f"
+        }
+      ]
+    },
+    {
+      "from": "已脱敏_ba744b61d8f0",
+      "to": "已脱敏_1b4e59c797c5",
+      "type": "已脱敏_2923581e437e",
+      "reason": "已脱敏_ca71d069b9f2",
+      "scope": "已脱敏_4a9127a90832",
+      "evidence": [
+        {
+          "path": "已脱敏_ed1e895989fd",
+          "key_f4bdc7657598": "已脱敏_874173e57914"
+        }
+      ]
+    }
+  ],
+  "complete": false
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "threadId": "ref_2b6b4f40498b",
+    "verificationMethod": "已脱敏_61204eccd4ef",
+    "status": "已脱敏_9accd5280830",
+    "reviewedTurnIds": [
+      "ref_da96d08f2b3a",
+      "ref_c3e74ae95f3a",
+      "ref_d6f59d6905cb",
+      "ref_5d537ae951a5",
+      "ref_16eacad6c9de",
+      "ref_ee09867b290d",
+      "ref_1cec2241c29b",
+      "ref_4cbbc4a98885"
+    ],
+    "lastProcessedTurnId": "ref_da96d08f2b3a",
+    "readThreadHasMore": true,
+    "candidates": [],
+    "nextCursor": "ref_40c8d7e6e466",
+    "gap": "已脱敏_5663c5ba1837"
+  },
+  {
+    "threadId": "ref_30e1185324e9",
+    "verificationMethod": "已脱敏_61204eccd4ef",
+    "status": "已脱敏_9accd5280830",
+    "reviewedTurnIds": [
+      "ref_c29a26550b28",
+      "ref_0a3e558fce39",
+      "ref_70aeaac1fc11",
+      "ref_5c56087591bb",
+      "ref_af9ae2edb427",
+      "ref_ed40f0630075",
+      "ref_3eaaed436151",
+      "ref_24df46fa199d"
+    ],
+    "lastProcessedTurnId": "ref_c29a26550b28",
+    "readThreadHasMore": true,
+    "candidates": [],
+    "nextCursor": "ref_28ca53f0143a",
+    "gap": "已脱敏_5663c5ba1837"
+  }
+]

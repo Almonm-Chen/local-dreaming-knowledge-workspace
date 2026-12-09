@@ -1,0 +1,26 @@
+{
+  "taskId": "ref_34e24b1af2c0",
+  "businessWorkspace": "已脱敏_07a2179dd309",
+  "entries": [
+    {
+      "status": "已脱敏_411d2afdf491",
+      "knowledgeId": "ref_19cbbdbbd8e4",
+      "knowledgeVersion": "已脱敏_251eaa707147",
+      "scenario": "已脱敏_2553564466a7",
+      "applicationStep": "已脱敏_35a32820000d",
+      "purpose": "已脱敏_11250d1c0fef",
+      "contextCallId": "ref_b347c113078e",
+      "artifactLocation": "已脱敏_0cf96d58e454",
+      "sourceRef": {
+        "kind": "已脱敏_f47f5c3416a7",
+        "reference": "已脱敏_53f960dc9aac",
+        "quote": "已脱敏_a6e105aa1278"
+      },
+      "outputs": [
+        {
+          "path": "已脱敏_3bd69a375033"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "items": {},
+  "approvals": {
+    "key_e397f722c657": {
+      "id": "ref_e397f722c657",
+      "kind": "已脱敏_8c80be69a32d",
+      "taskId": "ref_2342015d8855",
+      "businessWorkspace": "已脱敏_07a2179dd309",
+      "threadId": "ref_9a8068edcbc0",
+      "turnId": "ref_896a9455857b",
+      "userMessageId": "ref_a20409c85b2c",
+      "knowledgeId": "ref_e31432ee1690",
+      "knowledgeVersion": "已脱敏_ab98c181878f",
+      "userQuote": "已脱敏_0b5425368f5e",
+      "basisQuote": "已脱敏_e9bad76b0833",
+      "principle": "已脱敏_fa675de4659e",
+      "scope": "已脱敏_708cbae848b7",
+      "messageCheck": "已脱敏_9ee7ebda537b",
+      "notePath": "已脱敏_763370400ae6",
+      "reviewedAt": "2000-01-01T00:00:00Z"
+    },
+    "key_f0b0d8f68897": {
+      "id": "ref_f0b0d8f68897",
+      "kind": "已脱敏_8c80be69a32d",
+      "taskId": "ref_4a9948522f2a",
+      "businessWorkspace": "已脱敏_07a2179dd309",
+      "threadId": "ref_dff7ccd8cc73",
+      "turnId": "ref_316ca360a7d0",
+      "userMessageId": "ref_f4eaf848e7a6",
+      "knowledgeId": "ref_f0949305f119",
+      "knowledgeVersion": "已脱敏_166613f7b75e",
+      "userQuote": "已脱敏_9b62189067d2",
+      "basisQuote": "已脱敏_25fd6f246381",
+      "principle": "已脱敏_1f9767a6c2d8",
+      "scope": "已脱敏_3093355e1eec",
+      "messageCheck": "已脱敏_9ee7ebda537b",
+      "notePath": "已脱敏_8891df76cfde",
+      "reviewedAt": "2000-01-01T00:00:00Z"
+    },
+    "key_62da85623047": {
+      "id": "ref_62da85623047",
+      "kind": "已脱敏_8c80be69a32d",
+      "taskId": "ref_9ddf0c38ed56",
+      "businessWorkspace": "已脱敏_07a2179dd309",
+      "threadId": "ref_e943a77bf5d1",
+      "turnId": "ref_aa1920fafbbe",
+      "userMessageId": "ref_4cd7b6cad175",
+      "knowledgeId": "ref_a4f722e7d069",
+      "knowledgeVersion": "已脱敏_a7adcddda893",
+      "userQuote": "已脱敏_dc4aeab5d3be",
+      "basisQuote": "已脱敏_32ca547e26c6",
+      "principle": "已脱敏_ccdddf516c06",
+      "scope": "已脱敏_9f106e8b686e",
+      "messageCheck": "已脱敏_9ee7ebda537b",
+      "notePath": "已脱敏_5a3c6fc1c81d",
+      "reviewedAt": "2000-01-01T00:00:00Z"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "knowledgeRevisions": 0,
+  "pendingCurrent": 0,
+  "graphWrites": 0,
+  "policySourcesFullyRead": true,
+  "policySourceHashesVerified": true,
+  "weekly": "已脱敏_b5cf9de4aaa4",
+  "reviewedAt": "2000-01-01T00:00:00Z",
+  "traceNotes": [
+    "已脱敏_9e87cdd51184",
+    "已脱敏_1a870446ac9a"
+  ],
+  "effect": "unknown",
+  "scan": {
+    "seconds": 13.964,
+    "changedFiles": 0,
+    "distinctContents": 425,
+    "indexedSources": 499
+  },
+  "newKnowledge": 0,
+  "tracePending": 2,
+  "runId": "ref_46299360bc19"
+}

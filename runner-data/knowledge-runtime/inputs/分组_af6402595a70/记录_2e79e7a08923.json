@@ -1,0 +1,27 @@
+[
+  {
+    "path": "已脱敏_84ce87359df1",
+    "expected": "已脱敏_e2a161848919",
+    "actual": "已脱敏_e2a161848919"
+  },
+  {
+    "path": "已脱敏_ff0eddc8ad47",
+    "expected": "已脱敏_aed2ee17809f",
+    "actual": "已脱敏_aed2ee17809f"
+  },
+  {
+    "path": "已脱敏_04fed7408fa4",
+    "expected": "已脱敏_2ee0f45e01b8",
+    "actual": "已脱敏_2ee0f45e01b8"
+  },
+  {
+    "path": "已脱敏_159b68f92f36",
+    "expected": "已脱敏_888aea4cf173",
+    "actual": "已脱敏_888aea4cf173"
+  },
+  {
+    "path": "已脱敏_7969bdded034",
+    "expected": "已脱敏_7121b6d3b992",
+    "actual": "已脱敏_7121b6d3b992"
+  }
+]

@@ -1,0 +1,238 @@
+{
+  "status": "已脱敏_af5ecebf0635",
+  "runAt": "2000-01-01T00:00:00Z",
+  "executedIds": [],
+  "remainingIds": [],
+  "counts": {
+    "passed": 11,
+    "failed": 1,
+    "pending": 0
+  },
+  "results": [
+    {
+      "id": "ref_0a34469a3918",
+      "category": "已脱敏_993c64fbedc1",
+      "signature": "已脱敏_ed7410e348d9",
+      "status": "已脱敏_1cb675939222",
+      "failures": [],
+      "actualReusableIds": [
+        "ref_d0611bb27bc9",
+        "ref_b30637786135"
+      ],
+      "suggestionKind": null,
+      "fixtureOnly": true,
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f"
+      },
+      "checkedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "ref_8cfb330f7215",
+      "category": "已脱敏_993c64fbedc1",
+      "signature": "已脱敏_8382660c1152",
+      "status": "已脱敏_1cb675939222",
+      "failures": [],
+      "actualReusableIds": [
+        "ref_d0611bb27bc9",
+        "ref_b30637786135"
+      ],
+      "suggestionKind": null,
+      "fixtureOnly": true,
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f"
+      },
+      "checkedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "ref_1b2a3cc50aad",
+      "category": "已脱敏_1622f52628f2",
+      "signature": "已脱敏_683c960d9081",
+      "status": "已脱敏_1cb675939222",
+      "failures": [],
+      "actualReusableIds": [],
+      "suggestionKind": null,
+      "fixtureOnly": true,
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f"
+      },
+      "checkedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "ref_0fd853eed3ad",
+      "category": "已脱敏_1622f52628f2",
+      "signature": "已脱敏_d45a702982f6",
+      "status": "已脱敏_1cb675939222",
+      "failures": [],
+      "actualReusableIds": [],
+      "suggestionKind": null,
+      "fixtureOnly": true,
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f"
+      },
+      "checkedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "ref_6b4372b74fac",
+      "category": "已脱敏_dc591e4c5c21",
+      "signature": "已脱敏_2c1e9fddb95d",
+      "status": "已脱敏_1cb675939222",
+      "failures": [],
+      "actualReusableIds": [
+        "ref_b30637786135"
+      ],
+      "suggestionKind": null,
+      "fixtureOnly": true,
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f"
+      },
+      "checkedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "ref_41a21da808e8",
+      "category": "已脱敏_dc591e4c5c21",
+      "signature": "已脱敏_bf83ec2d40d2",
+      "status": "已脱敏_1cb675939222",
+      "failures": [],
+      "actualReusableIds": [
+        "ref_b30637786135"
+      ],
+      "suggestionKind": null,
+      "fixtureOnly": true,
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f"
+      },
+      "checkedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "ref_93c4803db400",
+      "category": "已脱敏_44a8b3f5642d",
+      "signature": "已脱敏_2346179dce3a",
+      "status": "已脱敏_1cb675939222",
+      "failures": [],
+      "actualReusableIds": [
+        "ref_b30637786135"
+      ],
+      "suggestionKind": "已脱敏_9b1b45f157fa",
+      "fixtureOnly": true,
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f"
+      },
+      "checkedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "ref_f9a6868499a1",
+      "category": "已脱敏_44a8b3f5642d",
+      "signature": "已脱敏_f6509696ddbc",
+      "status": "已脱敏_1cb675939222",
+      "failures": [],
+      "actualReusableIds": [
+        "ref_b30637786135"
+      ],
+      "suggestionKind": null,
+      "fixtureOnly": true,
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f"
+      },
+      "checkedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "ref_b77574dfffdb",
+      "category": "已脱敏_e404de2bcff9",
+      "signature": "已脱敏_e8a064fa73c6",
+      "status": "failed",
+      "failures": [
+        "已脱敏_01bed129fe58"
+      ],
+      "actualReusableIds": [
+        "ref_d0611bb27bc9",
+        "ref_b30637786135"
+      ],
+      "suggestionKind": null,
+      "fixtureOnly": true,
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f"
+      },
+      "checkedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "ref_fc41e1c07471",
+      "category": "已脱敏_e404de2bcff9",
+      "signature": "已脱敏_3c7dec8ed213",
+      "status": "已脱敏_1cb675939222",
+      "failures": [],
+      "actualReusableIds": [],
+      "suggestionKind": null,
+      "fixtureOnly": true,
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f"
+      },
+      "checkedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "ref_dea0d4d42047",
+      "category": "已脱敏_38ab6ca21887",
+      "signature": "已脱敏_67f41fa3d6ad",
+      "status": "已脱敏_1cb675939222",
+      "failures": [],
+      "actualReusableIds": [],
+      "suggestionKind": null,
+      "fixtureOnly": true,
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f"
+      },
+      "checkedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "ref_496521e3f460",
+      "category": "已脱敏_38ab6ca21887",
+      "signature": "已脱敏_9a6e93eb978a",
+      "status": "已脱敏_1cb675939222",
+      "failures": [],
+      "actualReusableIds": [],
+      "suggestionKind": null,
+      "fixtureOnly": true,
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f"
+      },
+      "checkedAt": "2000-01-01T00:00:00Z"
+    }
+  ],
+  "seconds": 0.321,
+  "meaning": "已脱敏_a66811099ef2"
+}

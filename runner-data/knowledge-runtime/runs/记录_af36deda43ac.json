@@ -1,0 +1,27 @@
+{
+  "runId": "ref_f08b6c6216af",
+  "preparedAt": "2000-01-01T00:00:00Z",
+  "processedContents": 5,
+  "synthesized": 5,
+  "fullyRead": "已脱敏_00023cb4a599",
+  "updatedKnowledge": [
+    "已脱敏_d3ddb9886db5"
+  ],
+  "knowledgeStatus": "已脱敏_293a041184b2",
+  "sourceHashesVerified": true,
+  "remainingScannedQueue": 0,
+  "newRelationCandidates": 1,
+  "graphWrites": 0,
+  "weekly": "已脱敏_8a85714010d9",
+  "effects": "unknown",
+  "existingIssues": {
+    "open": 8,
+    "needs_source": 2
+  },
+  "verification": "已脱敏_cb4c6c214c3f",
+  "recoveredError": "已脱敏_06b86e0ce24e",
+  "endedAt": "2000-01-01T00:00:00Z",
+  "activeSeconds": 160.0,
+  "taskFinalize": "已脱敏_af5ecebf0635",
+  "tracePending": 0
+}

@@ -1,0 +1,71 @@
+{
+  "runId": "ref_6b19aeeb5a30",
+  "endedAt": "2000-01-01T00:00:00Z",
+  "calendar": {
+    "status": "已脱敏_9cee26198249",
+    "date": "2000-01-01",
+    "timezone": "已脱敏_efbb35d29ceb"
+  },
+  "newKnowledge": [
+    "已脱敏_10c16150b5f7"
+  ],
+  "synthesizedSourceGroups": 3,
+  "indexedOnlySourceGroups": 3,
+  "sourceHashChecks": {
+    "key_7a8d7a4d4503": true,
+    "key_294fc7d9ce6a": true,
+    "key_59eec9dc1cb3": true
+  },
+  "weeklyReviewed": 13,
+  "weeklyTotal": 17,
+  "remainingKnowledgeIds": [
+    "ref_3e8dc1078019",
+    "ref_7ef1ec8dbaee",
+    "ref_d3ddb9886db5",
+    "ref_47d1ee1d1218"
+  ],
+  "pendingRelationCandidates": 3,
+  "pendingContents": 61,
+  "conversation": {
+    "discoveredThreads": 82,
+    "eligibleThreads": 68,
+    "reviewedThreads": 1,
+    "pendingThreads": 67,
+    "inaccessibleThreads": 0,
+    "needsScope": 14,
+    "verifiedTurns": 26,
+    "sourceCandidates": 5,
+    "distinctExcerptGroups": 5,
+    "candidateMaterialProgress": {
+      "pending": 0,
+      "indexed_only": 3,
+      "synthesized": 2,
+      "not_scanned": 0
+    },
+    "knowledgeRecordsFromConversations": 2,
+    "coverage": "已脱敏_d46eddc58728",
+    "discoveryErrors": []
+  },
+  "verification": {
+    "valid": false,
+    "failures": [
+      "已脱敏_a2e84a3bb9f7",
+      "已脱敏_a2e84a3bb9f7",
+      "已脱敏_314725dbd193",
+      "已脱敏_314725dbd193"
+    ],
+    "indexedSources": 609,
+    "knowledgeRecords": 17,
+    "reusable": 4,
+    "pending": 13,
+    "relationWarnings": [],
+    "activeRelations": 4,
+    "reliabilitySchema": 3,
+    "closureSchema": 4,
+    "conversationIntakeSchema": 1,
+    "reuseDisclosureSchema": 1
+  },
+  "nextCursorYu": "ref_76fa804ddd04",
+  "nextPriority": "已脱敏_a55836d552ce",
+  "businessWrites": false
+}

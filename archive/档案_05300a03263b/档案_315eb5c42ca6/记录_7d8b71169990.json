@@ -1,0 +1,74 @@
+{
+  "compatVersion": "已脱敏_4841c7e1c2c5",
+  "identity": {
+    "jobId": "ref_b18fc807e529",
+    "jobCode": "已脱敏_79c8395abf61",
+    "jobName": "已脱敏_3af1164178a1"
+  },
+  "interviewPlan": {
+    "schema_version": 1,
+    "job_id": "ref_b18fc807e529",
+    "version": "已脱敏_1358851dae8f",
+    "confirmed": true,
+    "total_rounds": 2,
+    "required_dimensions": [
+      "已脱敏_af5bb07f9bac",
+      "已脱敏_c1f707838c3a",
+      "已脱敏_c1829b80a945",
+      "已脱敏_18e3f90c9e98",
+      "已脱敏_da0bad9ea206",
+      "已脱敏_84547fb122b0"
+    ],
+    "rounds": [
+      {
+        "number": 1,
+        "roles": [
+          "已脱敏_b2e4d0a74b36"
+        ],
+        "task": "已脱敏_8d0d100e7e8f",
+        "dimensions": [
+          "已脱敏_af5bb07f9bac",
+          "已脱敏_c1f707838c3a",
+          "已脱敏_c1829b80a945",
+          "已脱敏_18e3f90c9e98",
+          "已脱敏_da0bad9ea206"
+        ],
+        "required_evidence": [
+          "已脱敏_5600402bd5db",
+          "已脱敏_28e69e5a5a4d"
+        ],
+        "duration_minutes": 45
+      },
+      {
+        "number": 2,
+        "roles": [
+          "已脱敏_7a3458c2402d"
+        ],
+        "task": "已脱敏_809adfc5d67d",
+        "dimensions": [
+          "已脱敏_84547fb122b0",
+          "已脱敏_af5bb07f9bac",
+          "已脱敏_c1829b80a945",
+          "已脱敏_da0bad9ea206"
+        ],
+        "required_evidence": [
+          "已脱敏_80064c617e2b",
+          "已脱敏_ddecad62b06d"
+        ],
+        "duration_minutes": 30
+      }
+    ],
+    "other_checks": []
+  },
+  "key_7f1797c4bc8a": "已脱敏_8c36f7f0a90b",
+  "confirmation": {
+    "source": "ref_369bf995b2bb",
+    "operator": "已脱敏_0fc26fa5883e",
+    "confirmedAt": "2000-01-01T00:00:00Z",
+    "key_1e73812fb0a7": "已脱敏_8c36f7f0a90b"
+  },
+  "handbookPath": "已脱敏_9604bd50964c",
+  "key_51c336271fb9": "已脱敏_109b90f04b4a",
+  "formalNodeOutput": false,
+  "feishuWriteEligible": false
+}

@@ -1,0 +1,33 @@
+{
+  "scheduler": {
+    "actualStart": "2000-01-01T00:00:00Z",
+    "initialUnclassifiedSeconds": 26.093,
+    "nominal": "已脱敏_28e10ee1ffdf"
+  },
+  "weekly": "已脱敏_79aa618dfd73",
+  "newKnowledge": 0,
+  "pendingCurrent": 0,
+  "graphWrites": 0,
+  "indexedOnly": 1,
+  "scope": "已脱敏_e1d6c4bfcc26",
+  "runId": "ref_c072209ec8ee",
+  "recordedAt": "2000-01-01T00:00:00Z",
+  "scan": {
+    "seconds": 22.79,
+    "changedFiles": 1,
+    "indexedSources": 499,
+    "distinctContents": 425
+  },
+  "readSource": {
+    "key_f4bdc7657598": "已脱敏_770dd9a832dd",
+    "path": "已脱敏_cbdffe17083a"
+  },
+  "effect": "unknown",
+  "knowledgeRevisions": 0,
+  "tracePending": 1,
+  "issues": {
+    "needs_source": 2,
+    "open": 8
+  },
+  "closureLimitation": "已脱敏_f9d239951aa7"
+}

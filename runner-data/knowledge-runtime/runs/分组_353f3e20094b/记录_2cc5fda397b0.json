@@ -1,0 +1,44 @@
+{
+  "boundaryAt": "2000-01-01T00:00:00Z",
+  "recordedAt": "2000-01-01T00:00:00Z",
+  "counts": {
+    "key_8d7b7a2debb4": {
+      "fullyRead": 3,
+      "synthesized": 0,
+      "indexed_only": 3,
+      "bytes": 21293382262605
+    },
+    "key_61ce41861ec4": {
+      "fullyRead": 60,
+      "synthesized": 5,
+      "indexed_only": 55,
+      "bytes": 44443017236939
+    },
+    "key_1be317d7be67": {
+      "fullyRead": 35,
+      "synthesized": 7,
+      "indexed_only": 28,
+      "bytes": 202700798548293
+    },
+    "key_c7b7ec4f3e1d": {
+      "fullyRead": 27,
+      "synthesized": 4,
+      "indexed_only": 23,
+      "bytes": 56382619658346
+    }
+  },
+  "elapsedSeconds": 45505817201388,
+  "activeSegments": [
+    {
+      "start": "2000-01-01T00:00:00Z",
+      "end": "2000-01-01T00:00:00Z",
+      "basis": "已脱敏_36a65a773630"
+    },
+    {
+      "start": "2000-01-01T00:00:00Z",
+      "end": null,
+      "basis": "已脱敏_976de800ef0a"
+    }
+  ],
+  "note": "已脱敏_6d8bdff2dd75"
+}

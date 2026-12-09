@@ -1,0 +1,32 @@
+{
+  "applicationId": "ref_859c4b98e625",
+  "talentId": "ref_54078de728a4",
+  "observedAt": "2000-01-01T00:00:00Z",
+  "source": "ref_07092a580ea2",
+  "educationList": [
+    {
+      "degree": 9,
+      "end_time": "已脱敏_4aa13d71c96c",
+      "field_of_study": "已脱敏_45eb527e13c4",
+      "id": "ref_a2133df86a3b",
+      "school": "已脱敏_2856ff2596c5",
+      "start_time": "已脱敏_9e5b16c0a783",
+      "tag_list": [
+        2,
+        3
+      ]
+    }
+  ],
+  "careerList": [
+    {
+      "career_type": 2,
+      "company": "已脱敏_2c2d677def83",
+      "desc": "已脱敏_b79efa6e0a02",
+      "end_time": "已脱敏_fc79fc340fbf",
+      "id": "ref_40362182ba0d",
+      "start_time": "已脱敏_f3ca48d96483",
+      "title": "已脱敏_bfc7449e7b42"
+    }
+  ],
+  "missing": []
+}

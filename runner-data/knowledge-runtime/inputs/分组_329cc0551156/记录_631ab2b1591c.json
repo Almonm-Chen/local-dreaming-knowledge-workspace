@@ -1,0 +1,42 @@
+{
+  "runId": "ref_329cc0551156",
+  "calendar": "已脱敏_9133c6c6d996",
+  "firstClockAt": "2000-01-01T00:00:00Z",
+  "checkpointAt": "2000-01-01T00:00:00Z",
+  "timingNote": "已脱敏_d743fe360f5d",
+  "weekly": "已脱敏_8e6ff7783b4d",
+  "newKnowledge": 1,
+  "newKnowledgeStatus": "已脱敏_293a041184b2",
+  "sourceGroupsRead": 6,
+  "synthesizedSourceGroups": 2,
+  "indexedOnlySourceGroups": 4,
+  "scanChangedFiles": 11,
+  "pendingContents": 85,
+  "conversation": {
+    "discoveredThreads": 118,
+    "eligibleThreads": 92,
+    "reviewedThreads": 2,
+    "pendingThreads": 90,
+    "inaccessibleThreads": 0,
+    "needsScope": 26,
+    "verifiedTurns": 62,
+    "sourceCandidates": 8,
+    "distinctExcerptGroups": 8,
+    "candidateMaterialProgress": {
+      "pending": 0,
+      "indexed_only": 6,
+      "synthesized": 2,
+      "not_scanned": 0
+    },
+    "knowledgeRecordsFromConversations": 2,
+    "coverage": "已脱敏_d46eddc58728",
+    "discoveryErrors": []
+  },
+  "chatPending": 0,
+  "conversationReview": "已脱敏_3f6ff436498a",
+  "scopeGap": "已脱敏_efdc5e0ad751",
+  "scheduleNote": "已脱敏_8b276a49d72c",
+  "verificationValid": true,
+  "nextPriority": "已脱敏_30d3c263accd",
+  "businessWrites": false
+}

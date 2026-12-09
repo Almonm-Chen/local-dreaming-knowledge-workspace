@@ -1,0 +1,114 @@
+{
+  "release": "20261209T012601Z-173e8b",
+  "previous": "20261209T011413Z-f5c57e",
+  "sources": {
+    "prescreen-method": {
+      "id": "prescreen-method",
+      "path": "templates/独立预筛选-岗位证据与面试交接.md",
+      "label": "独立预筛选：岗位证据、求职预期与面试交接",
+      "kind": "已有工作文档",
+      "topics": [
+        "hr-match",
+        "prescreen",
+        "role-scope"
+      ],
+      "sha256": "b59cf38a5d67ac5920cb3abaf9fb66af0bc0c35874dd600ce6ca87a9eac2aa4c"
+    },
+    "spoken-card": {
+      "id": "spoken-card",
+      "path": "templates/HR初面题卡生成规则-口语递进工作版.md",
+      "label": "HR 初面题卡生成规则补充",
+      "kind": "工作版、待确认",
+      "topics": [
+        "hr-match",
+        "prescreen",
+        "role-scope"
+      ],
+      "sha256": "3178e054b11124f81fea890446c89c55d94cce749b34d62b9d86437105c5bfb3"
+    },
+    "single-event": {
+      "id": "single-event",
+      "path": "knowledge/02_工作方法/interview-single-event_访谈收口：从技术说明回到一次本人动作和结果依据.md",
+      "label": "访谈收口：一次本人动作和结果依据",
+      "kind": "待核实的既有方法笔记",
+      "topics": [
+        "hr-match"
+      ],
+      "sha256": "b21e2068b2c82e23476c33d0f571781ad5fc3cece0e4dd49e0ec8694ea8c8484"
+    },
+    "handoff-method": {
+      "id": "handoff-method",
+      "path": "knowledge/02_工作方法/handoff-known-unknown_后轮交接：已知事实、关键未知和核验动作分别记录.md",
+      "label": "后轮交接：已知事实、关键未知和核验动作分别记录",
+      "kind": "待核实的既有方法笔记",
+      "topics": [
+        "hr-match"
+      ],
+      "sha256": "784ccf69924ab3b97d64b61ae0e49734f3f28afbbc10f1f6dfb91d63fd360de9"
+    }
+  },
+  "topics": [
+    "预筛与初面分工",
+    "HR匹配判断",
+    "岗位口径管理"
+  ],
+  "items": {
+    "prescreen": {
+      "id": "prescreen",
+      "entries": [
+        {
+          "title": "预筛给出排序，不替初面举证",
+          "summary": "先按当次岗位口径区分硬条件、优先项和核心职责，再说材料能支持到哪一步。给出是否值得占约面名额的建议；证据未体现不等于明确不符。仅把会改变约面取舍的事实留给电话，代表经历里的本人贡献与实际结果留给初面。",
+          "scope": "独立资料型预筛。不是 Runner 电话面规则，不增加评分、门槛或自动推进。",
+          "source_ids": [
+            "prescreen-method",
+            "spoken-card"
+          ]
+        }
+      ]
+    },
+    "hr-match": {
+      "id": "hr-match",
+      "entries": [
+        {
+          "title": "从一次代表经历取证，再判断双向匹配",
+          "summary": "用一次真实产出锁定讨论对象，按「本人负责哪段、交付给谁、怎么知道结果」逐步问。团队成绩不代替个人贡献，试用与正式上线分开。谈岗位期待时，把真实职责与候选人说过的取舍对照，只记录具体一致、冲突和未知；短任期、裁撤和空档本身不等于不稳定。",
+          "scope": "HR 初面匹配判断和提问训练；技术深度及独立胜任仍由业务面判断。口语题卡未升为正式规则。",
+          "source_ids": [
+            "spoken-card",
+            "single-event",
+            "prescreen-method"
+          ]
+        },
+        {
+          "title": "交接只留能改变判断的未知项",
+          "summary": "把已知的项目阶段、本人承担和结果依据写在前面；剩下能改变判断的一项，说明谁负责核实、看到什么才算形成新证据。后轮要区分补听、核一致性和新增深挖，不因题目相似就认定无效重复。",
+          "scope": "作为初面后向业务面交接的参考，不增加面评字段，不把情境题当成实际业绩。",
+          "source_ids": [
+            "handoff-method"
+          ]
+        }
+      ]
+    },
+    "role-scope": {
+      "id": "role-scope",
+      "entries": [
+        {
+          "title": "按岗位版本和使用场景区分口径",
+          "summary": "先标明具体岗位、版本和用途。内部筛选依据已确认的内部口径，公开展示用对外披露口径；两者服务不同场景时不强求一致。同一用途出现不一致时并列记录，不根据文件名、最新时间或派生摘要自行升级硬门槛。",
+          "scope": "岗位口径管理建议。源文只支持按适用手册、JD、已确认画像取证；内外分流是本轮整理办法，不等于已认定任一岗位的实际规则。",
+          "source_ids": [
+            "prescreen-method",
+            "spoken-card"
+          ]
+        }
+      ]
+    }
+  },
+  "changes": {
+    "handoff-method": "added"
+  },
+  "regenerated": [
+    "hr-match"
+  ]
+}

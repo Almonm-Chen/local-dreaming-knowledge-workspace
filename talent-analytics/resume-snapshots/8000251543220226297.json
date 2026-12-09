@@ -1,0 +1,86 @@
+{
+  "applicationId": "ref_e4c6f84988f9",
+  "talentId": "ref_eb27f45428ea",
+  "observedAt": "2000-01-01T00:00:00Z",
+  "source": "ref_07092a580ea2",
+  "educationList": [
+    {
+      "degree": 6,
+      "end_time": "已脱敏_caa801cfd48e",
+      "field_of_study": "已脱敏_a0aa03f2348f",
+      "id": "ref_ac970952673b",
+      "school": "已脱敏_b684412ab056",
+      "start_time": "已脱敏_9af355d86808",
+      "tag_list": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "careerList": [
+    {
+      "career_type": 2,
+      "company": "已脱敏_d9aa19ad4b77",
+      "customized_data_list": [
+        {
+          "id": "ref_b8093fa8cacc",
+          "name": {
+            "en_us": "",
+            "zh_cn": "已脱敏_a5c7d457a304"
+          },
+          "object_id": "ref_11b27334407a",
+          "object_type": 1,
+          "value": {
+            "content": "已脱敏_751ee3d8d1df"
+          }
+        },
+        {
+          "id": "ref_8d4d066274c3",
+          "name": {
+            "en_us": "",
+            "zh_cn": "已脱敏_6f518526f609"
+          },
+          "object_id": "ref_9b1008b8b518",
+          "object_type": 1,
+          "value": {
+            "content": "已脱敏_b14ecacebdbb"
+          }
+        },
+        {
+          "id": "ref_654bb1e08550",
+          "name": {
+            "en_us": "",
+            "zh_cn": "已脱敏_e32bfd48f7e3"
+          },
+          "object_id": "ref_45c07fa935e3",
+          "object_type": 1,
+          "value": {
+            "content": "已脱敏_a94d2efaba45"
+          }
+        }
+      ],
+      "end_time": "已脱敏_be41d7a2f9d8",
+      "id": "ref_2afd37036f62",
+      "start_time": "已脱敏_5564867b62a9",
+      "title": "已脱敏_0a6dae76b428"
+    },
+    {
+      "career_type": 2,
+      "company": "已脱敏_7b58a5daba8d",
+      "end_time": "已脱敏_5cff946c269b",
+      "id": "ref_5d1433a5810b",
+      "start_time": "已脱敏_1da6f5a904c2",
+      "title": "已脱敏_d9a5c6740723"
+    },
+    {
+      "career_type": 2,
+      "company": "已脱敏_a60ec5a92153",
+      "end_time": "已脱敏_093341f02168",
+      "id": "ref_2058177d03f0",
+      "start_time": "已脱敏_b83458dc2737",
+      "title": "已脱敏_777f9770bd4b"
+    }
+  ],
+  "missing": []
+}

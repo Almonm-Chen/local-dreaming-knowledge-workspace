@@ -1,0 +1,446 @@
+[
+  {
+    "knowledgeId": "ref_3e8dc1078019",
+    "path": "已脱敏_b4b303fe1947",
+    "expected": "已脱敏_cdcff707ec2e",
+    "key_f4bdc7657598": "已脱敏_3f40d8862a7b",
+    "changed": true,
+    "chars": 763,
+    "fullyReadThisRun": true
+  },
+  {
+    "knowledgeId": "ref_3e8dc1078019",
+    "path": "已脱敏_bce698c5b5e2",
+    "expected": "已脱敏_793ec64aa654",
+    "key_f4bdc7657598": "已脱敏_0b96bdf12aa1",
+    "changed": true,
+    "chars": 237077303344012,
+    "fullyReadThisRun": true
+  },
+  {
+    "knowledgeId": "ref_3e8dc1078019",
+    "path": "已脱敏_d999fe4afc8e",
+    "expected": "已脱敏_dd6c3f92edf3",
+    "key_f4bdc7657598": "已脱敏_dd6c3f92edf3",
+    "changed": false,
+    "chars": 158071991511378,
+    "fullyReadThisRun": true
+  },
+  {
+    "knowledgeId": "ref_3e8dc1078019",
+    "path": "已脱敏_0314b8be244c",
+    "expected": "已脱敏_dedf8d5d3c85",
+    "key_f4bdc7657598": "已脱敏_dedf8d5d3c85",
+    "changed": false,
+    "chars": 22250844181303,
+    "fullyReadThisRun": true
+  },
+  {
+    "knowledgeId": "ref_3e8dc1078019",
+    "path": "已脱敏_d5b7c65f7dbd",
+    "expected": "已脱敏_ca1ee1254609",
+    "key_f4bdc7657598": "已脱敏_ca1ee1254609",
+    "changed": false,
+    "chars": 24110517950910,
+    "fullyReadThisRun": true
+  },
+  {
+    "knowledgeId": "ref_3e8dc1078019",
+    "path": "已脱敏_0958f767221e",
+    "expected": "已脱敏_1ad3aff15424",
+    "key_f4bdc7657598": "已脱敏_1ad3aff15424",
+    "changed": false,
+    "chars": 263578605630807,
+    "fullyReadThisRun": false
+  },
+  {
+    "knowledgeId": "ref_3e8dc1078019",
+    "path": "已脱敏_efeab9a00352",
+    "expected": "已脱敏_5159f876e4cd",
+    "key_f4bdc7657598": "已脱敏_5159f876e4cd",
+    "changed": false,
+    "chars": 806,
+    "fullyReadThisRun": false
+  },
+  {
+    "knowledgeId": "ref_3e8dc1078019",
+    "path": "已脱敏_d652169dd5c1",
+    "expected": "已脱敏_91e8ac84ca22",
+    "key_f4bdc7657598": "已脱敏_91e8ac84ca22",
+    "changed": false,
+    "chars": 181132430747774,
+    "fullyReadThisRun": false
+  },
+  {
+    "knowledgeId": "ref_3e8dc1078019",
+    "path": "已脱敏_3f2ca6d1266a",
+    "expected": "已脱敏_f31bc8501a97",
+    "key_f4bdc7657598": "已脱敏_f31bc8501a97",
+    "changed": false,
+    "chars": 706,
+    "fullyReadThisRun": false
+  },
+  {
+    "knowledgeId": "ref_3e8dc1078019",
+    "path": "已脱敏_5423cba1dc46",
+    "expected": "已脱敏_2091d8f74a0b",
+    "key_f4bdc7657598": "已脱敏_2091d8f74a0b",
+    "changed": false,
+    "chars": 504,
+    "fullyReadThisRun": false
+  },
+  {
+    "knowledgeId": "ref_3e8dc1078019",
+    "path": "已脱敏_63249414b309",
+    "expected": "已脱敏_e0249b725e91",
+    "key_f4bdc7657598": "已脱敏_e0249b725e91",
+    "changed": false,
+    "chars": 98184694059101,
+    "fullyReadThisRun": false
+  },
+  {
+    "knowledgeId": "ref_3e8dc1078019",
+    "path": "已脱敏_6d9c65887ee9",
+    "expected": "已脱敏_2bec3e5c65c0",
+    "key_f4bdc7657598": "已脱敏_2bec3e5c65c0",
+    "changed": false,
+    "chars": 699,
+    "fullyReadThisRun": false
+  },
+  {
+    "knowledgeId": "ref_3e8dc1078019",
+    "path": "已脱敏_4a4e4fa97887",
+    "expected": "已脱敏_503b91e5bd6d",
+    "key_f4bdc7657598": "已脱敏_503b91e5bd6d",
+    "changed": false,
+    "chars": 577,
+    "fullyReadThisRun": false
+  },
+  {
+    "knowledgeId": "ref_3e8dc1078019",
+    "path": "已脱敏_4ded0afc6c90",
+    "expected": "已脱敏_798bfc41953d",
+    "key_f4bdc7657598": "已脱敏_798bfc41953d",
+    "changed": false,
+    "chars": 210514543919516,
+    "fullyReadThisRun": false
+  },
+  {
+    "knowledgeId": "ref_3e8dc1078019",
+    "path": "已脱敏_ab0604ce1e42",
+    "expected": "已脱敏_2b30b894f525",
+    "key_f4bdc7657598": "已脱敏_2b30b894f525",
+    "changed": false,
+    "chars": 665,
+    "fullyReadThisRun": false
+  },
+  {
+    "knowledgeId": "ref_3e8dc1078019",
+    "path": "已脱敏_386a1d0244ac",
+    "expected": "已脱敏_17c30fe08fa2",
+    "key_f4bdc7657598": "已脱敏_17c30fe08fa2",
+    "changed": false,
+    "chars": 576,
+    "fullyReadThisRun": false
+  },
+  {
+    "knowledgeId": "ref_3e8dc1078019",
+    "path": "已脱敏_606b65deda4f",
+    "expected": "已脱敏_bf50928b16d9",
+    "key_f4bdc7657598": "已脱敏_bf50928b16d9",
+    "changed": false,
+    "chars": 240078370318778,
+    "fullyReadThisRun": false
+  },
+  {
+    "knowledgeId": "ref_3e8dc1078019",
+    "path": "已脱敏_92f7c5292caf",
+    "expected": "已脱敏_829ff0b2e0e3",
+    "key_f4bdc7657598": "已脱敏_829ff0b2e0e3",
+    "changed": false,
+    "chars": 718,
+    "fullyReadThisRun": false
+  },
+  {
+    "knowledgeId": "ref_3e8dc1078019",
+    "path": "已脱敏_f27ad147556c",
+    "expected": "已脱敏_5622a4e5f345",
+    "key_f4bdc7657598": "已脱敏_5622a4e5f345",
+    "changed": false,
+    "chars": 146361276938981,
+    "fullyReadThisRun": false
+  },
+  {
+    "knowledgeId": "ref_3e8dc1078019",
+    "path": "已脱敏_1e0a9f7aca2f",
+    "expected": "已脱敏_d287628f2b7a",
+    "key_f4bdc7657598": "已脱敏_d287628f2b7a",
+    "changed": false,
+    "chars": 272648858295395,
+    "fullyReadThisRun": false
+  },
+  {
+    "knowledgeId": "ref_3e8dc1078019",
+    "path": "已脱敏_d5f5d733ec5b",
+    "expected": "已脱敏_9618e984cb05",
+    "key_f4bdc7657598": "已脱敏_9618e984cb05",
+    "changed": false,
+    "chars": 78250248186892,
+    "fullyReadThisRun": false
+  },
+  {
+    "knowledgeId": "ref_3e8dc1078019",
+    "path": "已脱敏_590b85b71e7b",
+    "expected": "已脱敏_e8e44d57763c",
+    "key_f4bdc7657598": "已脱敏_e8e44d57763c",
+    "changed": false,
+    "chars": 82435456883669,
+    "fullyReadThisRun": false
+  },
+  {
+    "knowledgeId": "ref_3e8dc1078019",
+    "path": "已脱敏_4fde5977b849",
+    "expected": "已脱敏_7bfb0ec3c8d4",
+    "key_f4bdc7657598": "已脱敏_7bfb0ec3c8d4",
+    "changed": false,
+    "chars": 126530202426059,
+    "fullyReadThisRun": false
+  },
+  {
+    "knowledgeId": "ref_7ef1ec8dbaee",
+    "path": "已脱敏_d999fe4afc8e",
+    "expected": "已脱敏_dd6c3f92edf3",
+    "key_f4bdc7657598": "已脱敏_dd6c3f92edf3",
+    "changed": false,
+    "chars": 158071991511378,
+    "fullyReadThisRun": true
+  },
+  {
+    "knowledgeId": "ref_7ef1ec8dbaee",
+    "path": "已脱敏_5fd95a3c5c45",
+    "expected": "已脱敏_79781d5e271d",
+    "key_f4bdc7657598": "已脱敏_79781d5e271d",
+    "changed": false,
+    "chars": 276209129595571,
+    "fullyReadThisRun": true
+  },
+  {
+    "knowledgeId": "ref_7ef1ec8dbaee",
+    "path": "已脱敏_0314b8be244c",
+    "expected": "已脱敏_dedf8d5d3c85",
+    "key_f4bdc7657598": "已脱敏_dedf8d5d3c85",
+    "changed": false,
+    "chars": 22250844181303,
+    "fullyReadThisRun": true
+  },
+  {
+    "knowledgeId": "ref_7ef1ec8dbaee",
+    "path": "已脱敏_d5b7c65f7dbd",
+    "expected": "已脱敏_ca1ee1254609",
+    "key_f4bdc7657598": "已脱敏_ca1ee1254609",
+    "changed": false,
+    "chars": 24110517950910,
+    "fullyReadThisRun": true
+  },
+  {
+    "knowledgeId": "ref_7ef1ec8dbaee",
+    "path": "已脱敏_ecdf9898fea2",
+    "expected": "已脱敏_3ab91cc77252",
+    "key_f4bdc7657598": "已脱敏_3ab91cc77252",
+    "changed": false,
+    "chars": 193487425279002,
+    "fullyReadThisRun": true
+  },
+  {
+    "knowledgeId": "ref_7ef1ec8dbaee",
+    "path": "已脱敏_c3a56c6d6262",
+    "expected": "已脱敏_467fb2638eb9",
+    "key_f4bdc7657598": "已脱敏_467fb2638eb9",
+    "changed": false,
+    "chars": 163168739181725,
+    "fullyReadThisRun": true
+  },
+  {
+    "knowledgeId": "ref_7ef1ec8dbaee",
+    "path": "已脱敏_3b1340522cba",
+    "expected": "已脱敏_f458228f081f",
+    "key_f4bdc7657598": "已脱敏_f458228f081f",
+    "changed": false,
+    "chars": 623,
+    "fullyReadThisRun": true
+  },
+  {
+    "knowledgeId": "ref_7ef1ec8dbaee",
+    "path": "已脱敏_ea592450cc22",
+    "expected": "已脱敏_00294244d177",
+    "key_f4bdc7657598": "已脱敏_00294244d177",
+    "changed": false,
+    "chars": 78747114398989,
+    "fullyReadThisRun": true
+  },
+  {
+    "knowledgeId": "ref_d3ddb9886db5",
+    "path": "已脱敏_5fd95a3c5c45",
+    "expected": "已脱敏_79781d5e271d",
+    "key_f4bdc7657598": "已脱敏_79781d5e271d",
+    "changed": false,
+    "chars": 276209129595571,
+    "fullyReadThisRun": true
+  },
+  {
+    "knowledgeId": "ref_d3ddb9886db5",
+    "path": "已脱敏_d5b7c65f7dbd",
+    "expected": "已脱敏_ca1ee1254609",
+    "key_f4bdc7657598": "已脱敏_ca1ee1254609",
+    "changed": false,
+    "chars": 24110517950910,
+    "fullyReadThisRun": true
+  },
+  {
+    "knowledgeId": "ref_d3ddb9886db5",
+    "path": "已脱敏_0314b8be244c",
+    "expected": "已脱敏_dedf8d5d3c85",
+    "key_f4bdc7657598": "已脱敏_dedf8d5d3c85",
+    "changed": false,
+    "chars": 22250844181303,
+    "fullyReadThisRun": true
+  },
+  {
+    "knowledgeId": "ref_d3ddb9886db5",
+    "path": "已脱敏_57541ed7dfe8",
+    "expected": "已脱敏_305df2a8ae61",
+    "key_f4bdc7657598": "已脱敏_305df2a8ae61",
+    "changed": false,
+    "chars": 148967790790777,
+    "fullyReadThisRun": false
+  },
+  {
+    "knowledgeId": "ref_d3ddb9886db5",
+    "path": "已脱敏_d00a287a56f7",
+    "expected": "已脱敏_2dbb528ec0c3",
+    "key_f4bdc7657598": "已脱敏_2dbb528ec0c3",
+    "changed": false,
+    "chars": 32933138347857,
+    "fullyReadThisRun": false
+  },
+  {
+    "knowledgeId": "ref_d3ddb9886db5",
+    "path": "已脱敏_6b1b1aa9d957",
+    "expected": "已脱敏_13e267df7427",
+    "key_f4bdc7657598": "已脱敏_13e267df7427",
+    "changed": false,
+    "chars": 81644039848395,
+    "fullyReadThisRun": false
+  },
+  {
+    "knowledgeId": "ref_d3ddb9886db5",
+    "path": "已脱敏_f3ac5dcfa705",
+    "expected": "已脱敏_165ac5fd5753",
+    "key_f4bdc7657598": "已脱敏_165ac5fd5753",
+    "changed": false,
+    "chars": 195135147092227,
+    "fullyReadThisRun": false
+  },
+  {
+    "knowledgeId": "ref_d3ddb9886db5",
+    "path": "已脱敏_587b94ef1410",
+    "expected": "已脱敏_21d12f18425b",
+    "key_f4bdc7657598": "已脱敏_21d12f18425b",
+    "changed": false,
+    "chars": 683,
+    "fullyReadThisRun": false
+  },
+  {
+    "knowledgeId": "ref_d3ddb9886db5",
+    "path": "已脱敏_0eb0050becbe",
+    "expected": "已脱敏_e2546db488ba",
+    "key_f4bdc7657598": "已脱敏_e2546db488ba",
+    "changed": false,
+    "chars": 280461165727507,
+    "fullyReadThisRun": false
+  },
+  {
+    "knowledgeId": "ref_d3ddb9886db5",
+    "path": "已脱敏_c429559ceef3",
+    "expected": "已脱敏_05283041ecf4",
+    "key_f4bdc7657598": "已脱敏_05283041ecf4",
+    "changed": false,
+    "chars": 110558039455770,
+    "fullyReadThisRun": false
+  },
+  {
+    "knowledgeId": "ref_f54dc9c5fbf6",
+    "path": "已脱敏_84ce87359df1",
+    "expected": "已脱敏_e2a161848919",
+    "key_f4bdc7657598": "已脱敏_e2a161848919",
+    "changed": false,
+    "chars": 601,
+    "fullyReadThisRun": true
+  },
+  {
+    "knowledgeId": "ref_f54dc9c5fbf6",
+    "path": "已脱敏_ff0eddc8ad47",
+    "expected": "已脱敏_aed2ee17809f",
+    "key_f4bdc7657598": "已脱敏_aed2ee17809f",
+    "changed": false,
+    "chars": 306,
+    "fullyReadThisRun": true
+  },
+  {
+    "knowledgeId": "ref_f54dc9c5fbf6",
+    "path": "已脱敏_04fed7408fa4",
+    "expected": "已脱敏_2ee0f45e01b8",
+    "key_f4bdc7657598": "已脱敏_2ee0f45e01b8",
+    "changed": false,
+    "chars": 298,
+    "fullyReadThisRun": true
+  },
+  {
+    "knowledgeId": "ref_f54dc9c5fbf6",
+    "path": "已脱敏_159b68f92f36",
+    "expected": "已脱敏_888aea4cf173",
+    "key_f4bdc7657598": "已脱敏_888aea4cf173",
+    "changed": false,
+    "chars": 334,
+    "fullyReadThisRun": true
+  },
+  {
+    "knowledgeId": "ref_f54dc9c5fbf6",
+    "path": "已脱敏_7969bdded034",
+    "expected": "已脱敏_7121b6d3b992",
+    "key_f4bdc7657598": "已脱敏_7121b6d3b992",
+    "changed": false,
+    "chars": 331,
+    "fullyReadThisRun": true
+  },
+  {
+    "path": "已脱敏_1070bb367e09",
+    "key_f4bdc7657598": "已脱敏_dfea591c9c60",
+    "knowledgeId": "ref_b830ab3099b3",
+    "fullyReadThisRun": true
+  },
+  {
+    "path": "已脱敏_c1f89f9c5cf2",
+    "key_f4bdc7657598": "已脱敏_7994d9d0c40f",
+    "knowledgeId": "ref_b830ab3099b3",
+    "fullyReadThisRun": true
+  },
+  {
+    "path": "已脱敏_c2ebc3b4895b",
+    "key_f4bdc7657598": "已脱敏_480f07b5b1dd",
+    "knowledgeId": "ref_d3ddb9886db5",
+    "fullyReadThisRun": true
+  },
+  {
+    "path": "已脱敏_065f6b33ff07",
+    "key_f4bdc7657598": "已脱敏_4ed89dc401f7",
+    "knowledgeId": "ref_d3ddb9886db5",
+    "fullyReadThisRun": true
+  },
+  {
+    "path": "已脱敏_9b20669237b5",
+    "key_f4bdc7657598": "已脱敏_1e9b6882ed2c",
+    "knowledgeId": "ref_d3ddb9886db5",
+    "fullyReadThisRun": true
+  }
+]

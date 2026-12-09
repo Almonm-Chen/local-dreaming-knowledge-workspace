@@ -1,0 +1,272 @@
+{
+  "status": "已脱敏_af5ecebf0635",
+  "runAt": "2000-01-01T00:00:00Z",
+  "executedIds": [
+    "ref_0a34469a3918",
+    "ref_8cfb330f7215",
+    "ref_1b2a3cc50aad",
+    "ref_0fd853eed3ad",
+    "ref_6b4372b74fac",
+    "ref_41a21da808e8",
+    "ref_93c4803db400",
+    "ref_f9a6868499a1",
+    "ref_b77574dfffdb",
+    "ref_fc41e1c07471"
+  ],
+  "remainingIds": [],
+  "counts": {
+    "passed": 12,
+    "failed": 0,
+    "pending": 0
+  },
+  "results": [
+    {
+      "id": "ref_0a34469a3918",
+      "category": "已脱敏_993c64fbedc1",
+      "signature": "已脱敏_62a75933a71a",
+      "status": "已脱敏_1cb675939222",
+      "programStatus": "已脱敏_1cb675939222",
+      "failures": [],
+      "actualReusableIds": [
+        "ref_d0611bb27bc9",
+        "ref_b30637786135"
+      ],
+      "suggestionKind": null,
+      "fixtureOnly": true,
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f",
+        "compatibilityReview": "已脱敏_84b90ddc8207"
+      },
+      "checkedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "ref_8cfb330f7215",
+      "category": "已脱敏_993c64fbedc1",
+      "signature": "已脱敏_c861c4cd5839",
+      "status": "已脱敏_1cb675939222",
+      "programStatus": "已脱敏_1cb675939222",
+      "failures": [],
+      "actualReusableIds": [
+        "ref_d0611bb27bc9",
+        "ref_b30637786135"
+      ],
+      "suggestionKind": null,
+      "fixtureOnly": true,
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f",
+        "compatibilityReview": "已脱敏_84b90ddc8207"
+      },
+      "checkedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "ref_1b2a3cc50aad",
+      "category": "已脱敏_1622f52628f2",
+      "signature": "已脱敏_8e3d06b4c9dd",
+      "status": "已脱敏_1cb675939222",
+      "programStatus": "已脱敏_1cb675939222",
+      "failures": [],
+      "actualReusableIds": [],
+      "suggestionKind": null,
+      "fixtureOnly": true,
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f",
+        "compatibilityReview": "已脱敏_84b90ddc8207"
+      },
+      "checkedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "ref_0fd853eed3ad",
+      "category": "已脱敏_1622f52628f2",
+      "signature": "已脱敏_1395e844854f",
+      "status": "已脱敏_1cb675939222",
+      "programStatus": "已脱敏_1cb675939222",
+      "failures": [],
+      "actualReusableIds": [],
+      "suggestionKind": null,
+      "fixtureOnly": true,
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f",
+        "compatibilityReview": "已脱敏_84b90ddc8207"
+      },
+      "checkedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "ref_6b4372b74fac",
+      "category": "已脱敏_dc591e4c5c21",
+      "signature": "已脱敏_10e89c49fb7e",
+      "status": "已脱敏_1cb675939222",
+      "programStatus": "已脱敏_1cb675939222",
+      "failures": [],
+      "actualReusableIds": [
+        "ref_b30637786135"
+      ],
+      "suggestionKind": null,
+      "fixtureOnly": true,
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f",
+        "compatibilityReview": "已脱敏_84b90ddc8207"
+      },
+      "checkedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "ref_41a21da808e8",
+      "category": "已脱敏_dc591e4c5c21",
+      "signature": "已脱敏_f5559371c6c2",
+      "status": "已脱敏_1cb675939222",
+      "programStatus": "已脱敏_1cb675939222",
+      "failures": [],
+      "actualReusableIds": [
+        "ref_b30637786135"
+      ],
+      "suggestionKind": null,
+      "fixtureOnly": true,
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f",
+        "compatibilityReview": "已脱敏_84b90ddc8207"
+      },
+      "checkedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "ref_93c4803db400",
+      "category": "已脱敏_44a8b3f5642d",
+      "signature": "已脱敏_d1a4f1ab5698",
+      "status": "已脱敏_1cb675939222",
+      "programStatus": "已脱敏_1cb675939222",
+      "failures": [],
+      "actualReusableIds": [
+        "ref_b30637786135"
+      ],
+      "suggestionKind": "已脱敏_9b1b45f157fa",
+      "fixtureOnly": true,
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f",
+        "compatibilityReview": "已脱敏_84b90ddc8207"
+      },
+      "checkedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "ref_f9a6868499a1",
+      "category": "已脱敏_44a8b3f5642d",
+      "signature": "已脱敏_45a8db295c56",
+      "status": "已脱敏_1cb675939222",
+      "programStatus": "已脱敏_1cb675939222",
+      "failures": [],
+      "actualReusableIds": [
+        "ref_b30637786135"
+      ],
+      "suggestionKind": null,
+      "fixtureOnly": true,
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f",
+        "compatibilityReview": "已脱敏_84b90ddc8207"
+      },
+      "checkedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "ref_b77574dfffdb",
+      "category": "已脱敏_e404de2bcff9",
+      "signature": "已脱敏_5de4662510c4",
+      "status": "已脱敏_1cb675939222",
+      "programStatus": "已脱敏_1cb675939222",
+      "failures": [],
+      "actualReusableIds": [
+        "ref_d0611bb27bc9",
+        "ref_b30637786135"
+      ],
+      "suggestionKind": null,
+      "fixtureOnly": true,
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f",
+        "queryRevision": "ref_2612cbe2b36e",
+        "compatibilityReview": "已脱敏_84b90ddc8207"
+      },
+      "checkedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "ref_fc41e1c07471",
+      "category": "已脱敏_e404de2bcff9",
+      "signature": "已脱敏_0b272755fb18",
+      "status": "已脱敏_1cb675939222",
+      "programStatus": "已脱敏_1cb675939222",
+      "failures": [],
+      "actualReusableIds": [],
+      "suggestionKind": null,
+      "fixtureOnly": true,
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f",
+        "compatibilityReview": "已脱敏_84b90ddc8207"
+      },
+      "checkedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "ref_dea0d4d42047",
+      "category": "已脱敏_38ab6ca21887",
+      "signature": "已脱敏_b9e9e89d5f19",
+      "status": "已脱敏_1cb675939222",
+      "programStatus": "已脱敏_1cb675939222",
+      "failures": [],
+      "actualReusableIds": [],
+      "suggestionKind": null,
+      "fixtureOnly": true,
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f",
+        "compatibilityReview": "已脱敏_84b90ddc8207"
+      },
+      "checkedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "ref_496521e3f460",
+      "category": "已脱敏_38ab6ca21887",
+      "signature": "已脱敏_301540e9769a",
+      "status": "已脱敏_1cb675939222",
+      "programStatus": "已脱敏_1cb675939222",
+      "failures": [],
+      "actualReusableIds": [],
+      "suggestionKind": null,
+      "fixtureOnly": true,
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f",
+        "compatibilityReview": "已脱敏_84b90ddc8207"
+      },
+      "checkedAt": "2000-01-01T00:00:00Z"
+    }
+  ],
+  "seconds": 1.578,
+  "meaning": "已脱敏_a66811099ef2"
+}

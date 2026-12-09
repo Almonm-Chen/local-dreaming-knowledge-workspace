@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "completedAt": "2000-01-01T00:00:00Z",
+  "effectiveSeconds": 230685638404367,
+  "frozenCompleted": 372,
+  "additionalCompleted": 4,
+  "totalCompleted": 376,
+  "currentQueue": 0,
+  "key_734d0e02c7f7": true,
+  "backupManifest": "已脱敏_80e37eefa13a",
+  "checkpointSnapshotNote": "已脱敏_ec0d56c2db6b"
+}

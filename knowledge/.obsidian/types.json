@@ -1,0 +1,13 @@
+{
+  "types": {
+    "id": "text",
+    "title": "text",
+    "status": "text",
+    "category": "text",
+    "topics": "multitext",
+    "updated": "date",
+    "authority": "text",
+    "feishu_status": "text",
+    "source_hashes": "multitext"
+  }
+}

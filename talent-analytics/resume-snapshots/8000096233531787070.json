@@ -1,0 +1,50 @@
+{
+  "applicationId": "ref_57861d7a473e",
+  "talentId": "ref_3cba91a52a08",
+  "observedAt": "2000-01-01T00:00:00Z",
+  "source": "ref_07092a580ea2",
+  "educationList": [
+    {
+      "degree": 6,
+      "end_time": "已脱敏_461e526a0f52",
+      "field_of_study": "已脱敏_9c61b3025c99",
+      "id": "ref_07daa528971c",
+      "school": "已脱敏_b18dd16613ce",
+      "start_time": "已脱敏_507005abc433",
+      "tag_list": [
+        2,
+        3
+      ]
+    }
+  ],
+  "careerList": [
+    {
+      "career_type": 2,
+      "company": "已脱敏_2bc379b272d7",
+      "desc": "已脱敏_11906883aee7",
+      "end_time": "已脱敏_57e6e93f9f15",
+      "id": "ref_3995c2651d7a",
+      "start_time": "已脱敏_9bd820195eeb",
+      "title": "已脱敏_1e7b80ca4ddc"
+    },
+    {
+      "career_type": 1,
+      "company": "已脱敏_c69ec6f35c7a",
+      "desc": "已脱敏_f35bdcec3eac",
+      "end_time": "已脱敏_474572bec21b",
+      "id": "ref_f2498329ab7f",
+      "start_time": "已脱敏_7c76770deb3f",
+      "title": "已脱敏_fb29d9f21020"
+    },
+    {
+      "career_type": 1,
+      "company": "已脱敏_112dea41b4b2",
+      "desc": "已脱敏_fb719a2d1016",
+      "end_time": "已脱敏_4259e7fff08a",
+      "id": "ref_04a1a5b69a2b",
+      "start_time": "已脱敏_9bee4cf4bb7d",
+      "title": "已脱敏_fb29d9f21020"
+    }
+  ],
+  "missing": []
+}

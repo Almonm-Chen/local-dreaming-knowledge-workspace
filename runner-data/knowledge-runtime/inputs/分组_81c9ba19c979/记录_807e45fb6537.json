@@ -1,0 +1,29 @@
+{
+  "reviewedKnowledgeIds": [
+    "ref_d0611bb27bc9",
+    "ref_b30637786135",
+    "ref_19cbbdbbd8e4",
+    "ref_1b4e59c797c5",
+    "ref_ba744b61d8f0",
+    "ref_3e8dc1078019",
+    "ref_1e51d6f5b592",
+    "ref_7ef1ec8dbaee",
+    "ref_d3ddb9886db5",
+    "ref_2229f06a3133",
+    "ref_b830ab3099b3",
+    "ref_87759ba0bcb3",
+    "ref_47d1ee1d1218",
+    "ref_ec4d874aca3c",
+    "ref_3f6395d214f0",
+    "ref_2e26b5bd55ea",
+    "ref_10c16150b5f7",
+    "ref_f54dc9c5fbf6",
+    "ref_18ec243b0102",
+    "ref_e31432ee1690"
+  ],
+  "scope": "已脱敏_a214fb3934a3",
+  "relations": "已脱敏_a42bebbc1eb0",
+  "newFeedbackGap": "已脱敏_2e3c10e0cd79",
+  "observation": "已脱敏_8df5c5dca7df",
+  "regression": "已脱敏_8d0f8140a37f"
+}

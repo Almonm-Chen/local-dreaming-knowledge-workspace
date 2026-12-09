@@ -1,0 +1,92 @@
+{
+  "applicationId": "ref_21b728dbf084",
+  "talentId": "ref_90699b44d1f9",
+  "standardResume": {
+    "id": "ref_90699b44d1f9",
+    "basicInfo": {
+      "age": 25,
+      "current_city": {
+        "city_code": "已脱敏_e7e13b993556",
+        "en_name": "已脱敏_85d6281e3fc4",
+        "zh_name": "已脱敏_4b7c699aa21c"
+      },
+      "email": "已脱敏_132de9b669f5",
+      "experience_years": 2,
+      "mobile": "已脱敏_6581def38997",
+      "mobile_code": "已脱敏_42d4ecdd25a0",
+      "mobile_country_code": "已脱敏_26c1cc25d52b",
+      "modify_time": "已脱敏_ec0d045c00ad",
+      "name": "人员5247b0b"
+    },
+    "educationList": [
+      {
+        "degree": 6,
+        "end_time": "已脱敏_4aa13d71c96c",
+        "field_of_study": "已脱敏_51deb4f1a5b7",
+        "id": "ref_b68aa670dc9f",
+        "school": "已脱敏_2c37052bab77",
+        "start_time": "已脱敏_9e5b16c0a783",
+        "tag_list": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "careerList": [
+      {
+        "career_type": 2,
+        "company": "已脱敏_12e82dcf5c51",
+        "desc": "已脱敏_993f5ef6f60a",
+        "end_time": "已脱敏_2ae92ecb3d73",
+        "id": "ref_22ce0472615a",
+        "start_time": "已脱敏_0aa983b617f3",
+        "title": "已脱敏_bfc7449e7b42"
+      }
+    ],
+    "projectList": [],
+    "languageList": [],
+    "customizedDataList": [],
+    "resumeSourceList": [
+      {
+        "en_name": "已脱敏_d9495fa68a44",
+        "id": "ref_5a790d89f31a",
+        "zh_name": "已脱敏_d9495fa68a44"
+      }
+    ],
+    "firstDegree": 3,
+    "topDegree": 6,
+    "isInAgencyPeriod": true,
+    "isOnboarded": false,
+    "resumeAttachmentList": [
+      {
+        "id": "ref_8edb164fd4eb",
+        "name": "已脱敏_906c9080e42b",
+        "mime": "已脱敏_fc9387d6535a",
+        "createTime": "已脱敏_ec0d045c00ad"
+      }
+    ]
+  },
+  "attachments": [
+    {
+      "id": "ref_8edb164fd4eb",
+      "name": "已脱敏_906c9080e42b",
+      "mime": "已脱敏_fc9387d6535a",
+      "createTime": "已脱敏_ec0d045c00ad",
+      "previewHttpStatus": 200,
+      "previewCode": 0,
+      "previewMsg": "ok",
+      "hasPreviewUrl": true,
+      "textExtraction": {
+        "status": "已脱敏_e28dee1e26c5",
+        "reason": "已脱敏_c681bd9a0782",
+        "kind": "已脱敏_b5f85bf05835",
+        "name": "已脱敏_906c9080e42b",
+        "mime": "已脱敏_fc9387d6535a",
+        "contentType": "已脱敏_4da4ed5968f7",
+        "error": "已脱敏_b06f00d75534"
+      }
+    }
+  ],
+  "missing": []
+}

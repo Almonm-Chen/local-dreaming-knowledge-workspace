@@ -1,0 +1,50 @@
+{
+  "job": {
+    "id": "ref_e2087a840177",
+    "code": "已脱敏_8410904a48ba",
+    "title": "已脱敏_d0f75c8e6102",
+    "active_status": 1,
+    "head_count": 1,
+    "process_id": "ref_4fb9d78f2ec9",
+    "process_name": "已脱敏_27f4d30cdbdb",
+    "department": {
+      "en_name": "已脱敏_93b82bb044e1",
+      "id": "ref_706cfd43bf46",
+      "zh_name": "已脱敏_93b82bb044e1"
+    },
+    "city": {
+      "city_code": "已脱敏_5a908416a3eb",
+      "en_name": "已脱敏_bf84f4268e8b",
+      "zh_name": "已脱敏_cd7218237fb0"
+    },
+    "required_degree": 6,
+    "min_salary": 20,
+    "max_salary": 30,
+    "update_time": 192883728026280
+  },
+  "acquiredAt": "2000-01-01T00:00:00Z",
+  "scanned": 821,
+  "matched": 141,
+  "files": [
+    "已脱敏_b4771221dadd",
+    "已脱敏_2109d4cd2390",
+    "已脱敏_fca4e1de30c1",
+    "已脱敏_1ff02a7fdd21",
+    "已脱敏_18fdee27fc58",
+    "已脱敏_aac34c8eb927",
+    "已脱敏_3cba9558e861",
+    "已脱敏_a3f5129d030b",
+    "已脱敏_8a801b90f800",
+    "已脱敏_db1b6970bd78",
+    "已脱敏_4cfa88420691",
+    "已脱敏_e75b5d2618b2",
+    "已脱敏_91cfa9c882d0",
+    "已脱敏_755da8e9928c",
+    "已脱敏_7b152dcbb484",
+    "已脱敏_7c66e4e267b8",
+    "已脱敏_01f6ad69ff2d",
+    "已脱敏_2829bb40b4a4"
+  ],
+  "source": "ref_2ad4907d3eee",
+  "complete": true
+}

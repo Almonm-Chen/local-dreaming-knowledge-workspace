@@ -1,0 +1,25 @@
+{
+  "closedAt": "2000-01-01T00:00:00Z",
+  "actualElapsedSeconds": 230685638404367,
+  "standardBackup": {
+    "path": "已脱敏_c2b070fd6ed0",
+    "key_f4bdc7657598": "已脱敏_70871cb766e8",
+    "createdAt": "2000-01-01T00:00:00Z"
+  },
+  "trialEvidenceBackup": {
+    "path": "已脱敏_a5e520346995",
+    "key_f4bdc7657598": "已脱敏_532e51151622"
+  },
+  "zipChecks": {
+    "standardFirstBadMember": null,
+    "evidenceFirstBadMember": null,
+    "evidenceMembers": 33
+  },
+  "key_ee2fdeb4f72f": "已脱敏_263e3a38b7bb",
+  "key_2fa73e1c9b83": "已脱敏_604b64d932cd",
+  "wallElapsedSeconds": 129455946170502,
+  "key_d02c08848d2d": true,
+  "lastProcessingAt": "2000-01-01T00:00:00Z",
+  "processingStoppedBeforeReserveDeadline": true,
+  "restorePerformed": false
+}

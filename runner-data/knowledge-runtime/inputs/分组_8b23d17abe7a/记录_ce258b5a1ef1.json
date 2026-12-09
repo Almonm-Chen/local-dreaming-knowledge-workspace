@@ -1,0 +1,14 @@
+{
+  "valid": true,
+  "failures": [],
+  "indexedSources": 624,
+  "knowledgeRecords": 17,
+  "reusable": 2,
+  "pending": 15,
+  "relationWarnings": [],
+  "activeRelations": 4,
+  "reliabilitySchema": 3,
+  "closureSchema": 4,
+  "conversationIntakeSchema": 1,
+  "reuseDisclosureSchema": 1
+}

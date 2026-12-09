@@ -1,0 +1,32 @@
+{
+  "title": "已脱敏_8364923f47ee",
+  "status": "已脱敏_293a041184b2",
+  "category": "已脱敏_72d15fdbb220",
+  "topics": [
+    "已脱敏_b7bf452b00e6",
+    "已脱敏_5254f72b22dd",
+    "已脱敏_3f9390829513",
+    "已脱敏_ca42729e01f0"
+  ],
+  "aliases": [],
+  "scenarios": [],
+  "stages": [],
+  "id": "ref_a4f722e7d069",
+  "summary": "已脱敏_ccdddf516c06",
+  "scope": "已脱敏_9f106e8b686e",
+  "exceptions": "已脱敏_e47275f4b629",
+  "sources": [
+    {
+      "path": "已脱敏_f4f225b1a2f4",
+      "key_f4bdc7657598": "已脱敏_ba7df4627f84"
+    },
+    {
+      "path": "已脱敏_972b37e601a5",
+      "key_f4bdc7657598": "已脱敏_10ac24a3a942"
+    },
+    {
+      "path": "已脱敏_4cab25ea68fe",
+      "key_f4bdc7657598": "已脱敏_d08f572c214b"
+    }
+  ]
+}

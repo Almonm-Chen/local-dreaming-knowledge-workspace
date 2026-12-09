@@ -1,0 +1,25 @@
+{
+  "conversationPending": 120,
+  "newKnowledge": 0,
+  "weekly": "已脱敏_5cdff3754fb4",
+  "needsScope": 44,
+  "nextCursor": {
+    "cursor": "ref_94c71f87b64b",
+    "threadId": "ref_992f05444bd1"
+  },
+  "chatPending": 0,
+  "calendar": "已脱敏_96028a64f2f0",
+  "runId": "ref_c43209931524",
+  "nextPriority": "已脱敏_932323966718",
+  "closedAt": "2000-01-01T00:00:00Z",
+  "materialPending": 22,
+  "relationWarnings": 8,
+  "newReviewedTurns": 2,
+  "indexedOnly": 3,
+  "timing": "已脱敏_3d4814649504",
+  "materialGroupsProcessed": 3,
+  "schedule": "已脱敏_5d0e23384bc6",
+  "scan": "已脱敏_f653f7e58dea",
+  "verifyValid": true,
+  "businessWrites": false
+}

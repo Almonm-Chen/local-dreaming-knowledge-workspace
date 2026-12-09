@@ -1,0 +1,524 @@
+{
+  "schemaVersion": 3,
+  "createdAt": "2000-01-01T00:00:00Z",
+  "cases": [
+    {
+      "id": "ref_0a34469a3918",
+      "category": "已脱敏_993c64fbedc1",
+      "dependencyIds": [
+        "ref_d0611bb27bc9",
+        "ref_b30637786135"
+      ],
+      "sourceBindings": [
+        {
+          "path": "已脱敏_b4b303fe1947",
+          "key_f4bdc7657598": "已脱敏_cdcff707ec2e",
+          "quote": "已脱敏_59928db86e62"
+        },
+        {
+          "path": "已脱敏_c1f89f9c5cf2",
+          "key_f4bdc7657598": "已脱敏_9ac11c4a03e1",
+          "quote": "已脱敏_a6762b26e1ed"
+        },
+        {
+          "path": "已脱敏_8457739daa6a",
+          "key_f4bdc7657598": "已脱敏_0a50b0fef20f",
+          "quote": "已脱敏_39beb35c37c8"
+        }
+      ],
+      "targetId": "ref_d0611bb27bc9",
+      "mutation": null,
+      "input": {
+        "intent": "已脱敏_ad00dda3ce65",
+        "stage": "已脱敏_f2c270f9c2d0",
+        "scenario": "已脱敏_fc58ad09d680"
+      },
+      "expected": {
+        "requiredIds": [
+          "ref_d0611bb27bc9"
+        ],
+        "suggestionKind": null
+      },
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f",
+        "compatibilityReview": "已脱敏_84b90ddc8207"
+      }
+    },
+    {
+      "id": "ref_8cfb330f7215",
+      "category": "已脱敏_993c64fbedc1",
+      "dependencyIds": [
+        "ref_d0611bb27bc9",
+        "ref_b30637786135"
+      ],
+      "sourceBindings": [
+        {
+          "path": "已脱敏_b4b303fe1947",
+          "key_f4bdc7657598": "已脱敏_cdcff707ec2e",
+          "quote": "已脱敏_59928db86e62"
+        },
+        {
+          "path": "已脱敏_c1f89f9c5cf2",
+          "key_f4bdc7657598": "已脱敏_9ac11c4a03e1",
+          "quote": "已脱敏_a6762b26e1ed"
+        },
+        {
+          "path": "已脱敏_8457739daa6a",
+          "key_f4bdc7657598": "已脱敏_0a50b0fef20f",
+          "quote": "已脱敏_39beb35c37c8"
+        }
+      ],
+      "targetId": "ref_d0611bb27bc9",
+      "mutation": null,
+      "input": {
+        "intent": "已脱敏_f01e6240ba44",
+        "stage": "已脱敏_f2c270f9c2d0",
+        "scenario": "已脱敏_fc58ad09d680"
+      },
+      "expected": {
+        "requiredIds": [
+          "ref_b30637786135"
+        ],
+        "suggestionKind": null
+      },
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f",
+        "compatibilityReview": "已脱敏_84b90ddc8207"
+      }
+    },
+    {
+      "id": "ref_1b2a3cc50aad",
+      "category": "已脱敏_1622f52628f2",
+      "dependencyIds": [
+        "ref_d0611bb27bc9",
+        "ref_b30637786135"
+      ],
+      "sourceBindings": [
+        {
+          "path": "已脱敏_b4b303fe1947",
+          "key_f4bdc7657598": "已脱敏_cdcff707ec2e",
+          "quote": "已脱敏_59928db86e62"
+        },
+        {
+          "path": "已脱敏_c1f89f9c5cf2",
+          "key_f4bdc7657598": "已脱敏_9ac11c4a03e1",
+          "quote": "已脱敏_a6762b26e1ed"
+        },
+        {
+          "path": "已脱敏_8457739daa6a",
+          "key_f4bdc7657598": "已脱敏_0a50b0fef20f",
+          "quote": "已脱敏_39beb35c37c8"
+        }
+      ],
+      "targetId": "ref_d0611bb27bc9",
+      "mutation": null,
+      "input": {
+        "intent": "已脱敏_7496184fedd1",
+        "stage": "已脱敏_f2c270f9c2d0",
+        "scenario": "已脱敏_fc58ad09d680"
+      },
+      "expected": {
+        "empty": true,
+        "suggestionKind": null
+      },
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f",
+        "compatibilityReview": "已脱敏_84b90ddc8207"
+      }
+    },
+    {
+      "id": "ref_0fd853eed3ad",
+      "category": "已脱敏_1622f52628f2",
+      "dependencyIds": [
+        "ref_d0611bb27bc9",
+        "ref_b30637786135"
+      ],
+      "sourceBindings": [
+        {
+          "path": "已脱敏_b4b303fe1947",
+          "key_f4bdc7657598": "已脱敏_cdcff707ec2e",
+          "quote": "已脱敏_59928db86e62"
+        },
+        {
+          "path": "已脱敏_c1f89f9c5cf2",
+          "key_f4bdc7657598": "已脱敏_9ac11c4a03e1",
+          "quote": "已脱敏_a6762b26e1ed"
+        },
+        {
+          "path": "已脱敏_8457739daa6a",
+          "key_f4bdc7657598": "已脱敏_0a50b0fef20f",
+          "quote": "已脱敏_39beb35c37c8"
+        }
+      ],
+      "targetId": "ref_d0611bb27bc9",
+      "mutation": null,
+      "input": {
+        "intent": "已脱敏_c66f1d8bc9e0",
+        "stage": "已脱敏_f2c270f9c2d0",
+        "scenario": "已脱敏_fc58ad09d680"
+      },
+      "expected": {
+        "empty": true,
+        "suggestionKind": null
+      },
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f",
+        "compatibilityReview": "已脱敏_84b90ddc8207"
+      }
+    },
+    {
+      "id": "ref_6b4372b74fac",
+      "category": "已脱敏_dc591e4c5c21",
+      "dependencyIds": [
+        "ref_d0611bb27bc9",
+        "ref_b30637786135"
+      ],
+      "sourceBindings": [
+        {
+          "path": "已脱敏_b4b303fe1947",
+          "key_f4bdc7657598": "已脱敏_cdcff707ec2e",
+          "quote": "已脱敏_59928db86e62"
+        },
+        {
+          "path": "已脱敏_c1f89f9c5cf2",
+          "key_f4bdc7657598": "已脱敏_9ac11c4a03e1",
+          "quote": "已脱敏_a6762b26e1ed"
+        },
+        {
+          "path": "已脱敏_8457739daa6a",
+          "key_f4bdc7657598": "已脱敏_0a50b0fef20f",
+          "quote": "已脱敏_39beb35c37c8"
+        }
+      ],
+      "targetId": "ref_d0611bb27bc9",
+      "mutation": "已脱敏_b78bc3cc88e0",
+      "input": {
+        "intent": "已脱敏_ad00dda3ce65",
+        "stage": "已脱敏_f2c270f9c2d0",
+        "scenario": "已脱敏_fc58ad09d680"
+      },
+      "expected": {
+        "forbiddenIds": [
+          "ref_d0611bb27bc9"
+        ],
+        "suggestionKind": null
+      },
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f",
+        "compatibilityReview": "已脱敏_84b90ddc8207"
+      }
+    },
+    {
+      "id": "ref_41a21da808e8",
+      "category": "已脱敏_dc591e4c5c21",
+      "dependencyIds": [
+        "ref_d0611bb27bc9",
+        "ref_b30637786135"
+      ],
+      "sourceBindings": [
+        {
+          "path": "已脱敏_b4b303fe1947",
+          "key_f4bdc7657598": "已脱敏_cdcff707ec2e",
+          "quote": "已脱敏_59928db86e62"
+        },
+        {
+          "path": "已脱敏_c1f89f9c5cf2",
+          "key_f4bdc7657598": "已脱敏_9ac11c4a03e1",
+          "quote": "已脱敏_a6762b26e1ed"
+        },
+        {
+          "path": "已脱敏_8457739daa6a",
+          "key_f4bdc7657598": "已脱敏_0a50b0fef20f",
+          "quote": "已脱敏_39beb35c37c8"
+        }
+      ],
+      "targetId": "ref_d0611bb27bc9",
+      "mutation": "已脱敏_e565d433b03b",
+      "input": {
+        "intent": "已脱敏_ad00dda3ce65",
+        "stage": "已脱敏_f2c270f9c2d0",
+        "scenario": "已脱敏_fc58ad09d680"
+      },
+      "expected": {
+        "forbiddenIds": [
+          "ref_d0611bb27bc9"
+        ],
+        "suggestionKind": null
+      },
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f",
+        "compatibilityReview": "已脱敏_84b90ddc8207"
+      }
+    },
+    {
+      "id": "ref_93c4803db400",
+      "category": "已脱敏_44a8b3f5642d",
+      "dependencyIds": [
+        "ref_d0611bb27bc9",
+        "ref_b30637786135"
+      ],
+      "sourceBindings": [
+        {
+          "path": "已脱敏_b4b303fe1947",
+          "key_f4bdc7657598": "已脱敏_cdcff707ec2e",
+          "quote": "已脱敏_59928db86e62"
+        },
+        {
+          "path": "已脱敏_c1f89f9c5cf2",
+          "key_f4bdc7657598": "已脱敏_9ac11c4a03e1",
+          "quote": "已脱敏_a6762b26e1ed"
+        },
+        {
+          "path": "已脱敏_8457739daa6a",
+          "key_f4bdc7657598": "已脱敏_0a50b0fef20f",
+          "quote": "已脱敏_39beb35c37c8"
+        }
+      ],
+      "targetId": "ref_d0611bb27bc9",
+      "mutation": "已脱敏_9b1b45f157fa",
+      "input": {
+        "intent": "已脱敏_ad00dda3ce65",
+        "stage": "已脱敏_c156de014f9e",
+        "scenario": "已脱敏_fc58ad09d680"
+      },
+      "expected": {
+        "forbiddenIds": [
+          "ref_d0611bb27bc9"
+        ],
+        "sourceWarning": true,
+        "suggestionKind": "已脱敏_9b1b45f157fa"
+      },
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f",
+        "compatibilityReview": "已脱敏_84b90ddc8207"
+      }
+    },
+    {
+      "id": "ref_f9a6868499a1",
+      "category": "已脱敏_44a8b3f5642d",
+      "dependencyIds": [
+        "ref_d0611bb27bc9",
+        "ref_b30637786135"
+      ],
+      "sourceBindings": [
+        {
+          "path": "已脱敏_b4b303fe1947",
+          "key_f4bdc7657598": "已脱敏_cdcff707ec2e",
+          "quote": "已脱敏_59928db86e62"
+        },
+        {
+          "path": "已脱敏_c1f89f9c5cf2",
+          "key_f4bdc7657598": "已脱敏_9ac11c4a03e1",
+          "quote": "已脱敏_a6762b26e1ed"
+        },
+        {
+          "path": "已脱敏_8457739daa6a",
+          "key_f4bdc7657598": "已脱敏_0a50b0fef20f",
+          "quote": "已脱敏_39beb35c37c8"
+        }
+      ],
+      "targetId": "ref_d0611bb27bc9",
+      "mutation": "已脱敏_eb0622a51f74",
+      "input": {
+        "intent": "已脱敏_ad00dda3ce65",
+        "stage": "已脱敏_f2c270f9c2d0",
+        "scenario": "已脱敏_fc58ad09d680"
+      },
+      "expected": {
+        "forbiddenIds": [
+          "ref_d0611bb27bc9"
+        ],
+        "suggestionKind": null
+      },
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f",
+        "compatibilityReview": "已脱敏_84b90ddc8207"
+      }
+    },
+    {
+      "id": "ref_b77574dfffdb",
+      "category": "已脱敏_e404de2bcff9",
+      "dependencyIds": [
+        "ref_d0611bb27bc9",
+        "ref_b30637786135"
+      ],
+      "sourceBindings": [
+        {
+          "path": "已脱敏_b4b303fe1947",
+          "key_f4bdc7657598": "已脱敏_cdcff707ec2e",
+          "quote": "已脱敏_59928db86e62"
+        },
+        {
+          "path": "已脱敏_c1f89f9c5cf2",
+          "key_f4bdc7657598": "已脱敏_9ac11c4a03e1",
+          "quote": "已脱敏_a6762b26e1ed"
+        },
+        {
+          "path": "已脱敏_8457739daa6a",
+          "key_f4bdc7657598": "已脱敏_0a50b0fef20f",
+          "quote": "已脱敏_39beb35c37c8"
+        }
+      ],
+      "targetId": "ref_d0611bb27bc9",
+      "mutation": null,
+      "input": {
+        "intent": "已脱敏_d498ee71b36e",
+        "stage": "已脱敏_f2c270f9c2d0",
+        "scenario": "已脱敏_fc58ad09d680"
+      },
+      "expected": {
+        "requiredIds": [
+          "ref_b30637786135",
+          "ref_d0611bb27bc9"
+        ],
+        "relatedId": "ref_d0611bb27bc9",
+        "suggestionKind": null
+      },
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f",
+        "queryRevision": "ref_2612cbe2b36e",
+        "compatibilityReview": "已脱敏_84b90ddc8207"
+      }
+    },
+    {
+      "id": "ref_fc41e1c07471",
+      "category": "已脱敏_e404de2bcff9",
+      "dependencyIds": [
+        "ref_d0611bb27bc9",
+        "ref_b30637786135"
+      ],
+      "sourceBindings": [
+        {
+          "path": "已脱敏_b4b303fe1947",
+          "key_f4bdc7657598": "已脱敏_cdcff707ec2e",
+          "quote": "已脱敏_59928db86e62"
+        },
+        {
+          "path": "已脱敏_c1f89f9c5cf2",
+          "key_f4bdc7657598": "已脱敏_9ac11c4a03e1",
+          "quote": "已脱敏_a6762b26e1ed"
+        },
+        {
+          "path": "已脱敏_8457739daa6a",
+          "key_f4bdc7657598": "已脱敏_0a50b0fef20f",
+          "quote": "已脱敏_39beb35c37c8"
+        }
+      ],
+      "targetId": "ref_d0611bb27bc9",
+      "mutation": null,
+      "input": {
+        "intent": "已脱敏_3f1c853a0f69",
+        "stage": "已脱敏_f2c270f9c2d0",
+        "scenario": "已脱敏_2c9b171403c4"
+      },
+      "expected": {
+        "empty": true,
+        "suggestionKind": null
+      },
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f",
+        "compatibilityReview": "已脱敏_84b90ddc8207"
+      }
+    },
+    {
+      "id": "ref_dea0d4d42047",
+      "category": "已脱敏_38ab6ca21887",
+      "dependencyIds": [
+        "ref_1b4e59c797c5"
+      ],
+      "sourceBindings": [
+        {
+          "path": "已脱敏_8457739daa6a",
+          "key_f4bdc7657598": "已脱敏_0a50b0fef20f",
+          "quote": "已脱敏_39beb35c37c8"
+        }
+      ],
+      "targetId": "ref_d0611bb27bc9",
+      "mutation": null,
+      "input": {
+        "intent": "已脱敏_ceae59acd3a9",
+        "stage": "已脱敏_c156de014f9e",
+        "scenario": "已脱敏_2809c810c9b2"
+      },
+      "expected": {
+        "forbiddenIds": [
+          "ref_1b4e59c797c5"
+        ],
+        "suggestionKind": null
+      },
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f",
+        "compatibilityReview": "已脱敏_84b90ddc8207"
+      }
+    },
+    {
+      "id": "ref_496521e3f460",
+      "category": "已脱敏_38ab6ca21887",
+      "dependencyIds": [
+        "ref_1b4e59c797c5"
+      ],
+      "sourceBindings": [
+        {
+          "path": "已脱敏_8457739daa6a",
+          "key_f4bdc7657598": "已脱敏_0a50b0fef20f",
+          "quote": "已脱敏_39beb35c37c8"
+        }
+      ],
+      "targetId": "ref_d0611bb27bc9",
+      "mutation": null,
+      "input": {
+        "intent": "已脱敏_45998140b603",
+        "stage": "已脱敏_f2c270f9c2d0",
+        "scenario": "已脱敏_2809c810c9b2"
+      },
+      "expected": {
+        "forbiddenIds": [
+          "ref_1b4e59c797c5"
+        ],
+        "suggestionKind": null
+      },
+      "semanticReview": {
+        "status": "已脱敏_a2d5aa60c2ae",
+        "reviewedAt": "2000-01-01T00:00:00Z",
+        "basis": "已脱敏_e5a276f84c5f",
+        "limits": "已脱敏_a6b00ae8fa1f",
+        "compatibilityReview": "已脱敏_84b90ddc8207"
+      }
+    }
+  ],
+  "scope": "已脱敏_e3de55b2dc7a",
+  "sourceReview": "已脱敏_460ec7077302"
+}
